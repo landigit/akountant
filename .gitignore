@@ -2,3 +2,5 @@
 screens/images/
 *.png
 !public/*.png
+config.bat
+node_modules
