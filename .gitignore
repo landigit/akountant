@@ -1,0 +1,4 @@
+# Large screen preview screenshots (kept locally, excluded from git)
+screens/images/
+*.png
+!public/*.png
