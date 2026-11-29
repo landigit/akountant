@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Scenario Action Plan - CashFlow Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<!-- Main Content -->
+<main class="flex flex-1 justify-center py-8">
+<div class="layout-content-container flex flex-col w-full max-w-[1024px] px-6">
+<!-- Header Section -->
+<div class="flex flex-wrap justify-between items-end gap-6 pb-6">
+<div class="flex flex-col gap-2 max-w-2xl">
+<div class="flex items-center gap-2 text-primary text-sm font-semibold uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm">analytics</span>
+                                Active Scenario
+                            </div>
+<h1 class="text-slate-900 dark:text-white text-4xl font-black leading-tight tracking-tight">Scenario: Liquidity Optimization</h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg">Actionable steps to bridge the projected cash gap and ensure operational stability through Q4.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded-lg h-11 px-5 bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-bold hover:bg-slate-300 transition-colors">
+<span class="material-symbols-outlined mr-2 text-lg">download</span>
+                                Export Plan
+                            </button>
+<button class="flex items-center justify-center rounded-lg h-11 px-5 bg-primary text-white text-sm font-bold hover:bg-primary/90 shadow-lg shadow-primary/20 transition-all">
+<span class="material-symbols-outlined mr-2 text-lg">add</span>
+                                Add Task
+                            </button>
+</div>
+</div>
+<!-- Summary Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+<div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wide">Projected Cash Gap Closure</p>
+<div class="flex items-baseline gap-2">
+<p class="text-slate-900 dark:text-white text-3xl font-bold">+$5,000</p>
+<span class="text-emerald-600 dark:text-emerald-400 text-sm font-bold bg-emerald-50 dark:bg-emerald-950/30 px-2 py-0.5 rounded">+12.4%</span>
+</div>
+<p class="text-slate-400 text-xs mt-1 italic">Based on completion of all listed tasks</p>
+</div>
+<div class="flex flex-col gap-4 rounded-xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm md:col-span-2">
+<div class="flex items-center justify-between">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wide">Action Plan Completion</p>
+<p class="text-primary font-bold text-sm">45% Complete</p>
+</div>
+<div class="w-full h-3 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 45%;"></div>
+</div>
+<div class="flex justify-between items-center text-xs text-slate-500">
+<span>6 of 13 tasks resolved</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">calendar_today</span> Due by Oct 31</span>
+</div>
+</div>
+</div>
+<!-- Task Categories -->
+<div class="space-y-10">
+<!-- Collections Category -->
+<section>
+<div class="flex items-center gap-3 mb-4 border-b border-slate-200 dark:border-slate-800 pb-2">
+<span class="material-symbols-outlined text-primary">payments</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold">Collections</h2>
+<span class="ml-auto text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 px-2 py-1 rounded">3 TASKS</span>
+</div>
+<div class="grid gap-3">
+<!-- Task Item 1 -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:border-primary/40 transition-colors group">
+<div class="flex items-center gap-4 flex-1 min-w-[300px]">
+<div class="flex items-center justify-center">
+<input class="w-5 h-5 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-semibold">Send urgent nudge to Acme Tech</h4>
+<p class="text-slate-500 text-xs">Invoice #8842 • Overdue by 14 days • <span class="font-bold text-slate-700 dark:text-slate-300">$2,450.00</span></p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<select class="form-select bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 focus:ring-primary py-1.5 pl-3 pr-8">
+<option>Assign to Staff</option>
+<option selected="">Sarah Miller</option>
+<option>James Wilson</option>
+</select>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all px-4 py-2 rounded-lg text-sm font-bold flex items-center gap-2">
+                                            Take Action <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Task Item 2 -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:border-primary/40 transition-colors group">
+<div class="flex items-center gap-4 flex-1 min-w-[300px]">
+<div class="flex items-center justify-center">
+<input checked="" class="w-5 h-5 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+</div>
+<div>
+<h4 class="text-slate-400 line-through">Follow up with Global Corp on partial payment</h4>
+<p class="text-slate-400 text-xs italic">Completed by Sarah Miller • Oct 12</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="px-3 py-1 bg-emerald-50 dark:bg-emerald-950/30 text-emerald-600 dark:text-emerald-400 text-xs font-bold rounded-full">DONE</div>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors px-4 py-2 text-sm font-bold flex items-center gap-2">
+                                            View Log
+                                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Payables Category -->
+<section>
+<div class="flex items-center gap-3 mb-4 border-b border-slate-200 dark:border-slate-800 pb-2">
+<span class="material-symbols-outlined text-amber-500">outbox</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold">Payables</h2>
+<span class="ml-auto text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 px-2 py-1 rounded">2 TASKS</span>
+</div>
+<div class="grid gap-3">
+<!-- Task Item 1 -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:border-primary/40 transition-colors group">
+<div class="flex items-center gap-4 flex-1 min-w-[300px]">
+<div class="flex items-center justify-center">
+<input class="w-5 h-5 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-semibold">Request 10-day extension from Vendor X</h4>
+<p class="text-slate-500 text-xs">Payment due: Oct 20 • <span class="font-bold text-slate-700 dark:text-slate-300">$1,200.00</span> • Impact: Low Risk</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<select class="form-select bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 focus:ring-primary py-1.5 pl-3 pr-8">
+<option>Assign to Staff</option>
+<option>Sarah Miller</option>
+<option>James Wilson</option>
+<option selected="">Me</option>
+</select>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all px-4 py-2 rounded-lg text-sm font-bold flex items-center gap-2">
+                                            Take Action <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Operations Category -->
+<section>
+<div class="flex items-center gap-3 mb-4 border-b border-slate-200 dark:border-slate-800 pb-2">
+<span class="material-symbols-outlined text-rose-500">settings_applications</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold">Operations</h2>
+<span class="ml-auto text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 px-2 py-1 rounded">4 TASKS</span>
+</div>
+<div class="grid gap-3">
+<!-- Task Item 1 -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:border-primary/40 transition-colors group">
+<div class="flex items-center gap-4 flex-1 min-w-[300px]">
+<div class="flex items-center justify-center">
+<input class="w-5 h-5 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-semibold">Reduce marketing spend for Oct</h4>
+<p class="text-slate-500 text-xs">Target: -15% • Current Spend: $5,000 • <span class="text-emerald-600 dark:text-emerald-400 font-bold">Saving: $750.00</span></p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<select class="form-select bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 focus:ring-primary py-1.5 pl-3 pr-8">
+<option>Assign to Staff</option>
+<option>Sarah Miller</option>
+<option selected="">James Wilson</option>
+</select>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all px-4 py-2 rounded-lg text-sm font-bold flex items-center gap-2">
+                                            Take Action <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Task Item 2 -->
+<div class="flex flex-wrap items-center justify-between gap-4 p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl hover:border-primary/40 transition-colors group">
+<div class="flex items-center gap-4 flex-1 min-w-[300px]">
+<div class="flex items-center justify-center">
+<input class="w-5 h-5 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+</div>
+<div>
+<h4 class="text-slate-900 dark:text-white font-semibold">Review subscription renewals</h4>
+<p class="text-slate-500 text-xs">5 software items pending renewal • Potential saving: $200/mo</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<select class="form-select bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 focus:ring-primary py-1.5 pl-3 pr-8">
+<option selected="">Assign to Staff</option>
+<option>Sarah Miller</option>
+<option>James Wilson</option>
+</select>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white transition-all px-4 py-2 rounded-lg text-sm font-bold flex items-center gap-2">
+                                            Take Action <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Footer / Pagination -->
+<div class="flex items-center justify-between mt-10 pt-6 border-t border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 text-sm">Showing 7 of 13 active tasks for this scenario</p>
+<div class="flex gap-2">
+<button class="px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-800">Previous</button>
+<button class="px-4 py-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-800">Next</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

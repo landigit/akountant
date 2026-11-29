@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Secure Document Portal - FinAuto Secure</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-size: 20px; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header -->
+<main class="flex-1 w-full max-w-[1200px] mx-auto px-10 py-8">
+<!-- Hero Section -->
+<div class="flex flex-wrap justify-between items-end gap-6 mb-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-extrabold tracking-tight">Client Document Upload Portal</h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg">Securely manage and share your financial records with partners and CAs.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-6 py-2.5 bg-primary text-white rounded-lg font-bold hover:bg-primary/90 transition-all shadow-sm">
+<span class="material-symbols-outlined text-[20px]">cloud_upload</span>
+<span>Upload New</span>
+</button>
+<button class="flex items-center gap-2 px-6 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 rounded-lg font-bold hover:bg-slate-50 transition-all">
+<span class="material-symbols-outlined text-[20px]">share</span>
+<span>Secure Share</span>
+</button>
+</div>
+</div>
+<!-- Tabs -->
+<div class="mb-8 border-b border-slate-200 dark:border-slate-800">
+<div class="flex gap-8">
+<a class="flex items-center gap-2 border-b-2 border-primary text-primary pb-4 font-bold text-sm" href="#">
+<span class="material-symbols-outlined">folder_open</span> All Files
+                    </a>
+<a class="flex items-center gap-2 border-b-2 border-transparent text-slate-500 hover:text-slate-700 pb-4 font-bold text-sm" href="#">
+<span class="material-symbols-outlined">group</span> Shared with Me
+                    </a>
+<a class="flex items-center gap-2 border-b-2 border-transparent text-slate-500 hover:text-slate-700 pb-4 font-bold text-sm" href="#">
+<span class="material-symbols-outlined">schedule</span> Recent
+                    </a>
+</div>
+</div>
+<!-- Folder Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+<!-- Tax Documents -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl p-5 border border-slate-200 dark:border-slate-800 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-blue-50 dark:bg-blue-900/20 text-primary rounded-lg">
+<span class="material-symbols-outlined !text-3xl">receipt_long</span>
+</div>
+<button class="text-slate-400 hover:text-slate-600">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Tax Documents</h3>
+<div class="flex items-center gap-2 mt-1 mb-3">
+<span class="material-symbols-outlined text-sm text-slate-400">verified_user</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Access: <span class="font-medium text-slate-700 dark:text-slate-200">CA Sanjay</span></p>
+</div>
+<div class="flex justify-between items-center text-xs text-slate-400 font-medium pt-4 border-t border-slate-100 dark:border-slate-800">
+<span>12 Files</span>
+<span>Updated 2h ago</span>
+</div>
+</div>
+</div>
+<!-- Invoices -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl p-5 border border-slate-200 dark:border-slate-800 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-indigo-50 dark:bg-indigo-900/20 text-indigo-600 rounded-lg">
+<span class="material-symbols-outlined !text-3xl">description</span>
+</div>
+<button class="text-slate-400 hover:text-slate-600">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Invoices</h3>
+<div class="flex items-center gap-2 mt-1 mb-3">
+<span class="material-symbols-outlined text-sm text-slate-400">group</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Access: <span class="font-medium text-slate-700 dark:text-slate-200">Internal Team</span></p>
+</div>
+<div class="flex justify-between items-center text-xs text-slate-400 font-medium pt-4 border-t border-slate-100 dark:border-slate-800">
+<span>45 Files</span>
+<span>Updated 1d ago</span>
+</div>
+</div>
+</div>
+<!-- Bank Statements -->
+<div class="group bg-white dark:bg-slate-900 rounded-xl p-5 border border-slate-200 dark:border-slate-800 hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-4">
+<div class="p-3 bg-emerald-50 dark:bg-emerald-900/20 text-emerald-600 rounded-lg">
+<span class="material-symbols-outlined !text-3xl">account_balance</span>
+</div>
+<button class="text-slate-400 hover:text-slate-600">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Bank Statements</h3>
+<div class="flex items-center gap-2 mt-1 mb-3">
+<span class="material-symbols-outlined text-sm text-slate-400">lock</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Access: <span class="font-medium text-slate-700 dark:text-slate-200">CA Sanjay + 1 more</span></p>
+</div>
+<div class="flex justify-between items-center text-xs text-slate-400 font-medium pt-4 border-t border-slate-100 dark:border-slate-800">
+<span>8 Files</span>
+<span>Updated 5m ago</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Manage Permissions & Secure Share Section -->
+<section class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-700 p-8 mb-12">
+<div class="flex justify-between items-center mb-6">
+<div>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Manage Secure Access</h2>
+<p class="text-slate-500 dark:text-slate-400">Control who can view or download your sensitive data.</p>
+</div>
+<button class="flex items-center gap-2 bg-primary/10 text-primary px-4 py-2 rounded-lg font-semibold text-sm hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">person_add</span>
+                        Grant Access
+                    </button>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-4 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-primary flex items-center justify-center text-white font-bold">S</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-slate-100">CA Sanjay Kapoor</p>
+<p class="text-sm text-slate-500">sanjay.kapoor@cafirm.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex flex-col items-end">
+<span class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Permission</span>
+<span class="px-3 py-1 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 text-xs font-bold rounded-full">Download</span>
+</div>
+<button class="text-slate-400 hover:text-red-500">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-slate-400 flex items-center justify-center text-white font-bold text-xs">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div>
+<p class="font-bold text-slate-900 dark:text-slate-100">Partner: Mike Ross</p>
+<p class="text-sm text-slate-500">mike@business.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex flex-col items-end">
+<span class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">Permission</span>
+<span class="px-3 py-1 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 text-xs font-bold rounded-full">View Only</span>
+</div>
+<button class="text-slate-400 hover:text-red-500">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Audit Trail Section -->
+<section class="mb-12">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary">history</span>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Audit Trail</h2>
+</div>
+<div class="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+<table class="w-full text-left">
+<thead class="bg-slate-50 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-800">
+<tr>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">User</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Action</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Resource</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Timestamp</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">IP Address</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-slate-100">CA Sanjay</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="flex items-center gap-1.5 text-blue-600 dark:text-blue-400">
+<span class="material-symbols-outlined text-base">download</span> Downloaded
+                                    </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">GST_Returns_Q3.pdf</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">2h ago (14:32 PM)</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-400">192.168.1.104</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-slate-100">Client (You)</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400">
+<span class="material-symbols-outlined text-base">upload</span> Uploaded
+                                    </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">HDFC_Bank_Stmt_Oct.xlsx</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">5m ago (16:59 PM)</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-400">203.0.113.12</td>
+</tr>
+<tr>
+<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-slate-900 dark:text-slate-100">Mike Ross</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm">
+<span class="flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined text-base">visibility</span> Viewed
+                                    </span>
+</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">Invoice_45221.pdf</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-500 dark:text-slate-400">1d ago (09:15 AM)</td>
+<td class="px-6 py-4 whitespace-nowrap text-sm text-slate-400">110.22.45.191</td>
+</tr>
+</tbody>
+</table>
+<div class="px-6 py-4 bg-slate-50/50 dark:bg-slate-800/30 border-t border-slate-100 dark:border-slate-800">
+<button class="text-primary text-sm font-bold hover:underline">View All Audit Logs</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-8 px-10">
+<div class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">verified</span>
+<p class="text-sm text-slate-500">All data is encrypted with AES-256 and stored in SOC2 compliant centers.</p>
+</div>
+<div class="flex gap-8 text-sm text-slate-500">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">Security Overview</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

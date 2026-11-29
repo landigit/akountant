@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Security &amp; License Manager</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#163e9c", "background-light": "#f6f6f8", "background-dark": "#111621"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}}}};</script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden font-display">
+<div class="layout-container flex h-full grow flex-col">
+<main class="px-6 lg:px-40 py-8">
+<div class="max-w-5xl mx-auto">
+<div class="flex flex-wrap gap-2 mb-6">
+<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary" href="#">Settings</a>
+<span class="text-slate-400 dark:text-slate-600 text-sm">/</span>
+<span class="text-primary text-sm font-medium">Security &amp; License Manager</span>
+</div>
+<div class="mb-10">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-black leading-tight tracking-tight mb-2">Account Security</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl">Manage your digital workspace, authorized devices, and access protocols to ensure GST compliance integrity.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 space-y-6">
+<section class="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl p-6 shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-4">
+<div class="p-3 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">alternate_email</span>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-lg font-bold">admin@compliance-flow.com</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Primary Security &amp; License Email</p>
+</div>
+</div>
+<button class="flex items-center justify-center gap-2 px-6 py-2.5 bg-primary text-background-dark rounded-lg font-bold text-sm hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[18px]">key</span>
+                                        Change Password
+                                    </button>
+</div>
+</section>
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-white text-xl font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">devices</span>
+                                        Device Management
+                                    </h2>
+<span class="px-3 py-1 bg-primary/10 text-primary text-xs font-bold rounded-full uppercase tracking-wider">2 Devices Authorized</span>
+</div>
+<div class="space-y-3">
+<div class="flex items-center justify-between bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 p-4 rounded-xl">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500">
+<span class="material-symbols-outlined">smartphone</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<p class="text-slate-900 dark:text-white font-bold">iPhone 15 Pro</p>
+<span class="flex h-2 w-2 rounded-full bg-green-500"></span>
+<span class="text-[10px] text-green-500 font-bold uppercase">Active Now</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Last seen: London, UK • 2 mins ago</p>
+</div>
+</div>
+<button class="text-red-500 hover:bg-red-500/10 px-4 py-2 rounded-lg text-sm font-bold transition-colors">Deauthorize</button>
+</div>
+<div class="flex items-center justify-between bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 p-4 rounded-xl opacity-80">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500">
+<span class="material-symbols-outlined">tablet_android</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<p class="text-slate-900 dark:text-white font-bold">Redmi Note 12</p>
+<span class="flex h-2 w-2 rounded-full bg-slate-400"></span>
+<span class="text-[10px] text-slate-400 font-bold uppercase">Active</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Last seen: Manchester, UK • 4 hours ago</p>
+</div>
+</div>
+<button class="text-red-500 hover:bg-red-500/10 px-4 py-2 rounded-lg text-sm font-bold transition-colors">Deauthorize</button>
+</div>
+</div>
+</section>
+<section class="bg-primary/5 border border-primary/20 rounded-xl p-6">
+<div class="flex items-start justify-between gap-4">
+<div class="flex gap-4">
+<div class="p-3 bg-primary/20 rounded-lg text-primary">
+<span class="material-symbols-outlined">offline_pin</span>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-white text-lg font-bold">Offline Verification</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Allow the app to function without internet via encrypted local security keys. Required for remote compliance audits.</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer mt-2">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-300 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</section>
+</div>
+<div class="space-y-6">
+<section class="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 rounded-xl p-6">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">fingerprint</span>
+                                    Pin &amp; Biometrics
+                                </h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mb-6">Set a secure 6-digit Safety Pin for rapid access and high-security transaction signing.</p>
+<div class="flex justify-between gap-2 mb-8">
+<div class="w-10 h-12 border-2 border-primary bg-primary/5 rounded-lg flex items-center justify-center text-xl font-bold text-primary">•</div>
+<div class="w-10 h-12 border-2 border-primary bg-primary/5 rounded-lg flex items-center justify-center text-xl font-bold text-primary">•</div>
+<div class="w-10 h-12 border-2 border-primary bg-primary/5 rounded-lg flex items-center justify-center text-xl font-bold text-primary">•</div>
+<div class="w-10 h-12 border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 rounded-lg flex items-center justify-center text-xl font-bold text-slate-400"></div>
+<div class="w-10 h-12 border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 rounded-lg flex items-center justify-center text-xl font-bold text-slate-400"></div>
+<div class="w-10 h-12 border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 rounded-lg flex items-center justify-center text-xl font-bold text-slate-400"></div>
+</div>
+<div class="space-y-4">
+<button class="w-full py-3 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white font-bold rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors flex items-center justify-center gap-2">
+                                        Update Safety Pin
+                                    </button>
+<div class="flex items-center justify-between py-2">
+<span class="text-slate-600 dark:text-slate-400 text-sm font-medium">Face ID / Touch ID</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-9 h-5 bg-slate-300 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+<div class="relative overflow-hidden rounded-xl h-48 bg-background-dark group border border-slate-800">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/40 to-transparent z-10"></div>
+<div class="absolute inset-0 bg-cover bg-center" data-alt="High tech server security visualization with blue light" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBeKx1l_1638u96pKytM2w7qnyldY7L-nO1FgOloCgX8DfXWxSYRB3h_P9xdD5c9BFPdlitvAkMfHBSPwjHIj-KsFok_q9VXuInWP613jMCUQjYpjKjOwHDg9tey1kwwasADvKRSw0Ic9IOlozkLyHDL7WPZlTGx2Ls49MqHfcQH3_gNNB32O7dkOiv9RMYcV6dgYttWSGPTv67AvZ_sxdk7RFwaU3yBZ5QRD6ukQEL01UrQ1-PqK2XKwMnb8ztqVL4tqeCUywp9g')"></div>
+<div class="absolute bottom-4 left-4 z-20">
+<p class="text-white text-xs font-bold uppercase tracking-widest opacity-70">Security Status</p>
+<p class="text-white text-xl font-black">Level: Advanced</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

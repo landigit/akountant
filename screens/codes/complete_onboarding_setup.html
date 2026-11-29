@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Complete Onboarding Setup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex items-center justify-center p-4">
+<div class="w-full max-w-[640px] bg-white dark:bg-slate-900 rounded-2xl shadow-2xl overflow-hidden flex flex-col">
+<div class="p-8 pb-4 text-center">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 text-primary mb-6">
+<span class="material-symbols-outlined text-4xl">verified_user</span>
+</div>
+<h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white mb-2">Complete Your Setup</h1>
+<p class="text-slate-500 dark:text-slate-400">Finalize your security and profile to start managing GST compliance.</p>
+</div>
+<div class="px-8 py-6 space-y-10">
+<div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl p-6 border border-slate-100 dark:border-slate-800">
+<div class="flex items-start gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-2xl">fingerprint</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center justify-between mb-1">
+<h3 class="text-lg font-semibold text-slate-900 dark:text-white">Enable Biometric Login</h3>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed mb-4">
+                        Use FaceID or Fingerprint for faster, secure access without entering your PIN every time.
+                    </p>
+<div class="flex items-center gap-4 text-xs font-medium text-slate-400">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">check_circle</span> Encrypted</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">check_circle</span> Device-only</span>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="text-sm font-bold uppercase tracking-widest text-slate-400 flex items-center gap-2">
+<span class="h-px bg-slate-200 dark:bg-slate-800 flex-1"></span>
+                Profile Check
+                <span class="h-px bg-slate-200 dark:bg-slate-800 flex-1"></span>
+</h3>
+<div class="flex flex-col items-center gap-6">
+<div class="relative group">
+<div class="w-24 h-24 rounded-full border-4 border-white dark:border-slate-800 shadow-xl overflow-hidden bg-slate-100 dark:bg-slate-800">
+<img alt="Profile preview" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq_XqRzRTF52riXfImw4hcv2E9RG273QSNWhbn_y6Kh2yXQDyxW5ggq4EXhz6NJaB2jeDVCAV6DxfzNI9PEUwCuGqGiJ_AEIjC8VfIr6s8igxJ8F0yY_G1i1eH7Ni531NsI_uQ5BkWCY-yZ5BHbjQorI8XRdbtL5bLU3AwktAQPy362xcJDT7jMaVxTDK_0HGmhL6fL-DmkZ0LetoJto6rV7yGvmONC25b_woNoGGdJa3A4sP8gSZ8kBpaSUJqQ-6bUFHYUknoKw"/>
+</div>
+<button class="absolute bottom-0 right-0 w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center shadow-lg hover:bg-primary/90 transition-transform hover:scale-110">
+<span class="material-symbols-outlined text-lg">photo_camera</span>
+</button>
+</div>
+<div class="w-full space-y-2">
+<label class="text-sm font-medium text-slate-700 dark:text-slate-300 ml-1">Display Name</label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400">
+<span class="material-symbols-outlined text-xl">badge</span>
+</div>
+<input class="w-full pl-11 pr-4 h-12 rounded-xl border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:border-primary focus:ring-primary shadow-sm transition-all" placeholder="Enter your name" type="text" value="Arjun Sharma"/>
+</div>
+<p class="text-xs text-slate-400 text-center mt-2 italic">This name will appear on official staff communications and logs.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="p-8 pt-4 flex flex-col gap-4">
+<button class="w-full h-14 bg-primary text-white font-bold rounded-xl shadow-lg shadow-primary/20 hover:bg-primary/90 hover:shadow-xl transition-all flex items-center justify-center gap-3 text-lg">
+            Complete Setup
+            <span class="material-symbols-outlined">rocket_launch</span>
+</button>
+<div class="flex items-center justify-center gap-2 text-xs text-slate-400">
+<span class="material-symbols-outlined text-sm">lock</span>
+            Secure End-to-End Compliance Encryption Enabled
+        </div>
+</div>
+<div class="h-1.5 w-full bg-slate-100 dark:bg-slate-800">
+<div class="h-full bg-primary w-full transition-all duration-1000"></div>
+</div>
+</div>
+
+</body></html>

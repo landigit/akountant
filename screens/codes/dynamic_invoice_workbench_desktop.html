@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dynamic Invoice Workbench</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .preview-paper {
+            aspect-ratio: 1 / 1.414;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Top Navigation Bar -->
+<main class="flex flex-1 overflow-hidden">
+<!-- Left Side: Form Editor -->
+<div class="w-1/2 flex flex-col border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-y-auto">
+<div class="p-6 space-y-8">
+<div class="flex justify-between items-end">
+<div>
+<h1 class="text-2xl font-black text-slate-900 dark:text-white tracking-tight">Create New Invoice</h1>
+<p class="text-slate-500 text-sm mt-1">Draft ID: #INV-2023-0042</p>
+</div>
+<div class="flex bg-slate-100 dark:bg-slate-800 p-1 rounded-lg">
+<button class="px-3 py-1.5 text-xs font-bold rounded-md bg-white dark:bg-slate-700 shadow-sm text-slate-900 dark:text-white">Single Currency</button>
+<button class="px-3 py-1.5 text-xs font-medium rounded-md text-slate-500 hover:text-slate-700 transition-colors">Multi-currency</button>
+</div>
+</div>
+<!-- Client Details -->
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-wider">Client Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">person</span>
+<input class="w-full pl-10 pr-4 py-2 bg-slate-50 dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary text-sm" type="text" value="Acme Corp Solutions"/>
+</div>
+</div>
+<div class="space-y-1.5">
+<label class="text-xs font-bold text-slate-500 uppercase tracking-wider">GSTIN Number</label>
+<input class="w-full px-4 py-2 bg-slate-50 dark:bg-slate-800 border-none rounded-lg focus:ring-2 focus:ring-primary text-sm font-mono" type="text" value="27AAACA1234A1Z5"/>
+</div>
+</div>
+<!-- Line Items Table -->
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<h3 class="font-bold text-slate-900 dark:text-white">Line Items</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+<span class="material-symbols-outlined text-sm">add_circle</span>
+                                Add Row
+                            </button>
+</div>
+<div class="border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden">
+<table class="w-full text-left text-sm">
+<thead class="bg-slate-50 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-800">
+<tr>
+<th class="px-4 py-3 font-bold text-slate-600 dark:text-slate-400">Description</th>
+<th class="px-4 py-3 font-bold text-slate-600 dark:text-slate-400">HSN/SAC</th>
+<th class="px-4 py-3 font-bold text-slate-600 dark:text-slate-400 w-20">Qty</th>
+<th class="px-4 py-3 font-bold text-slate-600 dark:text-slate-400 w-32">Rate</th>
+<th class="px-4 py-3 font-bold text-slate-600 dark:text-slate-400">Total</th>
+<th class="px-4 py-3"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr>
+<td class="px-4 py-3"><input class="w-full bg-transparent border-none p-0 focus:ring-0" type="text" value="Software Consultation"/></td>
+<td class="px-4 py-3"><input class="w-full bg-transparent border-none p-0 focus:ring-0 font-mono text-xs" type="text" value="998311"/></td>
+<td class="px-4 py-3"><input class="w-full bg-transparent border-none p-0 focus:ring-0" type="number" value="20"/></td>
+<td class="px-4 py-3"><input class="w-full bg-transparent border-none p-0 focus:ring-0" type="text" value="₹ 4,500"/></td>
+<td class="px-4 py-3 font-semibold">₹ 90,000</td>
+<td class="px-4 py-3 text-slate-400 hover:text-red-500 cursor-pointer"><span class="material-symbols-outlined">delete</span></td>
+</tr>
+<tr>
+<td class="px-4 py-3"><input class="w-full bg-transparent border-none p-0 focus:ring-0" type="text" value="Cloud Hosting (Annual)"/></td>
+<td class="px-4 py-3"><input class="w-full bg-transparent border-none p-0 focus:ring-0 font-mono text-xs" type="text" value="998315"/></td>
+<td class="px-4 py-3"><input class="w-full bg-transparent border-none p-0 focus:ring-0" type="number" value="1"/></td>
+<td class="px-4 py-3"><input class="w-full bg-transparent border-none p-0 focus:ring-0" type="text" value="₹ 12,000"/></td>
+<td class="px-4 py-3 font-semibold">₹ 12,000</td>
+<td class="px-4 py-3 text-slate-400 hover:text-red-500 cursor-pointer"><span class="material-symbols-outlined">delete</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Tax Configuration -->
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-4 flex gap-6">
+<div class="flex-1 space-y-2">
+<label class="text-xs font-bold text-primary uppercase">GST Scheme</label>
+<select class="w-full bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-sm">
+<option>Intra-state (CGST + SGST @ 18%)</option>
+<option>Inter-state (IGST @ 18%)</option>
+<option>Exempted</option>
+</select>
+</div>
+<div class="flex-1 space-y-2">
+<label class="text-xs font-bold text-primary uppercase">TDS Percentage</label>
+<div class="flex items-center bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-3">
+<input class="w-full border-none p-2 text-sm focus:ring-0 bg-transparent" type="text" value="10"/>
+<span class="text-slate-400">%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Side: PDF Preview -->
+<div class="w-1/2 bg-slate-100 dark:bg-slate-950 flex flex-col items-center overflow-y-auto py-10 px-6">
+<div class="flex items-center gap-4 mb-6 w-full max-w-[595px]">
+<span class="text-xs font-bold text-slate-400 uppercase">Live Preview (A4)</span>
+<div class="h-px flex-1 bg-slate-200 dark:bg-slate-800"></div>
+<button class="bg-white dark:bg-slate-800 p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">download</span>
+</button>
+<button class="bg-white dark:bg-slate-800 p-2 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">print</span>
+</button>
+</div>
+<!-- High Fidelity PDF Simulation -->
+<div class="preview-paper w-full max-w-[595px] bg-white text-slate-900 p-10 flex flex-col relative overflow-hidden">
+<!-- Invoice Header -->
+<div class="flex justify-between items-start mb-10">
+<div class="space-y-4">
+<div class="bg-primary/10 text-primary w-12 h-12 flex items-center justify-center rounded-lg font-black text-xl">L</div>
+<div>
+<h3 class="font-bold text-lg uppercase leading-none">Lucid Business Solutions</h3>
+<p class="text-[10px] text-slate-500 max-w-[200px] mt-1">123 Business Hub, BKC, Mumbai, Maharashtra - 400051<br/>GSTIN: 27AABCL1234L1ZE</p>
+</div>
+</div>
+<div class="text-right">
+<h2 class="text-3xl font-black text-slate-200 uppercase tracking-tighter mb-2">TAX INVOICE</h2>
+<p class="text-xs font-bold">INV-2023-0042</p>
+<p class="text-xs text-slate-500">Date: 24 Oct 2023</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8 mb-10 pb-8 border-b border-slate-100">
+<div>
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2">Bill To</p>
+<p class="text-xs font-bold">Acme Corp Solutions</p>
+<p class="text-[10px] text-slate-500 leading-relaxed mt-1">Industrial Area, Phase 7, Mohali,<br/>Punjab - 160055<br/>GSTIN: 27AAACA1234A1Z5</p>
+</div>
+<div class="flex justify-end">
+<div class="text-right">
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-2">Bank Details</p>
+<p class="text-[10px] text-slate-500"><span class="font-bold">A/C:</span> 9876543210123</p>
+<p class="text-[10px] text-slate-500"><span class="font-bold">IFSC:</span> HDFC0001234</p>
+<p class="text-[10px] text-slate-500"><span class="font-bold">Branch:</span> Mumbai Central</p>
+</div>
+</div>
+</div>
+<!-- Line Items -->
+<div class="flex-1">
+<table class="w-full text-left text-[11px] mb-8">
+<thead class="border-y border-slate-900">
+<tr>
+<th class="py-2 px-1">#</th>
+<th class="py-2 px-1">Description</th>
+<th class="py-2 px-1">HSN/SAC</th>
+<th class="py-2 px-1 text-right">Qty</th>
+<th class="py-2 px-1 text-right">Rate</th>
+<th class="py-2 px-1 text-right">Amount</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100">
+<tr>
+<td class="py-3 px-1">1</td>
+<td class="py-3 px-1 font-semibold">Software Consultation Services</td>
+<td class="py-3 px-1">998311</td>
+<td class="py-3 px-1 text-right">20.00</td>
+<td class="py-3 px-1 text-right">4,500.00</td>
+<td class="py-3 px-1 text-right">90,000.00</td>
+</tr>
+<tr>
+<td class="py-3 px-1">2</td>
+<td class="py-3 px-1 font-semibold">Cloud Hosting Subscription</td>
+<td class="py-3 px-1">998315</td>
+<td class="py-3 px-1 text-right">1.00</td>
+<td class="py-3 px-1 text-right">12,000.00</td>
+<td class="py-3 px-1 text-right">12,000.00</td>
+</tr>
+</tbody>
+</table>
+<div class="flex justify-end">
+<div class="w-64 space-y-2 border-t border-slate-900 pt-4">
+<div class="flex justify-between text-[11px]">
+<span>Sub-Total</span>
+<span class="font-bold">₹ 1,02,000.00</span>
+</div>
+<div class="flex justify-between text-[11px]">
+<span>CGST (9%)</span>
+<span>₹ 9,180.00</span>
+</div>
+<div class="flex justify-between text-[11px]">
+<span>SGST (9%)</span>
+<span>₹ 9,180.00</span>
+</div>
+<div class="flex justify-between text-[12px] pt-2 border-t border-slate-100 bg-slate-50 p-2 font-black">
+<span>Grand Total</span>
+<span>₹ 1,20,360.00</span>
+</div>
+<p class="text-[9px] text-right italic text-slate-400 mt-2">Rupees One Lakh Twenty Thousand Three Hundred Sixty Only</p>
+</div>
+</div>
+</div>
+<!-- Footer & QR -->
+<div class="flex justify-between items-end mt-12 border-t border-slate-100 pt-8">
+<div class="flex gap-4 items-center">
+<div class="w-20 h-20 border border-slate-200 p-1">
+<img alt="IRN QR Code" data-alt="GST IRN compliant QR code for verification" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXnZ5phlsgB07WB_WtjQu0kcbrOOfxbgDYBFMlDcO_8E0II9lBcoJ2V4UjM0VLfYE-wJ9Msbo5cbY1WDpxU5QWv5ZWkLY7kiz41_Ekmbs3cIxq8-r-3yZtPea-rscAt3_t8Hb3rnV_jUes20lhx0397691zCzIO0pydDFN-V4CWPyRtADDQANLV3MiU_RKyGUo1TUXETZ8WRMzHalO7Ha2i3lpam8QLojxIrKPjk7xOlA3bh9lhDopHVmNf6Ba3z2t9E0vu740wQ"/>
+</div>
+<div>
+<p class="text-[8px] font-bold text-slate-400 uppercase mb-1">IRN Info</p>
+<p class="text-[8px] font-mono break-all w-32 leading-tight">823e4c02f1...92bd30a11</p>
+<p class="text-[9px] mt-2 font-bold text-primary">Certified Digitally</p>
+</div>
+</div>
+<div class="text-right">
+<div class="h-12 w-32 flex items-center justify-center opacity-70 mb-2">
+<img alt="Signature" data-alt="Digital signature handwriting of authorized signatory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGeflPlSS9SDYPKWWMdpM6pDJKhkKtadM3aH16KlrOqVwtTW9Nmo8vkdGZm6haXvKRJWTMtDPxtOaP_pcCbm3t3-ioWVsghB2NW2Qmu4N1syVdgwWRZyPdemIwlZvsIvGDuR9-nA7T1h4wIaBNoLnyingx9upTfFP1v49qCdyWDk-N6L7xCWbHDxB8jCAZQj1Db2rBRhSQ1gEcLS0EhpH4f0zZPSVZpxPivqicU5cjbO_gpO2C1s9BuqBGckbJdpOCw9PepIThwQ"/>
+</div>
+<div class="border-t border-slate-300 w-48 ml-auto"></div>
+<p class="text-[10px] font-bold mt-1">Authorized Signatory</p>
+</div>
+</div>
+</div>
+<p class="mt-6 text-slate-400 text-xs text-center leading-relaxed">
+                    This is a real-time preview of your GST-compliant document.<br/> 
+                    All taxes and HSN totals are calculated according to current Indian Tax Laws.
+                </p>
+</div>
+</main>
+<!-- Bottom Status Bar -->
+<footer class="h-10 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between px-6 text-[10px] font-bold text-slate-500 uppercase tracking-widest">
+<div class="flex items-center gap-6">
+<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span> Auto-Saving to Cloud</span>
+<span>Currency: INR (₹)</span>
+</div>
+<div class="flex items-center gap-6">
+<span>Total Items: 2</span>
+<span>Tax Engine: v2.4.0</span>
+<span class="text-primary hover:text-primary/80 cursor-pointer">Help &amp; Documentation</span>
+</div>
+</footer>
+</div>
+</body></html>

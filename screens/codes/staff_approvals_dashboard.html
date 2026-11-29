@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Staff Approvals Dashboard | GST Secure</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            .custom-scrollbar::-webkit-scrollbar {
+                width: 6px;
+            }
+            .custom-scrollbar::-webkit-scrollbar-track {
+                background: transparent;
+            }
+            .custom-scrollbar::-webkit-scrollbar-thumb {
+                background: #e2e8f0;
+                border-radius: 10px;
+            }
+            .dark .custom-scrollbar::-webkit-scrollbar-thumb {
+                background: #334155;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="layout-container flex h-full grow flex-col filter blur-sm pointer-events-none select-none">
+<main class="flex-1 p-10 max-w-7xl mx-auto w-full">
+<h1 class="text-2xl font-bold mb-6">Staff Management Dashboard</h1>
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl overflow-hidden shadow-sm">
+<table class="w-full text-left">
+<thead class="bg-slate-50 dark:bg-slate-800/50">
+<tr class="text-xs uppercase text-slate-500 font-bold border-b border-slate-200 dark:border-slate-800">
+<th class="px-6 py-4">Staff Name</th>
+<th class="px-6 py-4">Request Reason</th>
+<th class="px-6 py-4">Date Requested</th>
+<th class="px-6 py-4 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr>
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-white">Rahul Sharma</td>
+<td class="px-6 py-4">Billing &amp; Invoicing</td>
+<td class="px-6 py-4">Oct 24, 2023</td>
+<td class="px-6 py-4 text-right">
+<button class="bg-primary text-white px-4 py-2 rounded-lg font-semibold">Approve</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</main>
+</div>
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+<div class="w-full max-w-[560px] bg-white dark:bg-slate-900 rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col max-h-[90vh]">
+<div class="px-6 py-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-primary/10 text-primary rounded-lg">
+<span class="material-symbols-outlined block text-2xl">manage_accounts</span>
+</div>
+<div>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Set Permissions for Rahul Sharma</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400">Configure role-based access before final approval</p>
+</div>
+</div>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto p-6 custom-scrollbar space-y-8">
+<section>
+<div class="flex items-center gap-2 mb-4 text-primary">
+<span class="material-symbols-outlined text-xl">receipt_long</span>
+<h4 class="font-bold text-sm uppercase tracking-wider">Sales &amp; Invoicing</h4>
+</div>
+<div class="space-y-3 bg-slate-50 dark:bg-slate-800/40 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">Create Invoices</span>
+<span class="text-xs text-slate-500">Allow user to generate and send GST invoices</span>
+</label>
+<input checked="" class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="h-px bg-slate-200/50 dark:bg-slate-700/50"></div>
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">View Sales Reports</span>
+<span class="text-xs text-slate-500">Access to daily and monthly sales analytics</span>
+</label>
+<input checked="" class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="h-px bg-slate-200/50 dark:bg-slate-700/50"></div>
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">Edit Pricing</span>
+<span class="text-xs text-slate-500">Override item prices and apply discounts</span>
+</label>
+<input class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-2 mb-4 text-primary">
+<span class="material-symbols-outlined text-xl">inventory_2</span>
+<h4 class="font-bold text-sm uppercase tracking-wider">Inventory</h4>
+</div>
+<div class="space-y-3 bg-slate-50 dark:bg-slate-800/40 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">View Stock</span>
+<span class="text-xs text-slate-500">Monitor real-time inventory levels</span>
+</label>
+<input checked="" class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="h-px bg-slate-200/50 dark:bg-slate-700/50"></div>
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">Adjust Inventory</span>
+<span class="text-xs text-slate-500">Manually update stock counts and write-offs</span>
+</label>
+<input class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="h-px bg-slate-200/50 dark:bg-slate-700/50"></div>
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">Batch Management</span>
+<span class="text-xs text-slate-500">Manage expiry dates and batch numbering</span>
+</label>
+<input class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-2 mb-4 text-primary">
+<span class="material-symbols-outlined text-xl">gavel</span>
+<h4 class="font-bold text-sm uppercase tracking-wider">Compliance</h4>
+</div>
+<div class="space-y-3 bg-slate-50 dark:bg-slate-800/40 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">View GST Returns</span>
+<span class="text-xs text-slate-500">Read-only access to GSTR-1 and GSTR-3B filings</span>
+</label>
+<input class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="h-px bg-slate-200/50 dark:bg-slate-700/50"></div>
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">ITC Reconciliation</span>
+<span class="text-xs text-slate-500">Match purchase register with GSTR-2B</span>
+</label>
+<input class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="h-px bg-slate-200/50 dark:bg-slate-700/50"></div>
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">Generate E-Way Bills</span>
+<span class="text-xs text-slate-500">Create movement documents for high-value goods</span>
+</label>
+<input class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center gap-2 mb-4 text-primary">
+<span class="material-symbols-outlined text-xl">account_balance_wallet</span>
+<h4 class="font-bold text-sm uppercase tracking-wider">Financials</h4>
+</div>
+<div class="space-y-3 bg-slate-50 dark:bg-slate-800/40 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">View Bank Statements</span>
+<span class="text-xs text-slate-500">Access synced bank transaction history</span>
+</label>
+<input class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="h-px bg-slate-200/50 dark:bg-slate-700/50"></div>
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">Expense Entry</span>
+<span class="text-xs text-slate-500">Log petty cash and operational expenditures</span>
+</label>
+<input checked="" class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+<div class="h-px bg-slate-200/50 dark:bg-slate-700/50"></div>
+<div class="flex items-center justify-between">
+<label class="flex flex-col">
+<span class="text-sm font-semibold text-slate-800 dark:text-slate-200">Loan Applications</span>
+<span class="text-xs text-slate-500">Apply for business credit within the platform</span>
+</label>
+<input class="w-10 h-5 rounded-full bg-slate-200 text-primary border-none focus:ring-primary focus:ring-offset-0 transition-all cursor-pointer" type="checkbox"/>
+</div>
+</div>
+</section>
+</div>
+<div class="p-6 border-t border-slate-100 dark:border-slate-800 flex items-center justify-end gap-3 bg-white dark:bg-slate-900">
+<button class="px-6 h-11 rounded-lg text-slate-600 dark:text-slate-400 font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                Cancel
+            </button>
+<button class="px-8 h-11 bg-primary hover:bg-primary/90 text-white rounded-lg font-bold shadow-lg shadow-primary/20 transition-all flex items-center gap-2">
+<span>Save &amp; Approve</span>
+<span class="material-symbols-outlined text-xl">check_circle</span>
+</button>
+</div>
+<div class="bg-slate-50 dark:bg-slate-800/50 p-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-center gap-2 text-[10px] text-slate-500 dark:text-slate-400 uppercase tracking-widest font-bold">
+<span class="material-symbols-outlined text-sm text-green-600">verified_user</span>
+<span>Secure Role Configuration Protocol</span>
+</div>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Responsive GSTIN Error Correction Center</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        @layer base {
+            :root {
+                --primary: #1d50c9;
+                --background-light: #f6f6f8;
+                --background-dark: #111621;
+            }
+        }#fix-modal:checked ~ #modal-container {
+            display: flex;
+        }
+        #sidebar-toggle:checked ~ #sidebar-mobile {
+            transform: translateX(0);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1d50c9",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<input class="hidden" id="sidebar-toggle" type="checkbox"/>
+<main class="flex flex-1 overflow-hidden relative">
+<section class="flex-1 flex flex-col bg-slate-50 dark:bg-slate-900/50 p-4 lg:p-6 overflow-y-auto">
+<div class="lg:hidden flex gap-3 mb-6 overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex-shrink-0 bg-red-50 dark:bg-red-900/10 border border-red-100 dark:border-red-900/20 p-3 rounded-xl min-w-[140px]">
+<div class="text-red-600 text-xs font-bold uppercase mb-1">Errors</div>
+<div class="text-2xl font-black text-red-600">12</div>
+</div>
+<div class="flex-shrink-0 bg-emerald-50 dark:bg-emerald-900/10 border border-emerald-100 dark:border-emerald-900/20 p-3 rounded-xl min-w-[140px]">
+<div class="text-emerald-600 text-xs font-bold uppercase mb-1">Suggested</div>
+<div class="text-2xl font-black text-emerald-600">10</div>
+</div>
+</div>
+<div class="mb-6">
+<div class="flex justify-between items-center lg:items-end">
+<div>
+<h1 class="text-xl lg:text-3xl font-black text-slate-900 dark:text-slate-100 tracking-tight">GSTIN Workbench</h1>
+<p class="text-slate-500 text-xs lg:text-sm mt-1">Review mismatched filing details.</p>
+</div>
+<button class="hidden lg:flex items-center gap-2 px-4 py-2 text-sm font-semibold bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded shadow-sm hover:bg-slate-50">
+<span class="material-symbols-outlined text-sm">sync</span> Sync Data
+                    </button>
+</div>
+</div>
+<div class="hidden lg:block bg-white dark:bg-slate-800 rounded shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-slate-50 dark:bg-slate-900/50 border-b border-slate-200 dark:border-slate-700">
+<th class="px-6 py-3 text-xs font-bold uppercase tracking-wider text-slate-500">Invoice</th>
+<th class="px-6 py-3 text-xs font-bold uppercase tracking-wider text-slate-500">Business Name</th>
+<th class="px-6 py-3 text-xs font-bold uppercase tracking-wider text-slate-500">Proposed Correct GSTIN</th>
+<th class="px-6 py-3 text-xs font-bold uppercase tracking-wider text-slate-500 text-right">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-700/50">
+<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-700/30 transition-colors group">
+<td class="px-6 py-4 text-sm font-medium">INV-2024-001</td>
+<td class="px-6 py-4 text-sm font-semibold">Acme Corp Ltd.</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2 text-emerald-600 font-mono text-xs font-bold">
+                                    27AAAAA0000A1Z1
+                                    <span class="material-symbols-outlined text-xs">auto_fix_high</span>
+</div>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="bg-primary text-white px-4 py-1.5 rounded text-xs font-bold hover:bg-primary/90 transition-opacity">Validate &amp; Fix</button>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-700/30 transition-colors group">
+<td class="px-6 py-4 text-sm font-medium">INV-2024-042</td>
+<td class="px-6 py-4 text-sm font-semibold">Globex Logistics</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2 text-emerald-600 font-mono text-xs font-bold">
+                                    19BBBBB1111B2Z3
+                                    <span class="material-symbols-outlined text-xs">auto_fix_high</span>
+</div>
+</td>
+<td class="px-6 py-4 text-right">
+<button class="bg-primary text-white px-4 py-1.5 rounded text-xs font-bold hover:bg-primary/90 transition-opacity">Validate &amp; Fix</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="lg:hidden space-y-4">
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-3">
+<div>
+<span class="text-[10px] font-bold text-slate-400 uppercase">INV-2024-001</span>
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Acme Corp Ltd.</h4>
+</div>
+<span class="bg-red-100 text-red-600 text-[10px] px-2 py-0.5 rounded-full font-bold">Mismatched</span>
+</div>
+<div class="flex items-center gap-2 p-2 bg-slate-50 dark:bg-slate-900 rounded mb-4">
+<span class="material-symbols-outlined text-emerald-500 text-sm">auto_fix_high</span>
+<div class="text-xs">
+<span class="text-slate-400">Suggest: </span>
+<span class="font-mono font-bold text-emerald-600">27AAAA...1Z1</span>
+</div>
+</div>
+<label class="block w-full text-center bg-primary text-white font-bold py-2.5 rounded-lg text-sm cursor-pointer" for="fix-modal">Fix</label>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-3">
+<div>
+<span class="text-[10px] font-bold text-slate-400 uppercase">INV-2024-042</span>
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Globex Logistics</h4>
+</div>
+<span class="bg-red-100 text-red-600 text-[10px] px-2 py-0.5 rounded-full font-bold">Mismatched</span>
+</div>
+<div class="flex items-center gap-2 p-2 bg-slate-50 dark:bg-slate-900 rounded mb-4">
+<span class="material-symbols-outlined text-emerald-500 text-sm">auto_fix_high</span>
+<div class="text-xs">
+<span class="text-slate-400">Suggest: </span>
+<span class="font-mono font-bold text-emerald-600">19BBBB...2Z3</span>
+</div>
+</div>
+<button class="w-full bg-primary text-white font-bold py-2.5 rounded-lg text-sm">Fix</button>
+</div>
+</div>
+</section>
+<aside class="hidden md:flex w-80 lg:w-96 flex-col border-l border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark shrink-0 overflow-y-auto" id="party-panel">
+<div class="p-6 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<h3 class="text-sm font-bold text-slate-900 dark:text-slate-100 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">contacts</span>
+                    Party Master
+                </h3>
+<button class="md:hidden lg:hidden text-slate-400">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-6 space-y-6">
+<div class="flex flex-col items-center">
+<div class="size-16 rounded-lg bg-primary/10 flex items-center justify-center text-primary text-2xl font-black mb-3">
+                        AC
+                    </div>
+<h4 class="font-bold text-slate-900 dark:text-slate-100 text-center">Acme Corp Ltd.</h4>
+<p class="text-xs text-slate-500">ID: PART-77621</p>
+</div>
+<div class="space-y-4">
+<div>
+<label class="block text-[10px] font-black uppercase text-slate-400 mb-1">Permanent Record</label>
+<div class="relative">
+<input class="w-full text-sm font-mono bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded px-3 py-2 text-emerald-600 font-bold" type="text" value="27AAAAA0000A1Z1"/>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-emerald-500 text-sm">verified</span>
+</div>
+</div>
+<div>
+<label class="block text-[10px] font-black uppercase text-slate-400 mb-1">Recent Errors</label>
+<div class="text-xs p-3 rounded bg-red-50 dark:bg-red-900/10 text-red-600 border border-red-100 dark:border-red-900/20">
+                            Party has 3 consecutive mismatched filings.
+                        </div>
+</div>
+</div>
+<div class="pt-4 space-y-2">
+<button class="w-full bg-slate-900 dark:bg-slate-100 dark:text-slate-900 text-white font-bold py-2.5 rounded text-sm">Update Record</button>
+</div>
+</div>
+<div class="mt-auto p-6 bg-slate-50 dark:bg-slate-900/30">
+<div class="flex justify-between items-center text-xs text-slate-500 mb-2">
+<span>Compliance Score</span>
+<span class="font-bold text-slate-900 dark:text-slate-100">88/100</span>
+</div>
+<div class="w-full h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[88%] rounded-full"></div>
+</div>
+</div>
+</aside>
+</main>
+<button class="lg:hidden fixed bottom-6 right-6 h-14 w-14 rounded-full bg-primary text-white shadow-xl flex items-center justify-center z-40">
+<span class="material-symbols-outlined">sync</span>
+</button>
+<input class="hidden" id="fix-modal" type="checkbox"/>
+<div class="hidden fixed inset-0 z-[60] flex-col justify-end bg-black/60 lg:hidden" id="modal-container">
+<label class="flex-1" for="fix-modal"></label>
+<div class="bg-white dark:bg-slate-900 rounded-t-2xl p-6 w-full max-h-[80vh] overflow-y-auto">
+<div class="w-12 h-1.5 bg-slate-200 dark:bg-slate-700 rounded-full mx-auto mb-6"></div>
+<h3 class="text-xl font-black mb-1">Fix GSTIN Entry</h3>
+<p class="text-slate-500 text-sm mb-6">INV-2024-001 • Acme Corp Ltd.</p>
+<div class="space-y-4 mb-8">
+<div class="p-4 rounded-xl bg-red-50 dark:bg-red-900/10 border border-red-100 dark:border-red-900/20">
+<label class="block text-[10px] font-bold text-red-600 uppercase mb-1">Current Entry</label>
+<div class="font-mono text-lg font-bold text-red-700">27AAAAA0000A1Z5</div>
+</div>
+<div class="flex justify-center -my-2">
+<div class="h-8 w-8 rounded-full bg-white dark:bg-slate-800 border-4 border-slate-50 dark:border-slate-900 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary text-xl">arrow_downward</span>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-emerald-50 dark:bg-emerald-900/10 border border-emerald-100 dark:border-emerald-900/20">
+<div class="flex justify-between items-start mb-1">
+<label class="block text-[10px] font-bold text-emerald-600 uppercase">AI Suggested</label>
+<span class="bg-emerald-600 text-white text-[8px] px-1.5 py-0.5 rounded-full">98% Match</span>
+</div>
+<div class="font-mono text-lg font-bold text-emerald-700">27AAAAA0000A1Z1</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<label class="text-center py-3 border border-slate-200 dark:border-slate-700 rounded-xl font-bold text-sm cursor-pointer" for="fix-modal">Cancel</label>
+<button class="bg-primary text-white py-3 rounded-xl font-bold text-sm shadow-lg shadow-primary/20">Apply &amp; Sync</button>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stock Alerts &amp; Reorder Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header -->
+<main class="flex flex-col flex-1 px-40 py-8">
+<!-- Hero Title -->
+<div class="flex flex-wrap justify-between items-end gap-4 mb-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-black leading-tight tracking-tight">Stock Alerts &amp; Reorder Settings</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl">Manage your inventory thresholds, automated reordering, and real-time GST compliance syncing.</p>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex flex-col">
+<span class="text-xs font-bold text-slate-500 uppercase tracking-wider">Real-time Syncing</span>
+<span class="text-sm font-semibold text-slate-900 dark:text-slate-100">Auto-Deduct on Invoice</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full rtl:peer-checked:after:-translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:start-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<div class="grid grid-cols-12 gap-8">
+<!-- Left Column: Table and Config -->
+<div class="col-span-8 flex flex-col gap-6">
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+<div class="px-6 py-5 border-b border-slate-100 dark:border-slate-800 flex justify-between items-center">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold">Low Stock Configuration</h2>
+<button class="text-primary text-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+                                Filter Thresholds
+                            </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-slate-50 dark:bg-slate-800/50">
+<tr>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">Item Details</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">Current Stock</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">Min. Threshold</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">Status</th>
+<th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-900 dark:text-slate-100">Fresh Chicken Breast</span>
+<span class="text-xs text-slate-500">Batch #402 • Perishable</span>
+</div>
+</td>
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-slate-100">2 kg</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<input class="w-16 h-8 rounded border-slate-200 dark:border-slate-700 bg-transparent text-sm focus:ring-primary focus:border-primary" type="number" value="5"/>
+<span class="text-xs text-slate-500">kg</span>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-400">
+                                                Low Stock
+                                            </span>
+</td>
+<td class="px-6 py-4">
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-900 dark:text-slate-100">Organic Eggs</span>
+<span class="text-xs text-slate-500">Batch #118 • Grocery</span>
+</div>
+</td>
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-slate-100">45 units</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<input class="w-16 h-8 rounded border-slate-200 dark:border-slate-700 bg-transparent text-sm focus:ring-primary focus:border-primary" type="number" value="20"/>
+<span class="text-xs text-slate-500">units</span>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-400">
+                                                In Stock
+                                            </span>
+</td>
+<td class="px-6 py-4">
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-900 dark:text-slate-100">Cooking Oil (Sunflower)</span>
+<span class="text-xs text-slate-500">Batch #905 • Bulk</span>
+</div>
+</td>
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-slate-100">3 L</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<input class="w-16 h-8 rounded border-slate-200 dark:border-slate-700 bg-transparent text-sm focus:ring-primary focus:border-primary" type="number" value="10"/>
+<span class="text-xs text-slate-500">L</span>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-orange-100 text-orange-800 dark:bg-orange-900/30 dark:text-orange-400">
+                                                Critical
+                                            </span>
+</td>
+<td class="px-6 py-4">
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Quick Reorder List -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="px-6 py-5 border-b border-slate-100 dark:border-slate-800">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold">Quick Reorder Suggestions</h2>
+<p class="text-sm text-slate-500">Based on past 30 days consumption &amp; current stock levels.</p>
+</div>
+<div class="p-6 grid grid-cols-2 gap-4">
+<div class="flex items-center justify-between p-4 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700">
+<div class="flex gap-3 items-center">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-slate-900 dark:text-slate-100">Chicken Breast</span>
+<span class="text-xs text-slate-500">Suggesting: +15 kg</span>
+</div>
+</div>
+<button class="px-4 py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+<div class="flex items-center justify-between p-4 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700">
+<div class="flex gap-3 items-center">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-slate-900 dark:text-slate-100">Cooking Oil</span>
+<span class="text-xs text-slate-500">Suggesting: +20 L</span>
+</div>
+</div>
+<button class="px-4 py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/90 transition-colors">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Alerts & Preview -->
+<div class="col-span-4 flex flex-col gap-6">
+<div class="bg-primary text-white rounded-xl p-6 shadow-lg shadow-primary/20 relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-white/80">info</span>
+<span class="text-sm font-semibold uppercase tracking-widest opacity-80">Dashboard Tip</span>
+</div>
+<p class="text-lg font-medium leading-relaxed mb-6">Lowering thresholds for high-volume items helps maintain healthier cash flow while staying compliant.</p>
+<button class="bg-white text-primary px-4 py-2 rounded-lg text-sm font-bold shadow-sm hover:bg-slate-100 transition-colors">Learn More</button>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]">trending_down</span>
+</div>
+</div>
+<!-- Push Notification Preview -->
+<div class="flex flex-col gap-3">
+<h3 class="text-sm font-bold text-slate-500 uppercase px-1">Notification Preview</h3>
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-md flex gap-4">
+<div class="h-12 w-12 flex-shrink-0 bg-orange-100 dark:bg-orange-900/30 text-orange-600 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">warning</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="text-xs font-bold text-slate-500">Now</span>
+<span class="material-symbols-outlined text-sm text-slate-300">close</span>
+</div>
+<h4 class="text-sm font-bold text-slate-900 dark:text-slate-100 leading-tight">⚠️ Low Stock Alert: Fresh Chicken Breast (Batch #402)</h4>
+<p class="text-xs text-slate-600 dark:text-slate-400">Only 2kg left! Threshold set at 5kg. Reorder recommended.</p>
+<div class="flex gap-2 mt-2">
+<button class="text-xs font-bold text-primary px-3 py-1.5 bg-primary/10 rounded hover:bg-primary/20 transition-colors">View Item</button>
+<button class="text-xs font-bold text-slate-600 dark:text-slate-300 px-3 py-1.5 bg-slate-100 dark:bg-slate-800 rounded hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Dismiss</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Expiry Summary -->
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<h3 class="text-slate-900 dark:text-slate-100 font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">history</span>
+                            Recent Expiry Alerts
+                        </h3>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-10 bg-red-500 rounded-full"></div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-slate-900 dark:text-slate-100">Whole Milk 1L</span>
+<span class="text-xs text-slate-500">Expired 2 days ago • 12 units</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-1.5 h-10 bg-orange-500 rounded-full"></div>
+<div class="flex flex-col">
+<span class="text-sm font-semibold text-slate-900 dark:text-slate-100">Greek Yogurt</span>
+<span class="text-xs text-slate-500">Expires in 24h • 5 units</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-2 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                            Manage All Expiries
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

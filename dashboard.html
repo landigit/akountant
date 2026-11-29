@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ownlyst | Screen Directory &amp; Preview Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+    <aside id="sidebar" class="sidebar" aria-label="Categories and screen navigation">
+      <div class="sidebar-brand">
+        <button id="brand-btn" type="button" class="brand-btn" title="Show all screens">
+          <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+            <rect width="24" height="24" fill="#EB0000" />
+            <path fill="#FFFFFF" fill-rule="evenodd" d="M6 6h7v3H9v9H6V6zm5 5h7v7h-3v-4h-4v-3z" />
+          </svg>
+          <span class="brand-wordmark">Ownlyst</span>
+        </button>
+        <span id="total-count" class="brand-count tabular-nums">92</span>
+      </div>
+
+      <div class="sidebar-search">
+        <div class="search-input-wrap">
+          <input
+            id="sidebar-search"
+            type="search"
+            class="search-input"
+            placeholder="Filter categories or screens..."
+            autocomplete="off"
+            aria-label="Filter categories or screens"
+          >
+          <button id="search-clear" type="button" class="search-clear" aria-label="Clear filter">&times;</button>
+        </div>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Screen tree"></nav>
+
+      <div id="sidebar-footer" class="sidebar-footer tabular-nums"></div>
+    </aside>
+
+    <div class="main-shell">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-controls="sidebar"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M3 5h14M3 10h14M3 15h14" />
+            </svg>
+          </button>
+          <nav id="breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb"></nav>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="tab-track" role="group" aria-label="Workspace mode">
+            <button id="btn-view-grid" type="button" class="tab-btn" aria-pressed="true">Grid</button>
+            <button id="btn-view-preview" type="button" class="tab-btn" aria-pressed="false" disabled>Preview</button>
+          </div>
+
+          <div id="viewport-track" class="tab-track viewport-track" role="group" aria-label="Preview viewport" style="display: none;">
+            <button id="btn-vp-desktop" type="button" class="tab-btn" aria-pressed="true">Desktop</button>
+            <button id="btn-vp-mobile" type="button" class="tab-btn" aria-pressed="false">Mobile</button>
+          </div>
+
+          <a id="btn-open-tab" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" style="display: none;">
+            Open Tab
+          </a>
+        </div>
+      </header>
+
+      <main class="workspace-body">
+        <section id="browse-view" class="browse-view" aria-label="Screen catalog">
+          <div class="browse-inner">
+            <div class="page-header">
+              <div>
+                <h1 id="page-title" class="page-title">All Screens</h1>
+                <p id="page-subtitle" class="page-subtitle">Unified screen gallery organized by category and subcategory</p>
+              </div>
+              <div id="page-header-actions" class="page-header-actions">
+                <div id="subcat-tabs" class="tab-track subcat-tabs" role="group" aria-label="Subcategories" style="display: none;"></div>
+                <span id="page-meta-badge" class="page-meta-badge tabular-nums">92 screens</span>
+              </div>
+            </div>
+
+            <div id="screen-grid" class="screen-grid"></div>
+            <div id="empty-state" class="empty-state">No screens match your current category or search filter.</div>
+          </div>
+        </section>
+
+        <section id="viewer-stage" class="viewer-stage" aria-label="Live screen preview">
+          <div class="viewer-sheet">
+            <iframe id="viewer-frame" class="viewer-frame" title="Selected screen preview"></iframe>
+            <div id="viewer-image-fallback" class="viewer-image-fallback">
+              <div id="viewer-image-note" class="viewer-image-note"></div>
+              <img id="viewer-fallback-img" src="" alt="">
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <nav class="mobile-bottom-bar" aria-label="Quick category bar">
+      <button type="button" class="mobile-bottom-btn active" data-quick-cat="ALL">All</button>
+      <button type="button" class="mobile-bottom-btn" data-quick-cat="Billing &amp; Invoicing">Billing</button>
+      <button type="button" class="mobile-bottom-btn" data-quick-cat="Compliance &amp; GST">GST</button>
+      <button type="button" class="mobile-bottom-btn" data-quick-cat="Inventory &amp; Procurement">Stock</button>
+      <button type="button" class="mobile-bottom-btn" data-quick-cat="MENU">Menu</button>
+    </nav>
+  </div>
+
+  <script src="screens-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

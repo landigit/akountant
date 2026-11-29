@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Auto-Statement Configuration</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation -->
+<main class="flex-1 flex overflow-hidden">
+<!-- Sidebar -->
+<!-- Content Area -->
+<div class="flex-1 overflow-y-auto px-8 py-6">
+<div class="max-w-6xl mx-auto">
+<nav class="flex items-center gap-2 text-sm text-slate-500 mb-6">
+<span>Settings</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span>Automation</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-slate-900 dark:text-slate-100 font-medium">Auto-Statement Configuration</span>
+</nav>
+<div class="flex justify-between items-end mb-8">
+<div class="flex flex-col gap-1">
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-black leading-tight tracking-tight">Auto-Statement Configuration</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base">Configure automated monthly statements for your customers via Email and WhatsApp.</p>
+</div>
+<button class="flex items-center justify-center rounded h-11 px-6 bg-primary text-white text-sm font-bold hover:bg-primary/90 transition-colors">
+                                Save Configuration
+                            </button>
+</div>
+<div class="grid grid-cols-12 gap-6">
+<!-- Left Column: Settings -->
+<div class="col-span-12 lg:col-span-7 flex flex-col gap-6">
+<!-- Master Toggle -->
+<section class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold">Enable Automated Monthly Statements</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm">When enabled, customers will receive their ledger balance every month.</p>
+</div>
+<label class="relative flex h-[31px] w-[51px] cursor-pointer items-center rounded-full border-none bg-slate-200 dark:bg-slate-700 p-0.5 has-[:checked]:justify-end has-[:checked]:bg-primary transition-all">
+<div class="h-full w-[27px] rounded-full bg-white shadow-md"></div>
+<input checked="" class="invisible absolute" type="checkbox"/>
+</label>
+</div>
+</section>
+<!-- Schedule -->
+<section class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 flex flex-col gap-4">
+<div class="flex items-center gap-2 text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-primary">calendar_month</span>
+<h3 class="font-bold">Schedule Configuration</h3>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-slate-700 dark:text-slate-300">Send on the</span>
+<select class="form-select rounded border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-slate-100 px-3 py-2 min-w-[80px]">
+<option>1st</option>
+<option>2nd</option>
+<option selected="">5th</option>
+<option>10th</option>
+<option>Last</option>
+</select>
+<span class="text-slate-700 dark:text-slate-300">day of every month at</span>
+<select class="form-select rounded border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-slate-100 px-3 py-2 min-w-[100px]">
+<option selected="">09:00 AM</option>
+<option>12:00 PM</option>
+<option>06:00 PM</option>
+</select>
+</div>
+</section>
+<!-- Recipient Selection -->
+<section class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 flex flex-col gap-4">
+<div class="flex items-center gap-2 text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-primary">person_add</span>
+<h3 class="font-bold">Recipient Selection</h3>
+</div>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<input checked="" class="w-5 h-5 text-primary border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 focus:ring-primary" name="recipient" type="radio"/>
+<span class="text-slate-900 dark:text-slate-100 font-medium">Send to all active customers</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<input class="w-5 h-5 text-primary border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 focus:ring-primary" name="recipient" type="radio"/>
+<span class="text-slate-900 dark:text-slate-100 font-medium">Select specific customer groups</span>
+</label>
+<div class="pl-8 pt-2">
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-full text-xs font-medium border border-slate-200 dark:border-slate-700">Wholesalers</span>
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-full text-xs font-medium border border-slate-200 dark:border-slate-700">Retailers</span>
+<button class="px-3 py-1 text-primary text-xs font-bold hover:underline">+ Add Group</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Message Template Editor -->
+<section class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined text-primary">edit_note</span>
+<h3 class="font-bold">Message Template</h3>
+</div>
+<div class="flex gap-2">
+<button class="px-2 py-1 bg-slate-50 dark:bg-slate-800 text-xs font-medium rounded border border-slate-200 dark:border-slate-700">Email</button>
+<button class="px-2 py-1 text-xs font-medium rounded border border-transparent">WhatsApp</button>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-2">
+<span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded border border-primary/20 cursor-pointer hover:bg-primary/20 transition-colors">{customer_name}</span>
+<span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded border border-primary/20 cursor-pointer hover:bg-primary/20 transition-colors">{balance_due}</span>
+<span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded border border-primary/20 cursor-pointer hover:bg-primary/20 transition-colors">{statement_link}</span>
+<span class="text-xs bg-primary/10 text-primary px-2 py-1 rounded border border-primary/20 cursor-pointer hover:bg-primary/20 transition-colors">{due_date}</span>
+</div>
+<textarea class="form-textarea w-full h-40 rounded border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm focus:ring-primary focus:border-primary p-4" placeholder="Draft your automated message...">Dear {customer_name},
+
+Your monthly account statement for the current period is now available. 
+
+Current Balance: ₹{balance_due}
+Due Date: {due_date}
+
+You can view and download your detailed statement here: {statement_link}
+
+Thank you for your business!
+Regards,
+Accounts Team</textarea>
+</section>
+</div>
+<!-- Right Column: Preview -->
+<div class="col-span-12 lg:col-span-5 flex flex-col gap-6">
+<section class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 flex flex-col sticky top-6">
+<div class="p-6 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
+<h3 class="text-slate-900 dark:text-slate-100 font-bold">Live Preview</h3>
+<span class="text-[10px] uppercase font-black text-slate-400 tracking-widest bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded">Desktop View</span>
+</div>
+<div class="p-6 bg-slate-50 dark:bg-slate-950 min-h-[500px]">
+<!-- Email Mockup -->
+<div class="bg-white dark:bg-slate-900 rounded-lg shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden max-w-sm mx-auto">
+<div class="bg-primary p-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-white text-3xl">account_balance_wallet</span>
+<span class="text-white font-bold text-sm">Statement Notification</span>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex flex-col gap-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Dear Rahul Sharma,</p>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Your monthly account statement for the current period is now available.</p>
+</div>
+<div class="bg-slate-50 dark:bg-slate-800 rounded p-4 border border-slate-100 dark:border-slate-700">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs text-slate-500">Current Balance</span>
+<span class="text-sm font-bold text-slate-900 dark:text-slate-100">₹ 14,250.00</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-xs text-slate-500">Due Date</span>
+<span class="text-sm font-medium text-slate-900 dark:text-slate-100">Sep 15, 2023</span>
+</div>
+</div>
+<a class="block w-full text-center py-2.5 bg-primary text-white text-sm font-bold rounded" href="#">View Statement</a>
+<div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+<p class="text-xs text-slate-500">Regards,<br/>Accounts Team - TechFlow Solutions</p>
+</div>
+</div>
+</div>
+<div class="mt-8 flex flex-col gap-3">
+<button class="flex items-center justify-center gap-2 w-full h-11 border-2 border-primary text-primary font-bold rounded hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm">send</span>
+                                                Send Test Statement
+                                            </button>
+<p class="text-[11px] text-center text-slate-500">A test email will be sent to your primary business address.</p>
+</div>
+</div>
+</section>
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">info</span>
+<div>
+<h4 class="text-sm font-bold text-primary mb-1">Automation Tips</h4>
+<p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">We recommend sending statements on the 1st of every month. Ensure your WhatsApp API is active for instant message delivery.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

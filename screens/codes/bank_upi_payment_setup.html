@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bank &amp; UPI Payment Setup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1435b8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111421",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<main class="flex-1 px-6 py-8 max-w-[1440px] mx-auto w-full">
+<div class="mb-8">
+<h1 class="text-slate-900 dark:text-white text-3xl font-black leading-tight tracking-tight">Bank &amp; UPI Payment Setup</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base mt-1">Configure how you receive payments from your customers on GST-compliant invoices.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<div class="lg:col-span-7 flex flex-col gap-6">
+<section class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary">account_balance</span>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Bank Account Details</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<label class="block">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Account Holder Name</span>
+<input class="mt-1 block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:border-primary focus:ring-primary" placeholder="e.g. Acme Corp Private Limited" type="text"/>
+</label>
+<label class="block">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Bank Name</span>
+<input class="mt-1 block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:border-primary focus:ring-primary" placeholder="e.g. HDFC Bank" type="text"/>
+</label>
+<label class="block">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Account Number</span>
+<input class="mt-1 block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:border-primary focus:ring-primary" placeholder="0000 0000 0000 00" type="text"/>
+</label>
+<label class="block">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">IFSC Code</span>
+<input class="mt-1 block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:border-primary focus:ring-primary" placeholder="HDFC0001234" type="text"/>
+</label>
+</div>
+</section>
+<section class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">qr_code_2</span>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">UPI Integration</h3>
+</div>
+<span class="px-2 py-1 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 text-[10px] font-bold rounded uppercase tracking-wider">Fastest Payment</span>
+</div>
+<div class="space-y-6">
+<label class="block">
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">UPI ID / VPA</span>
+<div class="relative mt-1">
+<input class="block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:border-primary focus:ring-primary pl-4" placeholder="acme@upi" type="text"/>
+<div class="absolute right-3 top-1/2 -translate-y-1/2 flex items-center gap-2">
+<span class="text-[10px] text-slate-400 font-medium">Verified</span>
+<span class="material-symbols-outlined text-green-500 text-sm">verified</span>
+</div>
+</div>
+</label>
+<div class="flex items-start gap-3 p-4 bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">
+<div class="mt-1">
+<input checked="" class="size-4 text-primary focus:ring-primary rounded border-slate-300" id="dynamic-qr" type="checkbox"/>
+</div>
+<div>
+<label class="text-sm font-semibold text-slate-900 dark:text-white cursor-pointer" for="dynamic-qr">Generate Dynamic QR Code</label>
+<p class="text-xs text-slate-500 mt-0.5">Automatically includes the exact invoice amount for one-click customer payments.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary">settings_applications</span>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Settlement Settings</h3>
+</div>
+<div class="space-y-4">
+<p class="text-sm font-medium text-slate-700 dark:text-slate-300">Default Payment Mode on Invoice</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+<label class="relative flex items-center gap-3 p-4 border-2 border-primary bg-primary/5 rounded-xl cursor-pointer">
+<input checked="" class="hidden" name="default-mode" type="radio"/>
+<span class="material-symbols-outlined text-primary">account_balance_wallet</span>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-slate-900 dark:text-white">Both</span>
+<span class="text-[10px] text-slate-500">Bank &amp; UPI</span>
+</div>
+<span class="absolute top-2 right-2 material-symbols-outlined text-primary text-sm">check_circle</span>
+</label>
+<label class="relative flex items-center gap-3 p-4 border-2 border-slate-200 dark:border-slate-800 hover:border-slate-300 rounded-xl cursor-pointer">
+<input class="hidden" name="default-mode" type="radio"/>
+<span class="material-symbols-outlined text-slate-400">account_balance</span>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-slate-900 dark:text-white text-slate-600">Bank Only</span>
+<span class="text-[10px] text-slate-500">Traditional</span>
+</div>
+</label>
+<label class="relative flex items-center gap-3 p-4 border-2 border-slate-200 dark:border-slate-800 hover:border-slate-300 rounded-xl cursor-pointer">
+<input class="hidden" name="default-mode" type="radio"/>
+<span class="material-symbols-outlined text-slate-400">qr_code</span>
+<div class="flex flex-col">
+<span class="text-xs font-bold text-slate-900 dark:text-white text-slate-600">UPI Only</span>
+<span class="text-[10px] text-slate-500">Instant Pay</span>
+</div>
+</label>
+</div>
+</div>
+</section>
+</div>
+<div class="lg:col-span-5 sticky top-24">
+<div class="bg-slate-200 dark:bg-slate-800 rounded-xl p-6 shadow-inner">
+<div class="flex items-center justify-between mb-4 px-2">
+<h4 class="text-sm font-bold text-slate-600 dark:text-slate-400 uppercase tracking-widest">Live Invoice Preview</h4>
+<div class="flex gap-2">
+<button class="size-8 rounded-full bg-white dark:bg-slate-900 flex items-center justify-center text-slate-500 hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">zoom_in</span>
+</button>
+<button class="size-8 rounded-full bg-white dark:bg-slate-900 flex items-center justify-center text-slate-500 hover:text-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">print</span>
+</button>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 aspect-[1/1.4] rounded-sm shadow-xl p-8 flex flex-col relative">
+<div class="flex justify-between items-start border-b border-slate-100 dark:border-slate-800 pb-6">
+<div>
+<div class="size-12 bg-primary rounded flex items-center justify-center text-white mb-4">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<h2 class="text-xl font-black text-slate-900 dark:text-white">INVOICE</h2>
+<p class="text-[10px] text-slate-400 font-bold tracking-widest uppercase">INV-2023-0842</p>
+</div>
+<div class="text-right">
+<p class="text-xs font-bold text-primary">Acme Corp Pvt Ltd</p>
+<p class="text-[10px] text-slate-500 leading-tight">GSTIN: 22AAAAA0000A1Z5<br/>Tech Hub, Ground Floor<br/>Silicon Valley, CA</p>
+</div>
+</div>
+<div class="mt-8 flex-1">
+<div class="grid grid-cols-12 gap-2 border-y border-slate-100 dark:border-slate-800 py-2 mb-2">
+<div class="col-span-8 text-[9px] font-bold text-slate-400 uppercase">Item Description</div>
+<div class="col-span-4 text-[9px] font-bold text-slate-400 uppercase text-right">Amount</div>
+</div>
+<div class="grid grid-cols-12 gap-2 py-1">
+<div class="col-span-8 text-[10px] text-slate-700 dark:text-slate-300">Software Subscription - Annual</div>
+<div class="col-span-4 text-[10px] text-right font-medium text-slate-900 dark:text-white">₹ 45,000.00</div>
+</div>
+<div class="grid grid-cols-12 gap-2 py-1">
+<div class="col-span-8 text-[10px] text-slate-700 dark:text-slate-300">GST (18%)</div>
+<div class="col-span-4 text-[10px] text-right font-medium text-slate-900 dark:text-white">₹ 8,100.00</div>
+</div>
+</div>
+<div class="mt-auto pt-6 border-t border-slate-100 dark:border-slate-800">
+<div class="flex justify-between gap-4">
+<div class="flex-1">
+<p class="text-[9px] font-bold text-slate-400 uppercase mb-2">Payment Details</p>
+<div class="space-y-1">
+<div class="flex items-center gap-1.5">
+<span class="text-[10px] font-bold text-slate-900 dark:text-white">Bank:</span>
+<span class="text-[10px] text-slate-600 dark:text-slate-400">HDFC Bank</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="text-[10px] font-bold text-slate-900 dark:text-white">A/c:</span>
+<span class="text-[10px] text-slate-600 dark:text-slate-400">0000 0000 1234 56</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="text-[10px] font-bold text-slate-900 dark:text-white">IFSC:</span>
+<span class="text-[10px] text-slate-600 dark:text-slate-400">HDFC0001234</span>
+</div>
+<div class="mt-2 flex items-center gap-1.5">
+<span class="text-[10px] font-bold text-primary">UPI ID:</span>
+<span class="text-[10px] text-primary">acme@upi</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center">
+<p class="text-[9px] font-bold text-slate-400 uppercase mb-2">Scan &amp; Pay</p>
+<div class="size-20 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded p-1 flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-slate-400 opacity-50">qr_code_2</span>
+<div class="absolute inset-x-0 bottom-8 flex justify-center pointer-events-none">
+<span class="bg-primary/10 text-primary text-[7px] font-bold px-1 rounded border border-primary/20">Dynamic QR Active</span>
+</div>
+</div>
+</div>
+<div class="text-right flex flex-col justify-end">
+<p class="text-[9px] text-slate-400 font-bold uppercase">Total Payable</p>
+<p class="text-lg font-black text-primary">₹ 53,100.00</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 flex justify-end gap-4 border-t border-slate-200 dark:border-slate-800 pt-8">
+<button class="px-6 py-2 rounded-lg border border-slate-200 dark:border-slate-700 font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                    Discard Changes
+                </button>
+<button class="px-8 py-2 rounded-lg bg-primary text-white font-bold shadow-lg shadow-primary/25 hover:translate-y-[-1px] transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">lock</span>
+                    Securely Save Payment Methods
+                </button>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

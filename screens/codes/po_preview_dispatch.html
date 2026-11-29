@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PO Preview &amp; Dispatch | GST &amp; Compliance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pdf-page {
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+            min-height: 842px;}
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-screen flex-col overflow-hidden">
+<main class="flex-1 flex overflow-hidden">
+<section class="flex-1 overflow-y-auto bg-slate-100 dark:bg-slate-950/50 p-8 flex justify-center">
+<div class="pdf-page w-full max-w-[800px] bg-white dark:bg-slate-900 p-12 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-800">
+<div class="flex justify-between items-start mb-12">
+<div>
+<div class="size-12 bg-primary rounded flex items-center justify-center text-white mb-4">
+<span class="material-symbols-outlined text-2xl font-bold text-white">account_balance_wallet</span>
+</div>
+<h2 class="text-xl font-black text-primary">ACME SOLUTIONS PVT LTD</h2>
+<p class="text-xs text-slate-500 max-w-[200px] mt-1">123 Industrial Hub, Phase II, Bengaluru, Karnataka - 560001</p>
+<p class="text-[10px] font-bold mt-2 text-slate-400 uppercase">GSTIN: 29AAAAA0000A1Z5</p>
+</div>
+<div class="text-right">
+<h3 class="text-3xl font-black text-slate-300 dark:text-slate-700 uppercase">Purchase Order</h3>
+<div class="mt-4 space-y-1">
+<p class="text-xs text-slate-500">PO Number: <span class="font-bold text-slate-900 dark:text-white">#2024-08-112</span></p>
+<p class="text-xs text-slate-500">Date: <span class="font-bold text-slate-900 dark:text-white">Aug 24, 2024</span></p>
+<p class="text-xs text-slate-500">Due Date: <span class="font-bold text-slate-900 dark:text-white">Sep 05, 2024</span></p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12 mb-10 border-t border-slate-100 dark:border-slate-800 pt-8">
+<div>
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3">Vendor Information</p>
+<h4 class="font-bold text-slate-900 dark:text-white">Global Textiles &amp; Fabrics</h4>
+<p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                            Plot No 45, Textile Park,<br/>
+                            Surat, Gujarat - 395003<br/>
+                            GSTIN: 24BBBBB1111B1Z2
+                        </p>
+</div>
+<div>
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3">Ship To</p>
+<h4 class="font-bold text-slate-900 dark:text-white">Acme Warehouse 01</h4>
+<p class="text-xs text-slate-500 mt-1 leading-relaxed">
+                            Warehouse Complex, Gate 4,<br/>
+                            Nelamangala, Bengaluru - 562123
+                        </p>
+</div>
+</div>
+<table class="w-full text-left mb-10">
+<thead>
+<tr class="border-b-2 border-slate-900 dark:border-slate-100 text-[10px] font-black uppercase tracking-wider text-slate-900 dark:text-white">
+<th class="py-3 pr-4">Description / HSN</th>
+<th class="py-3 px-4 text-center">Qty</th>
+<th class="py-3 px-4 text-right">Rate</th>
+<th class="py-3 pl-4 text-right">Amount</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr>
+<td class="py-4 pr-4">
+<p class="text-sm font-bold text-slate-900 dark:text-white">Organic Cotton T-Shirt (White, Large)</p>
+<p class="text-[10px] text-slate-500 font-mono mt-0.5">HSN: 61091000 | SKU: APP-TS-001</p>
+</td>
+<td class="py-4 px-4 text-center text-sm">500 units</td>
+<td class="py-4 px-4 text-right text-sm">₹245.00</td>
+<td class="py-4 pl-4 text-right text-sm font-bold">₹1,22,500.00</td>
+</tr>
+<tr>
+<td class="py-4 pr-4">
+<p class="text-sm font-bold text-slate-900 dark:text-white">Eco-Leather Journal (A5)</p>
+<p class="text-[10px] text-slate-500 font-mono mt-0.5">HSN: 48201010 | SKU: STA-JN-092</p>
+</td>
+<td class="py-4 px-4 text-center text-sm">200 units</td>
+<td class="py-4 px-4 text-right text-sm">₹180.00</td>
+<td class="py-4 pl-4 text-right text-sm font-bold">₹36,000.00</td>
+</tr>
+</tbody>
+</table>
+<div class="flex justify-end">
+<div class="w-64 space-y-2">
+<div class="flex justify-between text-xs">
+<span class="text-slate-500">Subtotal</span>
+<span class="font-bold">₹1,58,500.00</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-slate-500">IGST (12%)</span>
+<span class="font-bold">₹19,020.00</span>
+</div>
+<div class="flex justify-between text-lg font-black border-t border-slate-900 dark:border-slate-100 pt-2 mt-2">
+<span class="text-primary uppercase">Total</span>
+<span class="text-primary">₹1,77,520.00</span>
+</div>
+</div>
+</div>
+<div class="mt-20 flex justify-between items-end border-t border-dashed border-slate-200 dark:border-slate-800 pt-8">
+<div class="space-y-4">
+<div>
+<p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1">Terms &amp; Conditions</p>
+<p class="text-[10px] text-slate-500 max-w-sm">Delivery within 15 days. Quality check upon arrival. Payment terms Net-30.</p>
+</div>
+<div class="flex gap-4">
+<div class="size-16 bg-slate-100 dark:bg-slate-800 rounded flex items-center justify-center border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-slate-400">qr_code_2</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-[9px] font-bold text-slate-400 uppercase tracking-widest">E-Invoice Link</p>
+<p class="text-[10px] text-primary underline">Verify Compliance</p>
+</div>
+</div>
+</div>
+<div class="text-center w-48">
+<div class="h-px bg-slate-300 dark:bg-slate-700 mb-2"></div>
+<p class="text-[10px] font-bold uppercase text-slate-400">Authorized Signatory</p>
+</div>
+</div>
+</div>
+</section>
+<aside class="w-[420px] border-l border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex flex-col shrink-0">
+<div class="p-6 border-b border-slate-200 dark:border-slate-800">
+<h3 class="text-lg font-black tracking-tight text-slate-900 dark:text-white">Sharing Options</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Select channels to dispatch this purchase order.</p>
+</div>
+<div class="flex-1 overflow-y-auto p-6 space-y-6">
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="bg-blue-50 dark:bg-blue-950/30 p-2 rounded text-blue-600">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Send via Email</p>
+<p class="text-xs text-slate-500">To: sales@globaltextiles.com</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="bg-emerald-50 dark:bg-emerald-950/30 p-2 rounded text-emerald-600">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Share via WhatsApp</p>
+<p class="text-xs text-slate-500">+91 98XXX XXXXX</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-emerald-500"></div>
+</label>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="bg-amber-50 dark:bg-amber-950/30 p-2 rounded text-amber-600">
+<span class="material-symbols-outlined">picture_as_pdf</span>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Download PDF</p>
+<p class="text-xs text-slate-500">Save for internal records</p>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-amber-500"></div>
+</label>
+</div>
+</div>
+<div class="pt-4 space-y-4">
+<div class="space-y-1.5">
+<label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Email Message</label>
+<div class="p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-200 dark:border-slate-700">
+<p class="text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                                Dear Team at Global Textiles &amp; Fabrics,<br/><br/>
+                                Please find attached Purchase Order #2024-08-112 from Acme Solutions. We require these items for our restocking cycle. Kindly acknowledge the receipt and share the expected delivery schedule.<br/><br/>
+                                Best regards,<br/>
+                                Procurement Team, Acme
+                            </p>
+</div>
+<p class="text-[10px] text-slate-400 italic text-right mt-1">Auto-generated based on vendor templates.</p>
+</div>
+<div class="flex items-center gap-2 p-2 bg-primary/5 rounded border border-primary/20">
+<span class="material-symbols-outlined text-primary text-sm">attachment</span>
+<span class="text-xs font-medium text-primary">PO_2024_08_112_Acme.pdf (245 KB)</span>
+</div>
+</div>
+</div>
+<div class="p-6 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-3 shadow-lg shadow-primary/20 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">send</span>
+                    Send to Vendor
+                </button>
+<p class="text-center text-[10px] text-slate-400 mt-4 uppercase font-bold tracking-[0.2em]">Compliance Check: Passed ✅</p>
+</div>
+</aside>
+</main>
+</div>
+
+</body></html>

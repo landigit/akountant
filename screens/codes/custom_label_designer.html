@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Custom Label Designer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2b90d",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221e10",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="flex h-full min-h-screen flex-col">
+<!-- Top Navigation Bar -->
+<main class="flex-1 flex flex-col md:flex-row max-w-[1400px] mx-auto w-full gap-6 p-6">
+<!-- Left Column: Label Preview (Visual Canvas) -->
+<div class="flex-1 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div>
+<h1 class="text-2xl font-black tracking-tight">Label Preview</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Real-time visualization of your physical label.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 rounded-lg bg-white border border-slate-200 hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-slate-600">zoom_in</span>
+</button>
+<button class="p-2 rounded-lg bg-white border border-slate-200 hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-slate-600">zoom_out</span>
+</button>
+</div>
+</div>
+<!-- Canvas Container -->
+<div class="bg-slate-200 dark:bg-background-dark/40 rounded-xl p-8 flex items-center justify-center border-2 border-dashed border-primary/20 min-h-[500px]">
+<!-- The actual Label representation -->
+<div class="bg-white text-black w-[400px] h-[250px] rounded shadow-2xl p-6 flex flex-col justify-between relative overflow-hidden ring-1 ring-slate-300">
+<div class="flex justify-between items-start">
+<div class="flex flex-col">
+<span class="text-xs uppercase font-bold tracking-widest text-slate-400">Product Name</span>
+<span class="text-lg font-bold leading-tight">Organic Arabica Coffee Beans - 500g</span>
+</div>
+<div class="text-right">
+<span class="text-xs uppercase font-bold tracking-widest text-slate-400">Price</span>
+<div class="text-xl font-black">₹ 1,249.00</div>
+</div>
+</div>
+<div class="flex justify-center py-2">
+<div class="w-full h-16 bg-white flex flex-col items-center justify-center gap-1">
+<div class="w-full h-10 flex gap-[2px] items-end justify-center">
+<div class="bg-black w-[2px] h-full"></div><div class="bg-black w-[1px] h-full"></div><div class="bg-black w-[3px] h-full"></div><div class="bg-black w-[1px] h-full"></div><div class="bg-black w-[4px] h-full"></div><div class="bg-black w-[1px] h-full"></div><div class="bg-black w-[2px] h-full"></div><div class="bg-black w-[1px] h-full"></div><div class="bg-black w-[2px] h-full"></div><div class="bg-black w-[3px] h-full"></div><div class="bg-black w-[1px] h-full"></div><div class="bg-black w-[2px] h-full"></div><div class="bg-black w-[4px] h-full"></div><div class="bg-black w-[1px] h-full"></div><div class="bg-black w-[2px] h-full"></div><div class="bg-black w-[2px] h-full"></div><div class="bg-black w-[1px] h-full"></div><div class="bg-black w-[3px] h-full"></div><div class="bg-black w-[1px] h-full"></div><div class="bg-black w-[2px] h-full"></div>
+</div>
+<span class="text-[10px] tracking-[4px] font-mono">890123456789</span>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-2 border-t border-slate-100 pt-3">
+<div>
+<span class="block text-[8px] uppercase font-bold text-slate-400">HSN Code</span>
+<span class="text-[10px] font-semibold">090121</span>
+</div>
+<div>
+<span class="block text-[8px] uppercase font-bold text-slate-400">Batch ID</span>
+<span class="text-[10px] font-semibold">#C24-001</span>
+</div>
+<div class="text-right">
+<span class="block text-[8px] uppercase font-bold text-slate-400">Expiry</span>
+<span class="text-[10px] font-semibold">12/2025</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-center gap-4 py-2">
+<div class="flex items-center gap-2 text-xs font-medium text-slate-500">
+<span class="material-symbols-outlined text-sm">straighten</span>
+<span>4" x 2.5" Label Size</span>
+</div>
+<div class="w-1 h-1 bg-slate-300 rounded-full"></div>
+<div class="flex items-center gap-2 text-xs font-medium text-slate-500">
+<span class="material-symbols-outlined text-sm">print</span>
+<span>Standard Thermal Printer</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Controls -->
+<div class="w-full md:w-[400px] flex flex-col gap-4">
+<div class="bg-white dark:bg-background-dark/30 rounded-xl border border-primary/10 shadow-sm flex flex-col h-full overflow-hidden">
+<div class="p-4 border-b border-primary/10 flex items-center justify-between bg-slate-50 dark:bg-slate-800/20">
+<h3 class="font-bold">Elements to Include</h3>
+<button class="text-primary text-xs font-bold hover:underline">Reset All</button>
+</div>
+<div class="flex-1 overflow-y-auto p-4 space-y-3">
+<!-- Element: Product Name -->
+<div class="group flex flex-col gap-3 p-3 bg-white dark:bg-slate-800 border border-primary/20 rounded-lg shadow-sm">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400 cursor-move">drag_indicator</span>
+<div class="flex-1 flex items-center justify-between">
+<span class="font-semibold text-sm">Product Name</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+<!-- Element Submenu -->
+<div class="flex items-center gap-4 pl-8 border-t border-slate-50 pt-2">
+<div class="flex items-center gap-2">
+<span class="text-[11px] text-slate-500 font-medium">Font Size</span>
+<select class="text-xs border-none bg-slate-100 rounded px-1 py-0.5 focus:ring-0">
+<option>Small</option>
+<option selected="">Medium</option>
+<option>Large</option>
+</select>
+</div>
+<button class="flex items-center gap-1 px-2 py-0.5 rounded bg-primary/20 text-slate-900 text-[11px] font-bold">
+<span class="material-symbols-outlined text-xs">format_bold</span> Bold
+                            </button>
+</div>
+</div>
+<!-- Element: Barcode/QR -->
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
+<div class="flex-1 flex items-center justify-between">
+<span class="font-semibold text-sm">Barcode/QR Code</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Element: Price -->
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
+<div class="flex-1 flex items-center justify-between">
+<span class="font-semibold text-sm">Price (MRP)</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Element: HSN Code -->
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
+<div class="flex-1 flex items-center justify-between">
+<span class="font-semibold text-sm">HSN Code</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Element: Batch ID -->
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
+<div class="flex-1 flex items-center justify-between">
+<span class="font-semibold text-sm">Batch ID</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<!-- Element: Expiry Date -->
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
+<div class="flex-1 flex items-center justify-between">
+<span class="font-semibold text-sm">Expiry Date</span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Buttons -->
+<div class="p-4 border-t border-primary/10 grid grid-cols-2 gap-3 bg-white dark:bg-background-dark/80">
+<button class="flex items-center justify-center gap-2 rounded-lg h-12 px-4 border-2 border-primary text-slate-900 font-bold hover:bg-primary/5 transition-all">
+<span class="material-symbols-outlined">save</span>
+                        Save Template
+                    </button>
+<button class="flex items-center justify-center gap-2 rounded-lg h-12 px-4 bg-primary text-slate-900 font-bold shadow-md hover:bg-primary/90 transition-all">
+<span class="material-symbols-outlined">print</span>
+                        Print Current
+                    </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

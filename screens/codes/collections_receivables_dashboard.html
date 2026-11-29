@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#163e9c",
+              "background-light": "#f6f6f8",
+              "background-dark": "#111621",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<title>Collections &amp; Receivables Dashboard</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top Navigation -->
+<main class="flex-1 flex">
+<!-- Sidebar -->
+<!-- Content Area -->
+<div class="flex-1 overflow-y-auto p-8">
+<div class="max-w-6xl mx-auto flex flex-col gap-8">
+<!-- Page Header -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+<div>
+<h1 class="text-3xl font-black text-slate-900 dark:text-white tracking-tight">Collections &amp; Receivables</h1>
+<p class="text-slate-500 dark:text-slate-400">Streamline your debt recovery and track pending payments efficiently.</p>
+</div>
+<button class="flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-lg font-bold hover:bg-primary/90 transition-all shadow-lg shadow-primary/25">
+<span class="material-symbols-outlined text-xl">add</span>
+<span>Record Payment</span>
+</button>
+</div>
+<!-- Summary Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col gap-2">
+<div class="flex justify-between items-center mb-1">
+<span class="text-sm font-semibold text-slate-500 dark:text-slate-400">Total Receivables</span>
+<span class="material-symbols-outlined text-primary bg-primary/10 p-1 rounded">account_balance</span>
+</div>
+<h3 class="text-3xl font-bold text-slate-900 dark:text-white">₹8,40,000</h3>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="flex items-center text-emerald-600 text-xs font-bold bg-emerald-50 dark:bg-emerald-900/20 px-1.5 py-0.5 rounded">
+<span class="material-symbols-outlined text-sm">arrow_upward</span>5.2%
+                                </span>
+<span class="text-xs text-slate-400">vs last month</span>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col gap-2">
+<div class="flex justify-between items-center mb-1">
+<span class="text-sm font-semibold text-slate-500 dark:text-slate-400">Overdue (&gt;30 days)</span>
+<span class="material-symbols-outlined text-red-500 bg-red-50 dark:bg-red-900/20 p-1 rounded">event_busy</span>
+</div>
+<h3 class="text-3xl font-bold text-slate-900 dark:text-white">₹2,10,000</h3>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="flex items-center text-red-600 text-xs font-bold bg-red-50 dark:bg-red-900/20 px-1.5 py-0.5 rounded">
+<span class="material-symbols-outlined text-sm">arrow_downward</span>2.1%
+                                </span>
+<span class="text-xs text-slate-400">vs last month</span>
+</div>
+</div>
+<div class="bg-primary p-6 rounded-xl shadow-lg shadow-primary/20 flex flex-col justify-between text-white">
+<div>
+<p class="text-primary-100/80 text-sm font-medium">Upcoming Recoveries (7 days)</p>
+<h3 class="text-3xl font-bold">₹1,45,000</h3>
+</div>
+<p class="text-xs text-primary-100/60 mt-4 flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">verified</span>
+                                8 Automated reminders scheduled
+                            </p>
+</div>
+</div>
+<!-- Top Debtors Chart & Reminders -->
+<div class="grid grid-cols-1 xl:grid-cols-5 gap-6">
+<!-- Top Debtors Chart -->
+<div class="xl:col-span-3 bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-center mb-8">
+<div>
+<h4 class="text-lg font-bold text-slate-900 dark:text-white">Top Debtors</h4>
+<p class="text-xs text-slate-500">Highest outstanding amounts by business entity</p>
+</div>
+<select class="bg-slate-100 dark:bg-slate-800 border-none text-xs font-bold rounded-lg px-3 py-1.5 focus:ring-primary">
+<option>Current Month</option>
+<option>Last Quarter</option>
+</select>
+</div>
+<div class="flex items-end justify-between h-48 gap-4 px-4">
+<div class="flex flex-col items-center flex-1 gap-3">
+<div class="w-full bg-primary/20 hover:bg-primary transition-colors rounded-t-lg relative group" style="height: 100%;">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">₹2.4L</div>
+</div>
+<span class="text-[10px] font-bold text-slate-500 truncate w-full text-center">Acme Corp</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-3">
+<div class="w-full bg-primary/20 hover:bg-primary transition-colors rounded-t-lg relative group" style="height: 80%;">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">₹1.8L</div>
+</div>
+<span class="text-[10px] font-bold text-slate-500 truncate w-full text-center">Global Ind</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-3">
+<div class="w-full bg-primary/20 hover:bg-primary transition-colors rounded-t-lg relative group" style="height: 65%;">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">₹1.5L</div>
+</div>
+<span class="text-[10px] font-bold text-slate-500 truncate w-full text-center">Tech Sol</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-3">
+<div class="w-full bg-primary/20 hover:bg-primary transition-colors rounded-t-lg relative group" style="height: 40%;">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">₹90K</div>
+</div>
+<span class="text-[10px] font-bold text-slate-500 truncate w-full text-center">Retail Co</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-3">
+<div class="w-full bg-primary/20 hover:bg-primary transition-colors rounded-t-lg relative group" style="height: 25%;">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 transition-opacity">₹55K</div>
+</div>
+<span class="text-[10px] font-bold text-slate-500 truncate w-full text-center">JSW Ltd</span>
+</div>
+</div>
+</div>
+<!-- Collection Actions Summary -->
+<div class="xl:col-span-2 bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<h4 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Collection Status</h4>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-lg bg-red-100 dark:bg-red-900/30 text-red-600 flex items-center justify-center">
+<span class="material-symbols-outlined">priority_high</span>
+</div>
+<div>
+<p class="text-sm font-bold">Urgent Actions</p>
+<p class="text-xs text-slate-500">12 invoices &gt; 60 days</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+<div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-3">
+<div class="h-10 w-10 rounded-lg bg-amber-100 dark:bg-amber-900/30 text-amber-600 flex items-center justify-center">
+<span class="material-symbols-outlined">feedback</span>
+</div>
+<div>
+<p class="text-sm font-bold">Moderate Actions</p>
+<p class="text-xs text-slate-500">24 invoices &gt; 30 days</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Overdue Accounts Table -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+<div class="px-6 py-5 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center bg-slate-50/50 dark:bg-slate-800/50">
+<h4 class="text-lg font-bold text-slate-900 dark:text-white">Overdue Accounts</h4>
+<div class="flex gap-2">
+<button class="flex items-center gap-2 text-xs font-bold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg hover:bg-slate-50">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+                                    Filter
+                                </button>
+<button class="flex items-center gap-2 text-xs font-bold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-1.5 rounded-lg hover:bg-slate-50">
+<span class="material-symbols-outlined text-sm">download</span>
+                                    Export
+                                </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-800">
+<th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">Business Name</th>
+<th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">Amount Due</th>
+<th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">Overdue Days</th>
+<th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">Priority</th>
+<th class="px-6 py-4 text-xs font-bold uppercase tracking-wider text-slate-500">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<!-- Account 1 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Acme Corp Private Ltd</span>
+<span class="text-xs text-slate-500">Inv #4502 / #4508</span>
+</div>
+</td>
+<td class="px-6 py-4 font-bold text-sm">₹85,000</td>
+<td class="px-6 py-4">
+<span class="text-sm text-slate-600 dark:text-slate-400">45 Days</span>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-400">Urgent</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<button class="p-2 bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-lg transition-all" title="Call Client">
+<span class="material-symbols-outlined text-sm">call</span>
+</button>
+<button class="p-2 bg-emerald-100 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-lg transition-all" title="WhatsApp Reminder">
+<span class="material-symbols-outlined text-sm">chat</span>
+</button>
+<button class="p-2 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 rounded-lg transition-all" title="Assign to Staff">
+<span class="material-symbols-outlined text-sm">person_add</span>
+</button>
+<button class="p-2 border border-dashed border-primary/40 text-primary hover:bg-primary/5 rounded-lg transition-all flex items-center gap-1.5 px-3" title="Upload Proof">
+<span class="material-symbols-outlined text-sm">cloud_upload</span>
+<span class="text-[10px] font-bold">Proof</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Account 2 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Zenith Tech Solutions</span>
+<span class="text-xs text-slate-500">Inv #4612</span>
+</div>
+</td>
+<td class="px-6 py-4 font-bold text-sm">₹42,500</td>
+<td class="px-6 py-4">
+<span class="text-sm text-slate-600 dark:text-slate-400">32 Days</span>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800 dark:bg-amber-900/30 dark:text-amber-400">Moderate</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<button class="p-2 bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-lg transition-all" title="Call Client">
+<span class="material-symbols-outlined text-sm">call</span>
+</button>
+<button class="p-2 bg-emerald-100 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-lg transition-all" title="WhatsApp Reminder">
+<span class="material-symbols-outlined text-sm">chat</span>
+</button>
+<button class="p-2 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 rounded-lg transition-all" title="Assign to Staff">
+<span class="material-symbols-outlined text-sm">person_add</span>
+</button>
+<button class="p-2 border border-dashed border-primary/40 text-primary hover:bg-primary/5 rounded-lg transition-all flex items-center gap-1.5 px-3" title="Upload Proof">
+<span class="material-symbols-outlined text-sm">cloud_upload</span>
+<span class="text-[10px] font-bold">Proof</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Account 3 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Indigo Retailers</span>
+<span class="text-xs text-slate-500">Inv #4689</span>
+</div>
+</td>
+<td class="px-6 py-4 font-bold text-sm">₹12,800</td>
+<td class="px-6 py-4">
+<span class="text-sm text-slate-600 dark:text-slate-400">12 Days</span>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-blue-100 text-blue-800 dark:bg-blue-900/30 dark:text-blue-400">Gentle</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<button class="p-2 bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-lg transition-all" title="Call Client">
+<span class="material-symbols-outlined text-sm">call</span>
+</button>
+<button class="p-2 bg-emerald-100 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-lg transition-all" title="WhatsApp Reminder">
+<span class="material-symbols-outlined text-sm">chat</span>
+</button>
+<button class="p-2 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 rounded-lg transition-all" title="Assign to Staff">
+<span class="material-symbols-outlined text-sm">person_add</span>
+</button>
+<button class="p-2 border border-dashed border-primary/40 text-primary hover:bg-primary/5 rounded-lg transition-all flex items-center gap-1.5 px-3" title="Upload Proof">
+<span class="material-symbols-outlined text-sm">cloud_upload</span>
+<span class="text-[10px] font-bold">Proof</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Account 4 -->
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Bharti Enterprises</span>
+<span class="text-xs text-slate-500">Inv #4701</span>
+</div>
+</td>
+<td class="px-6 py-4 font-bold text-sm">₹56,000</td>
+<td class="px-6 py-4">
+<span class="text-sm text-slate-600 dark:text-slate-400">65 Days</span>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-400">Urgent</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<button class="p-2 bg-primary/10 text-primary hover:bg-primary hover:text-white rounded-lg transition-all" title="Call Client">
+<span class="material-symbols-outlined text-sm">call</span>
+</button>
+<button class="p-2 bg-emerald-100 text-emerald-600 hover:bg-emerald-600 hover:text-white rounded-lg transition-all" title="WhatsApp Reminder">
+<span class="material-symbols-outlined text-sm">chat</span>
+</button>
+<button class="p-2 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 rounded-lg transition-all" title="Assign to Staff">
+<span class="material-symbols-outlined text-sm">person_add</span>
+</button>
+<button class="p-2 border border-dashed border-primary/40 text-primary hover:bg-primary/5 rounded-lg transition-all flex items-center gap-1.5 px-3" title="Upload Proof">
+<span class="material-symbols-outlined text-sm">cloud_upload</span>
+<span class="text-[10px] font-bold">Proof</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-6 py-4 border-t border-slate-200 dark:border-slate-800 flex justify-between items-center bg-slate-50/50 dark:bg-slate-800/50">
+<p class="text-xs text-slate-500 font-medium">Showing 4 of 48 accounts</p>
+<div class="flex items-center gap-1">
+<button class="p-1 rounded hover:bg-slate-200 dark:hover:bg-slate-700 disabled:opacity-30" disabled="">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="h-6 w-6 flex items-center justify-center rounded bg-primary text-white text-xs font-bold">1</button>
+<button class="h-6 w-6 flex items-center justify-center rounded hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-bold">2</button>
+<button class="h-6 w-6 flex items-center justify-center rounded hover:bg-slate-200 dark:hover:bg-slate-700 text-xs font-bold">3</button>
+<button class="p-1 rounded hover:bg-slate-200 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

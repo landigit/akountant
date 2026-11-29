@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2563eb",
+                        "primary-dark": "#1d4ed8",
+                        "secondary": "#f8fafc",
+                        "accent": "#f2b90d",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Video Tutorial &amp; Help Library</title>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .scrollbar-hide::-webkit-scrollbar {
+                display: none;
+            }
+            .scrollbar-hide {
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#fcfdff] font-display text-slate-900">
+<section class="bg-gradient-to-b from-primary to-primary-dark pt-16 pb-24 px-8 text-center text-white">
+<div class="max-w-3xl mx-auto">
+<h1 class="text-4xl font-extrabold mb-4 tracking-tight">How can we help you today?</h1>
+<p class="text-primary-100 mb-10 text-lg opacity-90">Search through our 200+ automation and compliance tutorials</p>
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">search</span>
+<input class="w-full pl-14 pr-6 py-5 rounded-2xl border-none shadow-2xl text-slate-900 focus:ring-4 focus:ring-accent/50 text-lg placeholder:text-slate-400" placeholder="Search for 'GST Filing', 'Inventory Setup'..." type="text"/>
+</div>
+<div class="mt-6 flex flex-wrap justify-center gap-3">
+<span class="text-sm text-primary-100 opacity-80">Popular:</span>
+<a class="text-sm bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full transition-colors" href="#">GST Returns</a>
+<a class="text-sm bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full transition-colors" href="#">Bulk Import</a>
+<a class="text-sm bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full transition-colors" href="#">Staff Roles</a>
+</div>
+</div>
+</section>
+<main class="max-w-7xl mx-auto px-8 -mt-12 mb-20 flex gap-8">
+<div class="flex-1 min-w-0">
+<div class="mb-12">
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold text-slate-900">Featured Tutorials</h2>
+<div class="flex gap-2">
+<button class="p-2 rounded-full bg-white shadow-md text-slate-600 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="p-2 rounded-full bg-white shadow-md text-slate-600 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-6 overflow-x-auto pb-4 scrollbar-hide">
+<div class="flex-shrink-0 w-[420px] bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer hover:shadow-xl transition-all">
+<div class="aspect-video relative overflow-hidden bg-slate-900">
+<img alt="GST Setup" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6J2FUBGMsrkJfT-pH4GbuMXQAg2gdMgDaWTJe3uVTIqjMz23AjFJoDkgZ3mm8Y4ORKs0x8vr-GPwQvq1PzMFyaScIlzY2WNyre6Mvp1xyHXIaM_lBiItmfkUC8y_lTS5ZWpHhMLPJ_dZyJvTwvCBfq4TmypQwWby0wyNGB7mnnIl2I2e5bCZcipXca6i48HnL7PRNE3eebBNHSwp9Z-d9zKBxPJpTHHKUENmO2SR2GqHntjsR3lDOsUFLTql9_4L1lJxIn8Xang"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="size-14 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-white text-3xl fill-1">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-4 right-4 bg-black/60 text-white text-xs px-2 py-1 rounded font-medium">12:45</span>
+</div>
+<div class="p-5">
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-blue-100 text-primary text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded">Compliance</span>
+</div>
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">Setting up GST &amp; Tax Automation</h3>
+<p class="text-slate-500 text-sm mt-1">Master the fundamentals of automatic tax calculation for your business.</p>
+</div>
+</div>
+<div class="flex-shrink-0 w-[420px] bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 group cursor-pointer hover:shadow-xl transition-all">
+<div class="aspect-video relative overflow-hidden bg-slate-900">
+<img alt="Loan App" class="w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4WGhnLcfqKejPu69Lzy4B_mgTQSbT9tTrdpxyr8BOG2IqZ4v5B92QNoZ-uYFBW2JpRXWVa88dDpgepmQscmKwosoN_H346YNZ0csmL0uWX9NFQ0JRjFFTVQFuwkt6yIZvK4lXxDq77aBLYjuL5a3TN6sZPxKc4xGKIp6Viyxc-QbE28bQxyqWhoGm_btoK8NAOCPnB779BO3bFaEJMLEd11_KdF_ckV1ngBAiFnmS01Pf8NOqk2bIUFOEaxn2vTENS-C-bepQLA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="size-14 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-white text-3xl fill-1">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-4 right-4 bg-black/60 text-white text-xs px-2 py-1 rounded font-medium">08:20</span>
+</div>
+<div class="p-5">
+<div class="flex items-center gap-2 mb-2">
+<span class="bg-accent/10 text-orange-600 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded">Financing</span>
+</div>
+<h3 class="text-lg font-bold group-hover:text-primary transition-colors">Your First Business Loan Application</h3>
+<p class="text-slate-500 text-sm mt-1">A step-by-step guide to securing low-interest capital for growth.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-12">
+<section>
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-green-100 text-green-600 flex items-center justify-center">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<h2 class="text-xl font-bold">Getting Started</h2>
+</div>
+<button class="text-primary font-semibold text-sm hover:underline">View All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-white rounded-xl border border-slate-100 p-4 hover:shadow-lg transition-all group">
+<div class="aspect-video rounded-lg overflow-hidden bg-slate-100 mb-4 relative">
+<img alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRRlfM6o29mz0ZS0G_c285Mhb3jhwcb-6ZzAs0EkFNIccSHCHz92xwFzbd-BB3TsMnVuT95FiUOsfUX6lmfihfM-vcwHwUf4z77AC7x4OCByp-iSsLGqaeO0KCImJg9ft7LohBw57F16teAfFtjz6khw1lRUKXLF-T_3NoY3UF_IitlKZror-V0CZKhlZDlnUga9ZPKML_8uMWwcTETco8IG8-9eY2Qu4qbU4iJd_G4ehJNq5bNnrhRy_XNVyCkCj_5Tr06d6g9Q"/>
+<button class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/20">
+<span class="material-symbols-outlined text-white text-4xl">play_circle</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-bold text-slate-900 line-clamp-1">Account Setup Basics</h4>
+<p class="text-xs text-slate-500 mt-1">3 mins • Beginner</p>
+</div>
+<button class="text-primary hover:bg-primary/10 p-1 rounded transition-colors">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="bg-white rounded-xl border border-slate-100 p-4 hover:shadow-lg transition-all group">
+<div class="aspect-video rounded-lg overflow-hidden bg-slate-100 mb-4 relative">
+<img alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCkWpTY9Tptakp6PdEXqe-eQ0YLpwyRMuEQpTC1RXh2gS-kmRZgX83MmnH_3JnGNmA_hNwAWZjInNKmzoh7fcT0HqgfB0lDQ8vj2aW6uzNOKtvJluCzMPHHXpe71KcIrAvZVX3cKfRuZQFDUFhnzxv946vRfzVcePuG0f-HmIoQGVY-Fk2OlI3pdiVpBv3fg7XPXgCqn8T5E0EBFMyUzQizCmMh601pRBVZjTp90sOzkaaY5OT7bGvuwNxpwjq24PfZLzBIr-IQQ"/>
+<button class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/20">
+<span class="material-symbols-outlined text-white text-4xl">play_circle</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-bold text-slate-900 line-clamp-1">Dashboard Overview</h4>
+<p class="text-xs text-slate-500 mt-1">5 mins • Beginner</p>
+</div>
+<button class="text-primary hover:bg-primary/10 p-1 rounded transition-colors">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="bg-white rounded-xl border border-slate-100 p-4 hover:shadow-lg transition-all group">
+<div class="aspect-video rounded-lg overflow-hidden bg-slate-100 mb-4 relative">
+<img alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0B0d-Wr-MCLP_upfQ-iqZV1ogAkaD3dQK0oGAq-GE6DLDfetC4AxF7gpOFS_mpxDFN9IkhirSNOMj2beN6GJh7T-Lusmgl46jNSU1P4eYBWJDp7FkP2Bf_mrB6ehrUaw7s9xz8DkpyEtr0qrlQiBKzY0Wv5WQwEK3y64ONbK-o9fJLyza6xenAzffIP1JKo6lbWYWAibppPT6IK4F3dMB2HFJbzX1CmMkHpaGHIutovnSwdLuc6tm3pxrlFl7QG7vgA1IXwqeBg"/>
+<button class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/20">
+<span class="material-symbols-outlined text-white text-4xl">play_circle</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-bold text-slate-900 line-clamp-1">Adding Your First Vendor</h4>
+<p class="text-xs text-slate-500 mt-1">4 mins • Beginner</p>
+</div>
+<button class="text-primary hover:bg-primary/10 p-1 rounded transition-colors">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-blue-100 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<h2 class="text-xl font-bold">Inventory Management</h2>
+</div>
+<button class="text-primary font-semibold text-sm hover:underline">View All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-white rounded-xl border border-slate-100 p-4 hover:shadow-lg transition-all group">
+<div class="aspect-video rounded-lg overflow-hidden bg-slate-100 mb-4 relative">
+<img alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABm5-VlnnCrNGZ4AZuTgp5h1OCv_wUsw6HTaUAdyj5YRJezZYA6XppkVG4mkjSUzCsX6ZX3TnGQmbUZy2r_jYg737IU-0fOrngdcdr_MK8mrK2t5ic0KM3TRflJIWcSr63udGjw9tqpdKUpXZFsFcjgiQc_k3jVrUzvr2tU9bnrN7G6f3wmx86Nbdaz4guz1rkdsrtQBsN8ZiFy7uf36ZNp_FGMNXCfsYlZElGUr9pj6pjlSxI7INRS5f_5BDi3Tf5194Tesw_0g"/>
+<button class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/20">
+<span class="material-symbols-outlined text-white text-4xl">play_circle</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-bold text-slate-900 line-clamp-1">Bulk Stock Import</h4>
+<p class="text-xs text-slate-500 mt-1">7 mins • Intermediate</p>
+</div>
+<button class="text-primary hover:bg-primary/10 p-1 rounded transition-colors">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="bg-white rounded-xl border border-slate-100 p-4 hover:shadow-lg transition-all group">
+<div class="aspect-video rounded-lg overflow-hidden bg-slate-100 mb-4 relative">
+<img alt="Thumbnail" class="w-full h-full object-cover group-hover:scale-105 transition-transform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsu81Z4KzUoVYilRUGJuPVBRqy14_ju0cvEpieco9QRQ9zdB_7RqyCwHvrqHYcjPqFB9F-cyKYaVsWg2TILyxL7brs1QNbh7Xv39JhxcBwA4CAz6VpdQmKdU-wsSXvUwxJt-mnXp86uPmzDQkbRtvsdOkzQB4LoVEAWB03JNcL-qvoG3GenRvSP-TB5cjKiuHkW2-zRUa55UU0l2nagUDuhAplkxJoJ6QPel2amdrFCWGu4SbrwFiWvFztAOPUSJ3KOZxjA3_PAQ"/>
+<button class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/20">
+<span class="material-symbols-outlined text-white text-4xl">play_circle</span>
+</button>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-bold text-slate-900 line-clamp-1">Warehouse Linking</h4>
+<p class="text-xs text-slate-500 mt-1">6 mins • Intermediate</p>
+</div>
+<button class="text-primary hover:bg-primary/10 p-1 rounded transition-colors">
+<span class="material-symbols-outlined">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<aside class="w-80 flex-shrink-0">
+<div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 sticky top-24">
+<h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-accent fill-1">stars</span>
+                    Your Progress
+                </h3>
+<div class="mb-8">
+<div class="flex justify-between items-end mb-2">
+<span class="text-sm font-medium text-slate-600">Total Course Completed</span>
+<span class="text-lg font-bold text-primary">64%</span>
+</div>
+<div class="h-2 w-full bg-slate-100 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 64%"></div>
+</div>
+</div>
+<div class="mb-8">
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Earned Badges</h4>
+<div class="grid grid-cols-4 gap-2">
+<div class="aspect-square rounded-full bg-blue-50 flex items-center justify-center text-primary group relative">
+<span class="material-symbols-outlined">verified</span>
+<div class="absolute bottom-full mb-2 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap pointer-events-none">Certified Setup</div>
+</div>
+<div class="aspect-square rounded-full bg-orange-50 flex items-center justify-center text-accent group relative">
+<span class="material-symbols-outlined">payments</span>
+<div class="absolute bottom-full mb-2 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap pointer-events-none">Tax Expert</div>
+</div>
+<div class="aspect-square rounded-full bg-green-50 flex items-center justify-center text-green-600 group relative">
+<span class="material-symbols-outlined">group_add</span>
+<div class="absolute bottom-full mb-2 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap pointer-events-none">Team Lead</div>
+</div>
+<div class="aspect-square rounded-full bg-slate-100 flex items-center justify-center text-slate-300">
+<span class="material-symbols-outlined">lock</span>
+</div>
+</div>
+</div>
+<div>
+<h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Continue Learning</h4>
+<div class="space-y-4">
+<div class="flex gap-3">
+<div class="size-10 rounded bg-slate-100 flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400 text-xl">description</span>
+</div>
+<div class="min-w-0">
+<p class="text-xs font-bold text-slate-900 truncate">Quarterly GST Reconciliation</p>
+<p class="text-[10px] text-slate-500">Left at 4:32</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="size-10 rounded bg-slate-100 flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-400 text-xl">person_search</span>
+</div>
+<div class="min-w-0">
+<p class="text-xs font-bold text-slate-900 truncate">Employee KYC Automation</p>
+<p class="text-[10px] text-slate-500">Not started</p>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 bg-slate-900 text-white py-3 rounded-xl font-bold text-sm hover:bg-slate-800 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">download</span>
+                    Get Training Certificate
+                </button>
+</div>
+</aside>
+</main>
+<button class="fixed bottom-8 right-8 size-14 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-110 transition-transform z-50">
+<span class="material-symbols-outlined text-2xl">chat_bubble</span>
+</button>
+
+</body></html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Staff Management Directory Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<main class="flex flex-1 overflow-hidden">
+<div class="flex-1 flex flex-col h-full overflow-y-auto">
+<div class="p-8">
+<div class="flex flex-wrap justify-between items-end gap-4 mb-8">
+<div class="flex flex-col gap-1">
+<h2 class="text-slate-900 dark:text-slate-100 text-3xl font-black tracking-tight">Staff Directory</h2>
+<p class="text-slate-500 text-base font-normal">Manage team members and their role-based access control.</p>
+</div>
+<button class="flex items-center justify-center rounded-lg h-11 px-6 bg-primary text-white gap-2 text-sm font-bold shadow-lg shadow-primary/30 hover:bg-primary/90 transition-all">
+<span class="material-symbols-outlined">person_add</span>
+<span>Add New Staff</span>
+</button>
+</div>
+<div class="flex gap-3 mb-6 flex-wrap">
+<button class="flex h-9 items-center justify-center gap-2 rounded-lg bg-primary text-white px-4 text-sm font-semibold shadow-sm">
+<span>All Staff</span>
+<span class="bg-white/20 px-1.5 rounded text-xs">42</span>
+</button>
+<button class="flex h-9 items-center justify-center gap-2 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 text-sm font-medium text-slate-600 dark:text-slate-300 hover:border-primary">
+<span>Active</span>
+<span class="bg-slate-100 dark:bg-slate-700 px-1.5 rounded text-xs">38</span>
+</button>
+<button class="flex h-9 items-center justify-center gap-2 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 text-sm font-medium text-slate-600 dark:text-slate-300 hover:border-primary">
+<span>Inactive</span>
+<span class="bg-slate-100 dark:bg-slate-700 px-1.5 rounded text-xs">4</span>
+</button>
+<div class="h-9 w-px bg-slate-200 dark:bg-slate-700 mx-1"></div>
+<button class="flex h-9 items-center justify-center gap-2 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4 text-sm font-medium text-slate-600 dark:text-slate-300 hover:border-primary">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+<span>More Filters</span>
+</button>
+</div>
+<div class="@container">
+<div class="overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark shadow-sm">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-slate-50 dark:bg-slate-800/50 border-b border-slate-200 dark:border-slate-800">
+<th class="px-6 py-4 text-slate-900 dark:text-slate-100 text-xs font-bold uppercase tracking-wider">Name &amp; Contact</th>
+<th class="px-6 py-4 text-slate-900 dark:text-slate-100 text-xs font-bold uppercase tracking-wider">Role</th>
+<th class="px-6 py-4 text-slate-900 dark:text-slate-100 text-xs font-bold uppercase tracking-wider">Status</th>
+<th class="px-6 py-4 text-slate-900 dark:text-slate-100 text-xs font-bold uppercase tracking-wider">Last Active</th>
+<th class="px-6 py-4 text-slate-900 dark:text-slate-100 text-xs font-bold uppercase tracking-wider text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-primary/10 flex items-center justify-center text-primary font-bold">AR</div>
+<div>
+<p class="text-sm font-semibold text-slate-900 dark:text-slate-100">Alex Rivera</p>
+<p class="text-xs text-slate-500">alex.rivera@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-primary/10 text-primary">Admin</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="h-1.5 w-1.5 rounded-full bg-green-500"></span>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Active</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">2 mins ago</td>
+<td class="px-6 py-4 text-right">
+<div class="flex justify-end gap-3">
+<button class="p-1.5 rounded hover:bg-primary/5 text-slate-400 hover:text-primary transition-colors" title="Edit Permissions">
+<span class="material-symbols-outlined text-xl">shield_person</span>
+</button>
+<button class="p-1.5 rounded hover:bg-red-50 text-slate-400 hover:text-red-600 transition-colors" title="Deactivate">
+<span class="material-symbols-outlined text-xl">person_off</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-600 font-bold">SC</div>
+<div>
+<p class="text-sm font-semibold text-slate-900 dark:text-slate-100">Sarah Chen</p>
+<p class="text-xs text-slate-500">sarah.c@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-400">Accountant</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="h-1.5 w-1.5 rounded-full bg-green-500"></span>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Active</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">1 hour ago</td>
+<td class="px-6 py-4 text-right">
+<div class="flex justify-end gap-3">
+<button class="p-1.5 rounded hover:bg-primary/5 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">shield_person</span>
+</button>
+<button class="p-1.5 rounded hover:bg-red-50 text-slate-400 hover:text-red-600 transition-colors">
+<span class="material-symbols-outlined text-xl">person_off</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 font-bold">JW</div>
+<div>
+<p class="text-sm font-semibold text-slate-900 dark:text-slate-100">James Wilson</p>
+<p class="text-xs text-slate-500">j.wilson@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">Staff</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="h-1.5 w-1.5 rounded-full bg-slate-300"></span>
+<span class="text-sm font-medium text-slate-500">Inactive</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">3 days ago</td>
+<td class="px-6 py-4 text-right">
+<div class="flex justify-end gap-3">
+<button class="p-1.5 rounded hover:bg-primary/5 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">shield_person</span>
+</button>
+<button class="p-1.5 rounded bg-green-50 text-green-600 hover:bg-green-100 transition-colors" title="Activate">
+<span class="material-symbols-outlined text-xl">person_check</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-amber-100 flex items-center justify-center text-amber-600 font-bold">MG</div>
+<div>
+<p class="text-sm font-semibold text-slate-900 dark:text-slate-100">Maria Garcia</p>
+<p class="text-xs text-slate-500">m.garcia@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 dark:bg-amber-900/30 text-amber-700 dark:text-amber-400">Manager</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="h-1.5 w-1.5 rounded-full bg-green-500"></span>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Active</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">Just now</td>
+<td class="px-6 py-4 text-right">
+<div class="flex justify-end gap-3">
+<button class="p-1.5 rounded hover:bg-primary/5 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">shield_person</span>
+</button>
+<button class="p-1.5 rounded hover:bg-red-50 text-slate-400 hover:text-red-600 transition-colors">
+<span class="material-symbols-outlined text-xl">person_off</span>
+</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 font-bold">DL</div>
+<div>
+<p class="text-sm font-semibold text-slate-900 dark:text-slate-100">David Lee</p>
+<p class="text-xs text-slate-500">david.lee@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-900/30 text-indigo-700 dark:text-indigo-400">Accountant</span>
+</td>
+<td class="px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="h-1.5 w-1.5 rounded-full bg-green-500"></span>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Active</span>
+</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-500">14 mins ago</td>
+<td class="px-6 py-4 text-right">
+<div class="flex justify-end gap-3">
+<button class="p-1.5 rounded hover:bg-primary/5 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">shield_person</span>
+</button>
+<button class="p-1.5 rounded hover:bg-red-50 text-slate-400 hover:text-red-600 transition-colors">
+<span class="material-symbols-outlined text-xl">person_off</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="px-6 py-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<p class="text-xs text-slate-500">Showing 5 of 42 team members</p>
+<div class="flex gap-2">
+<button class="px-3 py-1 text-xs font-bold rounded border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400">Previous</button>
+<button class="px-3 py-1 text-xs font-bold rounded border border-slate-200 dark:border-slate-700 bg-primary text-white">1</button>
+<button class="px-3 py-1 text-xs font-bold rounded border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400">2</button>
+<button class="px-3 py-1 text-xs font-bold rounded border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400">Next</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

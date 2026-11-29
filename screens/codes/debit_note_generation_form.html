@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<title>Debit Note Generation Form</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation Bar -->
+<main class="flex-1 px-4 md:px-20 lg:px-40 py-8">
+<!-- Breadcrumbs -->
+<div class="flex flex-wrap gap-2 mb-6">
+<a class="text-slate-500 text-sm font-medium flex items-center gap-1" href="#">
+<span class="material-symbols-outlined text-xs">home</span> Home
+                </a>
+<span class="text-slate-400 text-sm">/</span>
+<a class="text-slate-500 text-sm font-medium" href="#">Returns</a>
+<span class="text-slate-400 text-sm">/</span>
+<span class="text-primary text-sm font-semibold">Generate Debit Note</span>
+</div>
+<!-- Header Section -->
+<div class="flex flex-wrap justify-between items-start gap-4 mb-8">
+<div class="flex flex-col gap-1">
+<h1 class="text-slate-900 dark:text-white text-3xl font-black leading-tight tracking-tight">Generate Debit Note</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base">Create a GST-compliant debit note for damaged goods or returns.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded-lg h-11 px-6 bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-bold tracking-tight hover:bg-slate-300">
+<span class="material-symbols-outlined mr-2 text-lg">description</span>
+                        View Damaged Goods Report
+                    </button>
+<button class="flex items-center justify-center rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold tracking-tight hover:bg-primary/90">
+<span class="material-symbols-outlined mr-2 text-lg">save</span>
+                        Submit Debit Note
+                    </button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Main Form Area -->
+<div class="lg:col-span-2 flex flex-col gap-8">
+<!-- Note Details Section -->
+<section class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-2 mb-6 border-b border-slate-100 dark:border-slate-800 pb-4">
+<span class="material-symbols-outlined text-primary">info</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold">General Information</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Original Invoice Number</label>
+<div class="relative">
+<input class="w-full h-12 rounded-lg border border-slate-300 dark:border-slate-700 bg-transparent px-4 focus:ring-2 focus:ring-primary/20 focus:border-primary" placeholder="Search invoice..." type="text" value="INV-2023-0842"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-slate-400">search</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Debit Note Number</label>
+<input class="w-full h-12 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 font-mono text-primary font-bold" readonly="" type="text" value="DN/2023/0014"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Date of Issue</label>
+<input class="w-full h-12 rounded-lg border border-slate-300 dark:border-slate-700 bg-transparent px-4 focus:ring-2 focus:ring-primary/20 focus:border-primary" type="date" value="2023-10-24"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Reason for Issue</label>
+<select class="w-full h-12 rounded-lg border border-slate-300 dark:border-slate-700 bg-transparent px-4 focus:ring-2 focus:ring-primary/20 focus:border-primary">
+<option value="return">Sales Return / Goods Rejected</option>
+<option value="deficiency">Deficiency in Services</option>
+<option value="correction">Correction in Invoice</option>
+<option selected="" value="damaged">Damaged Goods</option>
+</select>
+</div>
+</div>
+</section>
+<!-- Vendor Details Section -->
+<section class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center gap-2 mb-6 border-b border-slate-100 dark:border-slate-800 pb-4">
+<span class="material-symbols-outlined text-primary">store</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold">Vendor Details</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 text-xs font-bold uppercase tracking-wider">Vendor Name</p>
+<p class="text-slate-900 dark:text-white font-semibold">Apex Industrial Solutions Ltd.</p>
+</div>
+<div class="flex flex-col gap-1">
+<p class="text-slate-500 text-xs font-bold uppercase tracking-wider">GSTIN</p>
+<p class="text-slate-900 dark:text-white font-semibold">27AAHCA1234A1Z5</p>
+</div>
+<div class="md:col-span-2 flex flex-col gap-1">
+<p class="text-slate-500 text-xs font-bold uppercase tracking-wider">Address</p>
+<p class="text-slate-600 dark:text-slate-400">12th Floor, Trade Center, BKC, Mumbai, Maharashtra - 400051</p>
+</div>
+</div>
+</section>
+<!-- Items Table -->
+<section class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+<div class="p-6 border-b border-slate-100 dark:border-slate-800 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">inventory_2</span>
+<h2 class="text-slate-900 dark:text-white text-xl font-bold">Items to Return</h2>
+</div>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+<span class="material-symbols-outlined text-lg">add_circle</span> Add Item
+                            </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead class="bg-slate-50 dark:bg-slate-800/50">
+<tr>
+<th class="px-6 py-4 text-slate-500 text-xs font-bold uppercase tracking-wider">Item Description</th>
+<th class="px-6 py-4 text-slate-500 text-xs font-bold uppercase tracking-wider text-right">Orig. Price</th>
+<th class="px-6 py-4 text-slate-500 text-xs font-bold uppercase tracking-wider text-center">Return Qty</th>
+<th class="px-6 py-4 text-slate-500 text-xs font-bold uppercase tracking-wider text-center">GST Rate</th>
+<th class="px-6 py-4 text-slate-500 text-xs font-bold uppercase tracking-wider text-right">Total Debit</th>
+<th class="px-6 py-4"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-medium">Precision Bearings X-200</span>
+<span class="text-slate-400 text-xs">SKU: PB-9902-X</span>
+</div>
+</td>
+<td class="px-6 py-4 text-right text-slate-700 dark:text-slate-300 font-mono">₹1,250.00</td>
+<td class="px-6 py-4">
+<div class="flex justify-center">
+<input class="w-20 h-9 rounded border border-slate-300 dark:border-slate-700 bg-transparent text-center focus:ring-primary/20 focus:border-primary" type="number" value="10"/>
+</div>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="bg-primary/10 text-primary px-2.5 py-1 rounded text-xs font-bold">18%</span>
+</td>
+<td class="px-6 py-4 text-right text-slate-900 dark:text-white font-bold font-mono">₹14,750.00</td>
+<td class="px-6 py-4 text-right">
+<button class="text-slate-400 hover:text-red-500">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-medium">Hydraulic Seal Kit (Medium)</span>
+<span class="text-slate-400 text-xs">SKU: HYD-004-SK</span>
+</div>
+</td>
+<td class="px-6 py-4 text-right text-slate-700 dark:text-slate-300 font-mono">₹450.00</td>
+<td class="px-6 py-4">
+<div class="flex justify-center">
+<input class="w-20 h-9 rounded border border-slate-300 dark:border-slate-700 bg-transparent text-center focus:ring-primary/20 focus:border-primary" type="number" value="5"/>
+</div>
+</td>
+<td class="px-6 py-4 text-center">
+<span class="bg-primary/10 text-primary px-2.5 py-1 rounded text-xs font-bold">12%</span>
+</td>
+<td class="px-6 py-4 text-right text-slate-900 dark:text-white font-bold font-mono">₹2,520.00</td>
+<td class="px-6 py-4 text-right">
+<button class="text-slate-400 hover:text-red-500">
+<span class="material-symbols-outlined text-xl">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+<!-- Right Sidebar: Summary -->
+<div class="flex flex-col gap-6">
+<section class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm sticky top-8">
+<h2 class="text-slate-900 dark:text-white text-lg font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">calculate</span> Tax Summary
+                        </h2>
+<div class="flex flex-col gap-4 border-b border-slate-100 dark:border-slate-800 pb-6 mb-6">
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-500">Subtotal (Taxable Value)</span>
+<span class="text-slate-900 dark:text-white font-mono font-semibold">₹14,750.00</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-500">CGST (9% / 6%)</span>
+<span class="text-slate-900 dark:text-white font-mono font-semibold">₹1,260.00</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-500">SGST (9% / 6%)</span>
+<span class="text-slate-900 dark:text-white font-mono font-semibold">₹1,260.00</span>
+</div>
+<div class="flex justify-between items-center text-sm">
+<span class="text-slate-500">IGST (0%)</span>
+<span class="text-slate-900 dark:text-white font-mono font-semibold">₹0.00</span>
+</div>
+</div>
+<div class="flex justify-between items-center mb-8">
+<span class="text-slate-900 dark:text-white font-bold text-lg">Total Amount</span>
+<span class="text-primary font-black text-2xl font-mono">₹17,270.00</span>
+</div>
+<div class="bg-slate-50 dark:bg-slate-800/50 p-4 rounded-lg border border-slate-100 dark:border-slate-700 mb-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-500 text-xl">info</span>
+<p class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">
+                                    Amounts are calculated automatically based on GST rates and return quantities. Ensure return quantities do not exceed original invoice quantities.
+                                </p>
+</div>
+</div>
+<button class="w-full bg-primary text-white h-12 rounded-lg font-bold tracking-tight hover:bg-primary/90 flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
+                            Finalize &amp; Generate PDF
+                            <span class="material-symbols-outlined">picture_as_pdf</span>
+</button>
+<button class="w-full mt-3 bg-transparent text-slate-500 h-10 rounded-lg font-semibold text-sm hover:text-slate-800 dark:hover:text-slate-300">
+                            Discard Changes
+                        </button>
+</section>
+<!-- Mini Report Card -->
+<section class="bg-primary/5 dark:bg-primary/10 p-6 rounded-xl border border-primary/10">
+<h3 class="text-primary font-bold mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">analytics</span> Damaged Analytics
+                        </h3>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between">
+<span class="text-slate-500 text-xs">Reason: Physical Damage</span>
+<span class="text-slate-900 dark:text-white text-xs font-bold">60%</span>
+</div>
+<div class="w-full bg-slate-200 dark:bg-slate-700 h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 60%;"></div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="mt-auto border-t border-slate-200 dark:border-slate-800 py-6 px-10 bg-white dark:bg-slate-900">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-500 text-sm">© 2023 GST Inventory Manager. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-primary text-sm" href="#">Privacy Policy</a>
+<a class="text-slate-400 hover:text-primary text-sm" href="#">Terms of Service</a>
+<a class="text-slate-400 hover:text-primary text-sm" href="#">Help Center</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "success": "#10b981",
+                        "warning": "#f59e0b",
+                        "danger": "#ef4444",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<title>Compliance Dashboard &amp; Tracker</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<div class="flex flex-1">
+<!-- Sidebar -->
+<!-- Main Content Area -->
+<main class="flex-1 p-8 overflow-y-auto">
+<div class="max-w-6xl mx-auto flex flex-col gap-8">
+<!-- Page Header -->
+<div class="flex flex-col gap-1">
+<h2 class="text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">Compliance Dashboard</h2>
+<p class="text-slate-500 text-lg">Real-time automation for your GST, TDS, and Financial health.</p>
+</div>
+<!-- Filing Status Tracker Section -->
+<section class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">assignment_turned_in</span>
+                        Filing Status Tracker (Current Month)
+                    </h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- GSTR-1 -->
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<span class="font-bold text-slate-700 dark:text-slate-300">GSTR-1</span>
+<span class="text-success font-bold text-sm bg-success/10 px-2 py-0.5 rounded">100% Filed</span>
+</div>
+<div class="h-2.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-success rounded-full" style="width: 100%;"></div>
+</div>
+<p class="text-xs text-slate-500">Last filed on Oct 11, 2023 • Ref: ACK88291</p>
+</div>
+<!-- GSTR-3B -->
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<span class="font-bold text-slate-700 dark:text-slate-300">GSTR-3B</span>
+<span class="text-warning font-bold text-sm">80% Ready</span>
+</div>
+<div class="h-2.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-warning rounded-full" style="width: 80%;"></div>
+</div>
+<p class="text-xs text-slate-500">Draft saved • Due in 4 days (Oct 20)</p>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- ITC Reconciliation Card -->
+<div class="lg:col-span-2 bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-lg font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">analytics</span>
+                                ITC Reconciliation
+                            </h3>
+<button class="text-primary text-sm font-bold hover:underline">View Report</button>
+</div>
+<div class="grid grid-cols-3 gap-4">
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col gap-2">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Matched</p>
+<p class="text-3xl font-black text-success">1,240</p>
+<div class="text-[10px] text-slate-400">92% of total records</div>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col gap-2">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Mismatched</p>
+<p class="text-3xl font-black text-warning">42</p>
+<div class="text-[10px] text-slate-400">Requires review</div>
+</div>
+<div class="p-4 rounded-lg bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700 flex flex-col gap-2">
+<p class="text-xs font-bold text-slate-500 uppercase tracking-wider">Action Required</p>
+<p class="text-3xl font-black text-danger">15</p>
+<div class="text-[10px] text-slate-400">Missing invoices</div>
+</div>
+</div>
+<div class="mt-6 flex items-center gap-3 p-3 bg-primary/5 rounded-lg border border-primary/10">
+<span class="material-symbols-outlined text-primary">info</span>
+<p class="text-sm text-slate-700 dark:text-slate-300">Automated matching found 5 new supplier uploads since yesterday.</p>
+</div>
+</div>
+<!-- Tax Calendar Widget -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<h3 class="text-lg font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">event_note</span>
+                            Tax Calendar
+                        </h3>
+<div class="space-y-4">
+<div class="flex gap-4 items-start">
+<div class="flex flex-col items-center justify-center min-w-[50px] py-1 bg-slate-100 dark:bg-slate-800 rounded border border-slate-200 dark:border-slate-700">
+<span class="text-[10px] font-bold uppercase text-slate-500">Oct</span>
+<span class="text-xl font-bold">20</span>
+</div>
+<div class="flex flex-col">
+<p class="text-sm font-bold text-slate-800 dark:text-slate-200">GSTR-3B Monthly</p>
+<p class="text-xs text-slate-500">Regular Taxpayers</p>
+</div>
+</div>
+<div class="flex gap-4 items-start opacity-70">
+<div class="flex flex-col items-center justify-center min-w-[50px] py-1 bg-slate-100 dark:bg-slate-800 rounded border border-slate-200 dark:border-slate-700">
+<span class="text-[10px] font-bold uppercase text-slate-500">Oct</span>
+<span class="text-xl font-bold">25</span>
+</div>
+<div class="flex flex-col">
+<p class="text-sm font-bold text-slate-800 dark:text-slate-200">ROC Form AOC-4</p>
+<p class="text-xs text-slate-500">Annual Filing</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="flex flex-col items-center justify-center min-w-[50px] py-1 bg-primary/10 rounded border border-primary/20">
+<span class="text-[10px] font-bold uppercase text-primary">Nov</span>
+<span class="text-xl font-bold text-primary">07</span>
+</div>
+<div class="flex flex-col">
+<p class="text-sm font-bold text-slate-800 dark:text-slate-200">TDS Payment</p>
+<p class="text-xs text-slate-500">Challan 281 Filing</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-2 rounded-lg border border-slate-200 dark:border-slate-700 text-sm font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                            Full Calendar
+                        </button>
+</div>
+</div>
+<!-- Bottom Section -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- TDS & Income Tax Calculator Area -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-lg font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">calculate</span>
+                                TDS &amp; Income Tax Quick-Calc
+                            </h3>
+</div>
+<div class="flex flex-col gap-4">
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-1">
+<label class="text-xs font-bold text-slate-500 uppercase">Gross Amount</label>
+<input class="form-input rounded-lg border-slate-200 dark:border-slate-700 dark:bg-slate-800 text-sm" placeholder="₹ 0.00" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-xs font-bold text-slate-500 uppercase">TDS Section</label>
+<select class="form-select rounded-lg border-slate-200 dark:border-slate-700 dark:bg-slate-800 text-sm">
+<option>194J - Professional (10%)</option>
+<option>194C - Contractor (2%)</option>
+<option>194I - Rent (10%)</option>
+</select>
+</div>
+</div>
+<div class="p-4 bg-slate-50 dark:bg-slate-800 rounded-lg flex justify-between items-center">
+<span class="text-sm font-medium">Estimated Net Liability</span>
+<span class="text-xl font-black text-primary">₹ 4,500.00</span>
+</div>
+</div>
+</div>
+<!-- MIS Summary & Quick Links -->
+<div class="bg-gradient-to-br from-primary to-blue-800 rounded-xl p-6 shadow-lg text-white">
+<div class="flex justify-between items-start mb-6">
+<div class="flex flex-col gap-1">
+<h3 class="text-lg font-bold">Daily MIS Summary</h3>
+<p class="text-white/70 text-sm">Automated business health report</p>
+</div>
+<span class="material-symbols-outlined text-3xl opacity-50">auto_awesome</span>
+</div>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between text-sm items-center border-b border-white/10 pb-2">
+<span class="opacity-80">Total Sales (MTD)</span>
+<span class="font-bold">₹ 14.2L</span>
+</div>
+<div class="flex justify-between text-sm items-center border-b border-white/10 pb-2">
+<span class="opacity-80">Total Expenses (MTD)</span>
+<span class="font-bold">₹ 8.5L</span>
+</div>
+<div class="flex justify-between text-sm items-center">
+<span class="opacity-80">Net Cash Flow</span>
+<span class="font-bold text-success-light">+ ₹ 5.7L</span>
+</div>
+</div>
+<a class="flex items-center justify-between group bg-white/10 hover:bg-white/20 p-3 rounded-lg transition-all" href="#">
+<span class="text-sm font-bold">Open Full MIS Dashboard</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

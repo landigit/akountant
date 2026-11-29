@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Expiry &amp; Batch Tracker | GST Compliance &amp; Inventory</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Header -->
+<div class="flex flex-1 overflow-hidden">
+<!-- Sidebar Navigation -->
+<!-- Main Content -->
+<main class="flex-1 overflow-y-auto p-8">
+<!-- Page Header -->
+<div class="flex flex-wrap justify-between items-start gap-4 mb-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-black leading-tight tracking-tight">Expiry &amp; Batch Management</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base max-w-xl">Centralized tracking for perishable goods. Manage lifecycles, mitigate waste, and maintain GST compliance for all stock movements.</p>
+</div>
+<button class="flex items-center justify-center rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold hover:bg-primary/90 transition-all shadow-md">
+<span class="material-symbols-outlined mr-2">add</span>
+                        Add New Batch
+                    </button>
+</div>
+<!-- KPI Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+<div class="flex flex-col gap-3 rounded-xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Critical Expiries (7 Days)</p>
+<span class="material-symbols-outlined text-red-500">warning</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-3xl font-black">12</p>
+<div class="flex items-center gap-1 text-red-500 text-sm font-bold">
+<span class="material-symbols-outlined text-xs">trending_up</span>
+<span>20% from last week</span>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Potential Waste Value</p>
+<span class="material-symbols-outlined text-orange-500">payments</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-3xl font-black">₹45,200</p>
+<div class="flex items-center gap-1 text-slate-500 text-sm font-medium">
+<span class="material-symbols-outlined text-xs">info</span>
+<span>Across 5 product categories</span>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Actions Completed Today</p>
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-3xl font-black">28</p>
+<div class="flex items-center gap-1 text-green-600 text-sm font-bold">
+<span class="material-symbols-outlined text-xs">task_alt</span>
+<span>8 batches discounted</span>
+</div>
+</div>
+</div>
+<!-- Tabs -->
+<div class="border-b border-slate-200 dark:border-slate-800 mb-6 flex gap-8">
+<button class="pb-3 border-b-2 border-primary text-primary text-sm font-bold flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">schedule</span>
+                        Upcoming Expiries
+                    </button>
+<button class="pb-3 border-b-2 border-transparent text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-slate-700 dark:hover:text-slate-200 flex items-center gap-2">
+<span class="material-symbols-outlined text-lg">history</span>
+                        Batch History
+                    </button>
+</div>
+<!-- Timeline / Batch List -->
+<div class="flex flex-col gap-4">
+<!-- Urgent Alert Row -->
+<div class="bg-red-50 dark:bg-red-900/10 border border-red-200 dark:border-red-800 rounded-xl p-5 flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-4">
+<div class="bg-red-500 text-white rounded-full p-2 flex items-center justify-center shadow-lg shadow-red-500/20">
+<span class="material-symbols-outlined">notification_important</span>
+</div>
+<div>
+<h4 class="text-red-900 dark:text-red-400 font-bold">Action Required: Immediate Expiry</h4>
+<p class="text-red-700 dark:text-red-400/80 text-sm">3 batches of 'Organic Milk 1L' expiring in less than 24 hours.</p>
+</div>
+</div>
+<div class="flex gap-3">
+<button class="bg-red-600 hover:bg-red-700 text-white text-xs font-bold px-4 py-2 rounded shadow-sm">Discount 50%</button>
+<button class="bg-white dark:bg-slate-900 border border-red-200 dark:border-red-800 text-red-600 dark:text-red-400 text-xs font-bold px-4 py-2 rounded">Mark Scrapped</button>
+</div>
+</div>
+<!-- Batch List Header -->
+<div class="grid grid-cols-12 px-6 py-3 text-xs font-bold text-slate-400 uppercase tracking-widest">
+<div class="col-span-3">Item / Batch ID</div>
+<div class="col-span-2">Mfg. Date</div>
+<div class="col-span-2">Qty On Hand</div>
+<div class="col-span-2">Countdown</div>
+<div class="col-span-3 text-right">Actions</div>
+</div>
+<!-- Batch Item 1 -->
+<div class="grid grid-cols-12 items-center bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-6 py-5 shadow-sm hover:shadow-md transition-shadow">
+<div class="col-span-3">
+<p class="text-slate-900 dark:text-slate-100 font-bold">Amul Gold Butter 500g</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">BID-2023-09882</p>
+</div>
+<div class="col-span-2">
+<p class="text-slate-700 dark:text-slate-300 text-sm">15 Oct 2023</p>
+</div>
+<div class="col-span-2">
+<p class="text-slate-900 dark:text-slate-100 font-bold">450 Units</p>
+<p class="text-slate-500 text-xs">₹12,400 Value</p>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400 text-xs font-black">
+<span class="material-symbols-outlined text-sm mr-1">timer</span>
+                                3 Days Left
+                            </span>
+</div>
+<div class="col-span-3 flex justify-end gap-2">
+<button class="text-primary hover:bg-primary/5 text-xs font-bold px-3 py-2 rounded transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">sell</span>
+                                Discount
+                            </button>
+<button class="text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-bold px-3 py-2 rounded transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete_forever</span>
+                                Scrap
+                            </button>
+<button class="text-slate-400 hover:text-slate-900 dark:hover:text-slate-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Batch Item 2 -->
+<div class="grid grid-cols-12 items-center bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-6 py-5 shadow-sm hover:shadow-md transition-shadow">
+<div class="col-span-3">
+<p class="text-slate-900 dark:text-slate-100 font-bold">Fresh Tomato Puree (Bulk)</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">BID-2024-01124</p>
+</div>
+<div class="col-span-2">
+<p class="text-slate-700 dark:text-slate-300 text-sm">02 Jan 2024</p>
+</div>
+<div class="col-span-2">
+<p class="text-slate-900 dark:text-slate-100 font-bold">1,200 Kg</p>
+<p class="text-slate-500 text-xs">₹38,000 Value</p>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-400 text-xs font-black">
+<span class="material-symbols-outlined text-sm mr-1">timer</span>
+                                12 Days Left
+                            </span>
+</div>
+<div class="col-span-3 flex justify-end gap-2">
+<button class="text-primary hover:bg-primary/5 text-xs font-bold px-3 py-2 rounded transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">sell</span>
+                                Discount
+                            </button>
+<button class="text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-bold px-3 py-2 rounded transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete_forever</span>
+                                Scrap
+                            </button>
+<button class="text-slate-400 hover:text-slate-900 dark:hover:text-slate-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Batch Item 3 -->
+<div class="grid grid-cols-12 items-center bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-6 py-5 shadow-sm hover:shadow-md transition-shadow opacity-90">
+<div class="col-span-3">
+<p class="text-slate-900 dark:text-slate-100 font-bold">Whole Wheat Flour 10kg</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">BID-2023-12005</p>
+</div>
+<div class="col-span-2">
+<p class="text-slate-700 dark:text-slate-300 text-sm">18 Dec 2023</p>
+</div>
+<div class="col-span-2">
+<p class="text-slate-900 dark:text-slate-100 font-bold">85 Bags</p>
+<p class="text-slate-500 text-xs">₹34,000 Value</p>
+</div>
+<div class="col-span-2">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-400 text-xs font-black">
+<span class="material-symbols-outlined text-sm mr-1">timer</span>
+                                45 Days Left
+                            </span>
+</div>
+<div class="col-span-3 flex justify-end gap-2">
+<button class="text-primary hover:bg-primary/5 text-xs font-bold px-3 py-2 rounded transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">sell</span>
+                                Discount
+                            </button>
+<button class="text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-bold px-3 py-2 rounded transition-colors flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">delete_forever</span>
+                                Scrap
+                            </button>
+<button class="text-slate-400 hover:text-slate-900 dark:hover:text-slate-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer Summary -->
+<div class="mt-12 p-6 bg-slate-100 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-wrap gap-12">
+<div>
+<h5 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Wastage Summary (Month)</h5>
+<div class="flex items-center gap-4">
+<div class="h-16 w-16 flex items-center justify-center rounded-full border-4 border-red-500 border-t-transparent -rotate-45">
+<span class="text-xs font-black text-slate-900 dark:text-slate-100">14%</span>
+</div>
+<div class="flex flex-col">
+<p class="text-lg font-bold">₹12,400</p>
+<p class="text-xs text-slate-500">Total loss this month</p>
+</div>
+</div>
+</div>
+<div>
+<h5 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Stock Movement Health</h5>
+<div class="flex items-center gap-4">
+<div class="h-16 w-16 flex items-center justify-center rounded-full border-4 border-green-500 border-l-transparent rotate-12">
+<span class="text-xs font-black text-slate-900 dark:text-slate-100">86%</span>
+</div>
+<div class="flex flex-col">
+<p class="text-lg font-bold">Excellent</p>
+<p class="text-xs text-slate-500">Efficiency rating</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</body></html>

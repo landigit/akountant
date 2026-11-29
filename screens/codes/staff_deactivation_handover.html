@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<title>Staff Deactivation &amp; Handover</title>
+</head>
+<body class="bg-slate-200 dark:bg-background-dark font-display">
+<!-- Modal Backdrop -->
+<div class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 z-50">
+<!-- Modal Container -->
+<div class="bg-background-light dark:bg-background-dark w-full max-w-2xl rounded-xl shadow-2xl overflow-hidden flex flex-col">
+<!-- PageHeading Component Style Integration -->
+<div class="relative flex h-auto w-full flex-col bg-background-light dark:bg-background-dark">
+<div class="flex flex-col flex-1">
+<!-- Header Section -->
+<div class="flex flex-wrap justify-between items-start gap-3 p-6 border-b border-primary/10">
+<div class="flex min-w-72 flex-col gap-2">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl">person_remove</span>
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-[28px] font-bold leading-tight">Deactivate Staff Member</p>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-normal leading-normal">
+                                Revoking access for this user will prevent them from logging into the GST &amp; compliance dashboard immediately.
+                            </p>
+</div>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Staff Details Section -->
+<div class="px-6 py-4">
+<h3 class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-bold leading-tight pb-3">Staff Details</h3>
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/50 p-4 rounded-lg border border-primary/5 justify-between">
+<div class="flex items-center gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-primary/20" data-alt="Professional headshot of a staff member" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBB51RbymPaXMGDG5cm5Ly6FRBjISyRQFW5W-1F1tWzDzBS6RVrPksoj0E4DunvfLLEX0x7aiOj6XpG3qntfIpFiIW_6Q0FfF0x2zLo8wp9xli8k9Te0F99j1sVntERAVaAcxkzB3AjpD8Jx1K7JrZwomHIdR7pQJEE80lGQfb7i377hOJNPhLQs_S7_Hlb-CqPyhpOPNu6CvqugVzVFqIVGfxGHnwN5q5F9dRx3ak01uw0hcZl0P1yctSeTU6f1BD8vxzxV9lGcQ");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-normal">Arjun Mehta</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal">Senior Accountant • Role: Staff</p>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-2 px-3 py-1 bg-green-100 dark:bg-green-900/30 rounded-full">
+<div class="size-2 rounded-full bg-green-600"></div>
+<span class="text-xs font-medium text-green-700 dark:text-green-400 uppercase tracking-wider">Active</span>
+</div>
+</div>
+</div>
+<!-- Task & Document Handover Section -->
+<div class="px-6 py-4 bg-primary/5 border-y border-primary/10">
+<div class="flex items-center gap-2 pb-2">
+<span class="material-symbols-outlined text-primary">assignment_turned_in</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">Task &amp; Document Handover</h3>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-normal leading-relaxed pb-4">
+                            Before deactivating, reassign all pending collections, open invoices, and compliance filings to another active staff member to ensure continuity.
+                        </p>
+<!-- Selection Component -->
+<div class="space-y-4">
+<label class="block">
+<span class="text-slate-900 dark:text-slate-100 text-sm font-semibold mb-2 block">Reassign Pending Tasks To:</span>
+<div class="relative">
+<select class="w-full bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded-lg py-2.5 pl-3 pr-10 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary focus:border-primary appearance-none">
+<option value="">Select an active staff member</option>
+<option value="1">Priya Sharma (Manager)</option>
+<option value="2">Rohan Varma (Admin)</option>
+<option value="3">Anjali Gupta (Senior Accountant)</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-500">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</label>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-900 p-3 rounded border border-slate-200 dark:border-slate-700 flex flex-col">
+<span class="text-xs text-slate-500 uppercase font-bold tracking-widest">Pending Collections</span>
+<span class="text-xl font-bold text-primary">12</span>
+</div>
+<div class="bg-white dark:bg-slate-900 p-3 rounded border border-slate-200 dark:border-slate-700 flex flex-col">
+<span class="text-xs text-slate-500 uppercase font-bold tracking-widest">Open Invoices</span>
+<span class="text-xl font-bold text-primary">08</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Confirmation Section -->
+<div class="px-6 py-6 space-y-4">
+<label class="flex items-start gap-3 cursor-pointer group">
+<div class="relative flex items-center mt-1">
+<input class="peer h-5 w-5 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+</div>
+<span class="text-sm text-slate-700 dark:text-slate-300 leading-normal">
+                                I understand that <span class="font-bold">Arjun Mehta</span> will no longer be able to log in and all API keys associated with this user will be revoked.
+                            </span>
+</label>
+<!-- Action Buttons -->
+<div class="flex gap-3 justify-end pt-4">
+<button class="px-6 py-2.5 rounded-lg font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                                Cancel
+                            </button>
+<button class="px-6 py-2.5 rounded-lg font-semibold bg-primary text-white hover:bg-red-700 shadow-lg shadow-primary/20 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">no_accounts</span>
+                                Confirm Deactivation
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body></html>

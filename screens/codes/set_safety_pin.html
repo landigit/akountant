@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Set Safety PIN</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .pin-dot { @apply w-4 h-4 rounded-full border-2 border-slate-300 dark:border-slate-600 transition-all duration-200; }
+        .pin-dot.filled { @apply bg-primary border-primary scale-110; }
+        .keypad-btn { @apply flex items-center justify-center w-16 h-16 md:w-20 md:h-20 rounded-full text-2xl font-semibold transition-all active:scale-95 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex items-center justify-center p-4">
+<div class="w-full max-w-md bg-white dark:bg-slate-900 rounded-[2.5rem] shadow-2xl border-[8px] border-slate-800 dark:border-slate-800 overflow-hidden flex flex-col h-[850px] relative">
+<div class="h-10 w-full flex justify-between items-center px-8 pt-4">
+<span class="text-xs font-semibold">9:41</span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-sm">signal_cellular_4_bar</span>
+<span class="material-symbols-outlined text-sm">wifi</span>
+<span class="material-symbols-outlined text-sm">battery_full</span>
+</div>
+</div>
+<div class="px-8 pt-10 pb-6 text-center">
+<div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">lock</span>
+</div>
+<h1 class="text-2xl font-bold text-slate-900 dark:text-white mb-3">Set Safety PIN</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed px-4">
+            Set a 6-digit PIN to secure your account and access your business dashboard.
+        </p>
+</div>
+<div class="flex-1 flex flex-col items-center justify-center px-8">
+<div class="flex gap-4 mb-8">
+<div class="pin-dot filled"></div>
+<div class="pin-dot filled"></div>
+<div class="pin-dot filled"></div>
+<div class="pin-dot"></div>
+<div class="pin-dot"></div>
+<div class="pin-dot"></div>
+</div>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-full">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-[11px] font-bold text-slate-600 dark:text-slate-400 uppercase tracking-widest">Step 1 of 2</span>
+</div>
+</div>
+<div class="bg-slate-50/50 dark:bg-slate-800/30 p-8 pt-10 pb-12">
+<div class="grid grid-cols-3 gap-y-4 gap-x-8 max-w-[280px] mx-auto">
+<button class="keypad-btn">1</button>
+<button class="keypad-btn">2</button>
+<button class="keypad-btn">3</button>
+<button class="keypad-btn">4</button>
+<button class="keypad-btn">5</button>
+<button class="keypad-btn">6</button>
+<button class="keypad-btn">7</button>
+<button class="keypad-btn">8</button>
+<button class="keypad-btn">9</button>
+<button class="keypad-btn opacity-0 cursor-default" disabled=""></button>
+<button class="keypad-btn">0</button>
+<button class="keypad-btn text-slate-400">
+<span class="material-symbols-outlined text-3xl">backspace</span>
+</button>
+</div>
+</div>
+<div class="h-1.5 w-32 bg-slate-300 dark:bg-slate-700 rounded-full mx-auto mb-2"></div>
+</div>
+<div class="hidden lg:flex flex-col ml-12 max-w-xs space-y-6">
+<div class="p-6 bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800">
+<h3 class="font-bold text-slate-900 dark:text-white mb-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">security</span>
+            Security Best Practices
+        </h3>
+<ul class="text-sm text-slate-500 dark:text-slate-400 space-y-3 mt-4">
+<li class="flex gap-2">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+                Avoid consecutive numbers like 123456
+            </li>
+<li class="flex gap-2">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+                Don't use your birth year or mobile last digits
+            </li>
+<li class="flex gap-2">
+<span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
+                This PIN is required for every GST filing action
+            </li>
+</ul>
+</div>
+<div class="p-6 bg-primary/5 rounded-2xl border border-primary/10">
+<p class="text-sm text-primary font-medium">
+            Need help? Contact your administrator to reset your login credentials.
+        </p>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Invoice Template Customizer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1435b8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111421",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Top Navigation Bar -->
+<!-- Main Content Split Screen -->
+<main class="flex flex-1 overflow-hidden">
+<!-- Left Panel: Editor -->
+<aside class="w-[400px] flex-shrink-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-y-auto no-scrollbar">
+<div class="p-6 space-y-8">
+<!-- Branding Section -->
+<section>
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-4">Branding</h3>
+<div class="space-y-4">
+<div>
+<label class="block text-sm font-medium mb-2">Business Logo</label>
+<div class="flex items-center justify-center w-full h-32 px-4 transition bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 border-dashed rounded-xl hover:border-primary group">
+<label class="flex flex-col items-center justify-center w-full h-full cursor-pointer">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary mb-2">cloud_upload</span>
+<span class="text-sm text-slate-500 group-hover:text-primary">Click to upload PNG or SVG</span>
+<input class="hidden" type="file"/>
+</label>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium mb-2">Brand Color</label>
+<div class="flex flex-wrap gap-3">
+<button class="size-8 rounded-full bg-primary ring-2 ring-offset-2 ring-primary"></button>
+<button class="size-8 rounded-full bg-[#D93025] hover:scale-110 transition-transform"></button>
+<button class="size-8 rounded-full bg-[#188038] hover:scale-110 transition-transform"></button>
+<button class="size-8 rounded-full bg-[#F9AB00] hover:scale-110 transition-transform"></button>
+<button class="size-8 rounded-full bg-[#7627BB] hover:scale-110 transition-transform"></button>
+<button class="size-8 rounded-full bg-[#000000] hover:scale-110 transition-transform"></button>
+<button class="size-8 rounded-full border border-slate-300 flex items-center justify-center hover:bg-slate-50">
+<span class="material-symbols-outlined text-xs">add</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<div class="h-px bg-slate-100 dark:bg-slate-800"></div>
+<!-- Typography Section -->
+<section>
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-4">Typography</h3>
+<div class="grid grid-cols-1 gap-3">
+<button class="flex items-center justify-between p-3 rounded-lg border-2 border-primary bg-primary/5">
+<span class="font-medium">Inter / Roboto</span>
+<span class="material-symbols-outlined text-primary">check_circle</span>
+</button>
+<button class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800">
+<span class="font-serif">Playfair / Lato</span>
+<span class="material-symbols-outlined text-slate-300">circle</span>
+</button>
+<button class="flex items-center justify-between p-3 rounded-lg border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800">
+<span class="font-mono text-xs">JetBrains / Inter</span>
+<span class="material-symbols-outlined text-slate-300">circle</span>
+</button>
+</div>
+</section>
+<div class="h-px bg-slate-100 dark:bg-slate-800"></div>
+<!-- Field Visibility Section -->
+<section>
+<h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-4">Visible Fields</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">account_balance</span>
+<span class="text-sm font-medium">Bank Details</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">qr_code_2</span>
+<span class="text-sm font-medium">Payment QR Code</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">draw</span>
+<span class="text-sm font-medium">Digital Signature</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">description</span>
+<span class="text-sm font-medium">Terms &amp; Conditions</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</section>
+</div>
+</aside>
+<!-- Right Panel: Live Preview -->
+<section class="flex-1 bg-slate-100 dark:bg-slate-950 p-8 overflow-y-auto relative">
+<!-- Preview Toolbar -->
+<div class="sticky top-0 mb-6 flex items-center justify-between z-10">
+<div class="flex items-center gap-2 bg-white dark:bg-slate-800 p-1 rounded-lg border border-slate-200 dark:border-slate-700 shadow-sm">
+<button class="p-1.5 rounded hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-sm">zoom_out</span>
+</button>
+<span class="text-xs font-semibold px-2">100%</span>
+<button class="p-1.5 rounded hover:bg-slate-100 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-sm">zoom_in</span>
+</button>
+</div>
+<div class="flex gap-2">
+<button class="p-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-sm hover:bg-slate-50">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">print</span>
+</button>
+<button class="p-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg shadow-sm hover:bg-slate-50">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-300">download</span>
+</button>
+</div>
+</div>
+<!-- Live PDF Template -->
+<div class="mx-auto w-full max-w-[800px] bg-white text-slate-900 shadow-2xl min-h-[1100px] p-12 flex flex-col">
+<!-- Invoice Header -->
+<div class="flex justify-between items-start mb-12">
+<div>
+<div class="size-20 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-primary text-4xl">business</span>
+</div>
+<h2 class="text-2xl font-bold">Vantage Global Solutions</h2>
+<p class="text-sm text-slate-500">123 Business Hub, MG Road<br/>Bangalore, Karnataka 560001<br/>GSTIN: 29AAAAA0000A1Z5</p>
+</div>
+<div class="text-right">
+<h1 class="text-4xl font-black text-primary mb-2">TAX INVOICE</h1>
+<div class="space-y-1 text-sm">
+<p><span class="font-semibold">Invoice #:</span> INV-2024-001</p>
+<p><span class="font-semibold">Date:</span> Oct 24, 2023</p>
+<p><span class="font-semibold">Due Date:</span> Nov 08, 2023</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-12 mb-12">
+<div>
+<h4 class="text-xs font-bold uppercase text-slate-400 mb-2">Bill To</h4>
+<p class="font-bold">Creative Digital Agency</p>
+<p class="text-sm text-slate-600">45 Tech Park, Whitefield<br/>Bangalore, KA 560066<br/>GSTIN: 29BBBBB1111B1Z2</p>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase text-slate-400 mb-2">Ship To</h4>
+<p class="font-bold">Creative Digital Agency</p>
+<p class="text-sm text-slate-600">45 Tech Park, Whitefield<br/>Bangalore, KA 560066</p>
+</div>
+</div>
+<!-- Line Items Table -->
+<table class="w-full mb-12">
+<thead>
+<tr class="border-b-2 border-primary">
+<th class="text-left py-4 text-sm font-bold uppercase">Item Description</th>
+<th class="text-center py-4 text-sm font-bold uppercase">HSN</th>
+<th class="text-right py-4 text-sm font-bold uppercase">Qty</th>
+<th class="text-right py-4 text-sm font-bold uppercase">Rate</th>
+<th class="text-right py-4 text-sm font-bold uppercase">Amount</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100">
+<tr>
+<td class="py-4">
+<p class="font-semibold">Premium Dashboard UI Kit</p>
+<p class="text-xs text-slate-500">Annual Subscription - Professional Tier</p>
+</td>
+<td class="py-4 text-center text-sm">9983</td>
+<td class="py-4 text-right text-sm">1</td>
+<td class="py-4 text-right text-sm">₹12,499.00</td>
+<td class="py-4 text-right text-sm font-semibold">₹12,499.00</td>
+</tr>
+<tr>
+<td class="py-4">
+<p class="font-semibold">Custom Icon Set</p>
+<p class="text-xs text-slate-500">25 Vector Icons for Corporate Branding</p>
+</td>
+<td class="py-4 text-center text-sm">9983</td>
+<td class="py-4 text-right text-sm">1</td>
+<td class="py-4 text-right text-sm">₹4,500.00</td>
+<td class="py-4 text-right text-sm font-semibold">₹4,500.00</td>
+</tr>
+</tbody>
+</table>
+<!-- Totals and GST Section -->
+<div class="flex justify-between items-start mt-auto pt-12">
+<div class="w-1/2">
+<div class="p-4 bg-slate-50 rounded-lg">
+<h4 class="text-xs font-bold uppercase text-slate-400 mb-3">Bank Details</h4>
+<div class="text-xs space-y-1">
+<p><span class="font-semibold">Bank:</span> HDFC Bank Ltd</p>
+<p><span class="font-semibold">A/c No:</span> 50100012345678</p>
+<p><span class="font-semibold">IFSC:</span> HDFC0001234</p>
+<p><span class="font-semibold">Branch:</span> Koramangala, Bangalore</p>
+</div>
+</div>
+<div class="mt-4 flex items-center gap-4">
+<div class="size-24 border border-slate-200 p-1">
+<div class="w-full h-full bg-slate-100 flex items-center justify-center" data-alt="Sample QR Code for payment" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDSyLgXmN6-PYi_XE3BqDwok0hSZlNvf0K6df8TL1_dPZt-_PaLShP4TUFguLEwRDLj-4K9ba7uAv2Xod53DyasvjD-ky3cZDrTz-UChxRl-zJJw2wwN8mxeQK3WNce6HAXRk1ZOI-aceeDJOk3RMW4vLMg_5gA2BMAdDWR79oZl2tayVZ4enqvBxC6ewTdAUb9dYkXh2Mx8eYGE88RrAc1KHil6dZDiLKpH-yygtX1bA2xobZThONlr-6YJ1CCn2P4REGXfcAWIQ')"></div>
+</div>
+<div class="text-xs text-slate-500 italic max-w-[150px]">
+                                    Scan QR code to pay via UPI or any banking app
+                                </div>
+</div>
+</div>
+<div class="w-1/3">
+<div class="space-y-2">
+<div class="flex justify-between text-sm">
+<span>Subtotal</span>
+<span>₹16,999.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span>CGST (9%)</span>
+<span>₹1,529.91</span>
+</div>
+<div class="flex justify-between text-sm">
+<span>SGST (9%)</span>
+<span>₹1,529.91</span>
+</div>
+<div class="h-px bg-slate-200 my-2"></div>
+<div class="flex justify-between text-lg font-bold text-primary">
+<span>Total</span>
+<span>₹20,058.82</span>
+</div>
+<div class="text-[10px] text-right text-slate-400 italic mt-2">
+                                    Amount in words: Twenty Thousand Fifty Eight Rupees and Eighty Two Paise only.
+                                </div>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-slate-100 flex justify-between items-end">
+<div class="text-[10px] text-slate-400 max-w-xs">
+<p class="font-bold mb-1 uppercase">Terms &amp; Conditions</p>
+<p>Payment is due within 15 days. Please include invoice number on your check. Goods once sold will not be taken back or exchanged.</p>
+</div>
+<div class="text-center">
+<div class="h-12 w-32 border-b border-slate-200 mb-2 mx-auto flex items-center justify-center italic text-slate-400 font-serif">
+                                Authorized Signatory
+                            </div>
+<p class="text-[10px] font-bold uppercase">For Vantage Global Solutions</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body></html>

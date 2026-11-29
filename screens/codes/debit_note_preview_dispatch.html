@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Debit Note Preview &amp; Dispatch</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<main class="flex flex-1 flex-col p-6 gap-6 max-w-[1440px] mx-auto w-full">
+<div class="@container">
+<div class="flex flex-1 flex-col items-start justify-between gap-4 rounded-xl border border-emerald-200 bg-emerald-50 dark:bg-emerald-950/20 dark:border-emerald-900/50 p-4 @[480px]:flex-row @[480px]:items-center shadow-sm">
+<div class="flex items-center gap-3">
+<div class="bg-emerald-500 text-white rounded-full p-1 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+</div>
+<div class="flex flex-col">
+<p class="text-emerald-900 dark:text-emerald-100 text-sm font-bold leading-tight">Success</p>
+<p class="text-emerald-700 dark:text-emerald-400 text-sm font-normal leading-normal">Debit Note <span class="font-bold">DN-2024-001</span> created successfully</p>
+</div>
+</div>
+<a class="text-sm font-bold leading-normal tracking-[0.015em] flex items-center gap-2 text-emerald-800 dark:text-emerald-300 hover:underline" href="#">
+                            View Ledger
+                            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="flex flex-wrap justify-between items-end gap-3">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm mb-1">
+<a class="hover:text-primary" href="#">Purchases</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<a class="hover:text-primary" href="#">Debit Notes</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>DN-2024-001</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-black leading-tight tracking-[-0.033em]">Preview &amp; Dispatch</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal">Vendor: <span class="font-semibold text-slate-700 dark:text-slate-200">Global Supplies Pvt Ltd</span></p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded h-10 px-4 bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-bold transition-colors hover:bg-slate-300">
+<span class="material-symbols-outlined mr-2 text-[18px]">edit</span> Edit Note
+                        </button>
+<button class="flex items-center justify-center rounded h-10 px-4 bg-slate-200 dark:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-bold transition-colors hover:bg-slate-300">
+<span class="material-symbols-outlined mr-2 text-[18px]">print</span> Print
+                        </button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 h-full items-start">
+<div class="lg:col-span-2 space-y-4">
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-lg overflow-hidden flex flex-col min-h-[800px]">
+<div class="bg-slate-100 dark:bg-slate-800 p-3 border-b border-slate-200 dark:border-slate-700 flex justify-between items-center">
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">Document Preview (PDF)</span>
+<div class="flex gap-2">
+<button class="p-1 hover:bg-slate-200 dark:hover:bg-slate-700 rounded"><span class="material-symbols-outlined text-[20px]">zoom_in</span></button>
+<button class="p-1 hover:bg-slate-200 dark:hover:bg-slate-700 rounded"><span class="material-symbols-outlined text-[20px]">zoom_out</span></button>
+</div>
+</div>
+<div class="flex-1 p-12 bg-slate-50 dark:bg-slate-950 flex justify-center overflow-y-auto">
+<div class="w-full max-w-[650px] bg-white text-black p-10 shadow-xl border border-slate-200 h-fit">
+<div class="flex justify-between border-b-2 border-primary pb-6 mb-8">
+<div>
+<h2 class="text-2xl font-black text-primary">DEBIT NOTE</h2>
+<p class="text-sm text-slate-500 mt-1">Ref: DN-2024-001</p>
+<p class="text-sm text-slate-500">Date: 24 Oct 2024</p>
+</div>
+<div class="text-right">
+<h3 class="font-bold text-lg">Acme Tech Corp</h3>
+<p class="text-xs text-slate-600">GSTIN: 27AAAAA0000A1Z5</p>
+<p class="text-xs text-slate-600">123 Business Hub, Mumbai</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8 mb-8">
+<div>
+<p class="text-[10px] uppercase font-bold text-slate-400 mb-1">Bill To:</p>
+<h4 class="font-bold">Global Supplies Pvt Ltd</h4>
+<p class="text-xs text-slate-600">GSTIN: 27BBBBB1111B1Z2</p>
+<p class="text-xs text-slate-600">Plot 45, Industrial Area, Pune</p>
+</div>
+<div class="text-right">
+<p class="text-[10px] uppercase font-bold text-slate-400 mb-1">Reason for Issuance:</p>
+<p class="text-xs font-medium">Return of Damaged Goods</p>
+<p class="text-[10px] uppercase font-bold text-slate-400 mt-3 mb-1">Original Invoice Ref:</p>
+<p class="text-xs">INV-8829 | 15 Oct 2024</p>
+</div>
+</div>
+<table class="w-full text-left border-collapse mb-8">
+<thead>
+<tr class="border-b border-slate-200">
+<th class="py-3 text-[10px] uppercase font-bold text-slate-400">Description</th>
+<th class="py-3 text-[10px] uppercase font-bold text-slate-400 text-center">HSN</th>
+<th class="py-3 text-[10px] uppercase font-bold text-slate-400 text-center">Qty</th>
+<th class="py-3 text-[10px] uppercase font-bold text-slate-400 text-right">Rate</th>
+<th class="py-3 text-[10px] uppercase font-bold text-slate-400 text-right">Amount</th>
+</tr>
+</thead>
+<tbody class="text-xs">
+<tr class="border-b border-slate-100">
+<td class="py-4">Wireless Mechanical Keyboard (K-900) - Damaged Housing</td>
+<td class="py-4 text-center">8471</td>
+<td class="py-4 text-center">15</td>
+<td class="py-4 text-right">₹4,200.00</td>
+<td class="py-4 text-right">₹63,000.00</td>
+</tr>
+<tr class="border-b border-slate-100">
+<td class="py-4">USB-C Hub (11-in-1) - Connectivity Issues</td>
+<td class="py-4 text-center">8517</td>
+<td class="py-4 text-center">8</td>
+<td class="py-4 text-right">₹1,500.00</td>
+<td class="py-4 text-right">₹12,000.00</td>
+</tr>
+</tbody>
+</table>
+<div class="flex justify-end">
+<div class="w-64 space-y-2">
+<div class="flex justify-between text-xs">
+<span class="text-slate-500">Subtotal</span>
+<span class="font-medium">₹75,000.00</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-slate-500">CGST (9%)</span>
+<span class="font-medium">₹6,750.00</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-slate-500">SGST (9%)</span>
+<span class="font-medium">₹6,750.00</span>
+</div>
+<div class="flex justify-between text-base font-bold pt-2 border-t border-slate-200">
+<span>Total Payable</span>
+<span class="text-primary">₹88,500.00</span>
+</div>
+</div>
+</div>
+<div class="mt-20 flex justify-between items-end">
+<div class="text-[10px] text-slate-400">
+<p>Computer Generated Document</p>
+<p>Generated via GST &amp; Inventory Manager</p>
+</div>
+<div class="text-center border-t border-slate-200 pt-2 w-48">
+<p class="text-xs font-bold">Authorized Signatory</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1 flex flex-col gap-6">
+<section class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl shadow-sm p-6 flex flex-col gap-6">
+<h3 class="text-lg font-bold">Dispatch &amp; Record</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 border border-slate-100 dark:border-slate-800 rounded-lg bg-slate-50/50 dark:bg-slate-800/30">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">mail</span>
+<div>
+<p class="text-sm font-semibold">Email to Vendor</p>
+<p class="text-[11px] text-slate-500">accounts@globalsupplies.com</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 border border-slate-100 dark:border-slate-800 rounded-lg bg-slate-50/50 dark:bg-slate-800/30">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">chat</span>
+<div>
+<p class="text-sm font-semibold">Share via WhatsApp</p>
+<p class="text-[11px] text-slate-500">+91 98765-43210</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 border border-slate-100 dark:border-slate-800 rounded-lg bg-slate-50/50 dark:bg-slate-800/30">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-500">download</span>
+<div>
+<p class="text-sm font-semibold">Download for Records</p>
+<p class="text-[11px] text-slate-500">PDF, Excel format available</p>
+</div>
+</div>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer dark:bg-slate-700 peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all dark:border-gray-600 peer-checked:bg-primary"></div>
+</div>
+</div>
+</div>
+<div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+<label class="flex items-start gap-3 cursor-pointer group">
+<input class="mt-1 w-4 h-4 rounded text-primary focus:ring-primary border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800" type="checkbox"/>
+<div class="flex flex-col">
+<span class="text-sm font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary transition-colors">Mark as Sent</span>
+<span class="text-xs text-slate-500">This will automatically update the accounting ledger and adjust vendor balance.</span>
+</div>
+</label>
+</div>
+<div class="space-y-3">
+<button class="w-full flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white font-bold py-3 px-4 rounded-xl transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">send</span> Dispatch Note
+                                </button>
+<p class="text-[10px] text-center text-slate-400">Dispatching will notify the vendor and update your local books immediately.</p>
+</div>
+</section>
+<section class="bg-primary/5 dark:bg-primary/10 border border-primary/20 rounded-xl p-6 flex flex-col gap-4">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">cloud_sync</span>
+</div>
+<div>
+<h4 class="text-sm font-bold">GST Compliance</h4>
+<p class="text-xs text-slate-500">Portal filing required by 11th Nov</p>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 border-2 border-primary text-primary hover:bg-primary hover:text-white font-bold py-2 px-4 rounded-xl transition-all">
+                                Sync with GST Portal
+                            </button>
+<div class="flex items-center gap-2 text-[11px] text-slate-500 bg-white/50 dark:bg-slate-800/50 p-2 rounded">
+<span class="material-symbols-outlined text-[14px]">info</span>
+<span>Automated reporting for GSTR-1 and ITC adjustments.</span>
+</div>
+</section>
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5">
+<h4 class="text-sm font-bold mb-4">Audit Trail</h4>
+<div class="space-y-4">
+<div class="flex gap-3">
+<div class="flex flex-col items-center">
+<div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+<div class="w-[1px] h-full bg-slate-200 dark:bg-slate-800"></div>
+</div>
+<div>
+<p class="text-xs font-bold">Debit Note Generated</p>
+<p class="text-[10px] text-slate-500">Today, 10:45 AM • By Admin</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="flex flex-col items-center">
+<div class="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="w-[1px] h-full bg-slate-200 dark:bg-slate-800 border-dashed"></div>
+</div>
+<div>
+<p class="text-xs font-bold text-slate-400">Pending Dispatch</p>
+<p class="text-[10px] text-slate-500">Waiting for user action</p>
+</div>
+</div>
+<div class="flex gap-3">
+<div class="flex flex-col items-center">
+<div class="w-2 h-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+<div>
+<p class="text-xs font-bold text-slate-400">GST Portal Sync</p>
+<p class="text-[10px] text-slate-500">Not started</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="mt-auto py-6 px-10 border-t border-slate-200 dark:border-slate-800 flex justify-between items-center text-slate-500 text-xs">
+<p>© 2024 GST &amp; Inventory Manager. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="hover:text-primary" href="#">Support</a>
+<a class="hover:text-primary" href="#">Privacy Policy</a>
+<a class="hover:text-primary" href="#">Terms of Service</a>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

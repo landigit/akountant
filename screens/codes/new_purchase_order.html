@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New Purchase Order | GST &amp; Compliance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .step-active { @apply text-primary border-primary; }
+        .step-inactive { @apply text-slate-400 border-transparent; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<main class="flex-1 flex flex-col lg:flex-row">
+<section class="flex-1 p-6 lg:p-8 space-y-6 overflow-y-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full text-slate-500">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div>
+<h1 class="text-2xl font-black tracking-tight text-slate-900 dark:text-white">New Purchase Order</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Create a formal order request for restocking items.</p>
+</div>
+</div>
+<div class="flex items-center gap-2 text-sm font-medium text-slate-500">
+<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-full">PO ID: #PUR-2023-089</span>
+</div>
+</div>
+<div class="flex items-center gap-0 max-w-2xl mx-auto">
+<div class="flex flex-1 items-center gap-3 pb-4 border-b-2 border-primary">
+<div class="size-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">1</div>
+<span class="font-bold text-primary text-sm">Vendor Details</span>
+</div>
+<div class="flex flex-1 items-center gap-3 pb-4 border-b-2 border-slate-200 dark:border-slate-800">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-500 flex items-center justify-center font-bold text-sm">2</div>
+<span class="font-bold text-slate-400 text-sm">Add Items</span>
+</div>
+<div class="flex flex-1 items-center gap-3 pb-4 border-b-2 border-slate-200 dark:border-slate-800">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-500 flex items-center justify-center font-bold text-sm">3</div>
+<span class="font-bold text-slate-400 text-sm">Review &amp; Confirm</span>
+</div>
+</div>
+<div class="max-w-4xl mx-auto bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="p-6 border-b border-slate-100 dark:border-slate-800">
+<h2 class="text-lg font-bold text-slate-900 dark:text-white">Vendor Details</h2>
+<p class="text-sm text-slate-500 mt-1">Select an authorized vendor from your list or add a new one for compliance.</p>
+</div>
+<div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Select Vendor</label>
+<div class="relative">
+<select class="w-full bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary py-2.5">
+<option value="">Search existing vendors...</option>
+<option>Global Textiles Ltd (GSTIN: 29AAAAA0000A1Z5)</option>
+<option>Apex Logistics (GSTIN: 27BBBBB1111B2Z6)</option>
+<option>Standard Packaging Co.</option>
+</select>
+</div>
+<button class="text-xs text-primary font-bold flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm">add</span> Add New Vendor
+                            </button>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Expected Delivery Date</label>
+<input class="w-full bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary py-2.5" type="date"/>
+</div>
+</div>
+</div>
+<div class="max-w-6xl mx-auto space-y-4">
+<div class="flex justify-between items-end">
+<h2 class="text-lg font-bold text-slate-900 dark:text-white">Add Items to Order</h2>
+<div class="relative w-72">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">search</span>
+<input class="w-full pl-10 py-2 bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary" placeholder="Search by name or HSN..." type="text"/>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-slate-50 dark:bg-slate-800/50 text-slate-500 dark:text-slate-400 text-xs uppercase font-bold">
+<th class="px-6 py-4">Product Name</th>
+<th class="px-6 py-4">HSN Code</th>
+<th class="px-6 py-4">Current Stock</th>
+<th class="px-6 py-4 w-32">Order Qty</th>
+<th class="px-6 py-4 w-40">Unit Price (₹)</th>
+<th class="px-6 py-4">Tax (GST %)</th>
+<th class="px-6 py-4 text-right">Total</th>
+<th class="px-6 py-4"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-900 dark:text-white">Organic Cotton T-Shirt</span>
+<span class="text-xs text-slate-400">SKU: APP-TS-001</span>
+</div>
+</td>
+<td class="px-6 py-4 font-mono text-sm text-slate-600 dark:text-slate-400">61091000</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">124 units</td>
+<td class="px-6 py-4">
+<input class="w-full bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded text-sm p-1.5 focus:ring-primary" type="number" value="50"/>
+</td>
+<td class="px-6 py-4">
+<input class="w-full bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded text-sm p-1.5 focus:ring-primary" type="number" value="450.00"/>
+</td>
+<td class="px-6 py-4">
+<select class="bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded text-xs p-1 focus:ring-primary">
+<option>5% GST</option>
+<option selected="">12% GST</option>
+<option>18% GST</option>
+<option>28% GST</option>
+</select>
+</td>
+<td class="px-6 py-4 text-right font-bold text-slate-900 dark:text-white">₹25,200.00</td>
+<td class="px-6 py-4 text-right">
+<button class="text-slate-400 hover:text-red-500">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
+<td class="px-6 py-4">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-900 dark:text-white">Eco-Leather Journal</span>
+<span class="text-xs text-slate-400">SKU: STA-JN-092</span>
+</div>
+</td>
+<td class="px-6 py-4 font-mono text-sm text-slate-600 dark:text-slate-400">48201010</td>
+<td class="px-6 py-4 text-sm text-red-500 font-medium">8 units (Low)</td>
+<td class="px-6 py-4">
+<input class="w-full bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded text-sm p-1.5 focus:ring-primary" type="number" value="100"/>
+</td>
+<td class="px-6 py-4">
+<input class="w-full bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded text-sm p-1.5 focus:ring-primary" type="number" value="120.00"/>
+</td>
+<td class="px-6 py-4">
+<select class="bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded text-xs p-1 focus:ring-primary">
+<option>5% GST</option>
+<option>12% GST</option>
+<option selected="">18% GST</option>
+<option>28% GST</option>
+</select>
+</td>
+<td class="px-6 py-4 text-right font-bold text-slate-900 dark:text-white">₹14,160.00</td>
+<td class="px-6 py-4 text-right">
+<button class="text-slate-400 hover:text-red-500">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-4 bg-slate-50 dark:bg-slate-800/50 flex justify-center">
+<button class="flex items-center gap-2 text-primary font-bold text-sm">
+<span class="material-symbols-outlined text-lg">add_circle</span>
+                                Add Row
+                            </button>
+</div>
+</div>
+</div>
+<div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start gap-8">
+<div class="w-full md:w-1/2 space-y-4">
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700 dark:text-slate-300">Purchase Notes</label>
+<textarea class="w-full bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 rounded-lg text-sm min-h-[100px] focus:ring-primary focus:border-primary" placeholder="Any specific instructions for the vendor..."></textarea>
+</div>
+</div>
+<div class="w-full md:w-80 bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+<h3 class="font-bold text-slate-900 dark:text-white border-b border-slate-100 dark:border-slate-800 pb-3 uppercase text-xs tracking-wider text-slate-400">Total Summary</h3>
+<div class="space-y-3">
+<div class="flex justify-between text-sm">
+<span class="text-slate-500">Subtotal</span>
+<span class="font-medium">₹34,500.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-slate-500">GST Amount</span>
+<span class="font-medium">₹4,860.00</span>
+</div>
+<div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex justify-between items-center">
+<span class="font-bold text-slate-900 dark:text-white">Grand Total</span>
+<span class="text-xl font-black text-primary">₹39,360.00</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex justify-end gap-3 pt-6 border-t border-slate-200 dark:border-slate-800">
+<button class="px-6 py-2.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold text-sm hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                        Save as Draft
+                    </button>
+<button class="px-8 py-2.5 rounded-lg bg-primary text-white font-bold text-sm shadow-md shadow-primary/20 hover:bg-primary/90 transition-all flex items-center gap-2">
+                        Confirm &amp; Send PO
+                        <span class="material-symbols-outlined text-lg">send</span>
+</button>
+</div>
+</section>
+</main>
+</div>
+</div>
+
+</body></html>

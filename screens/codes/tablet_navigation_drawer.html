@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GST Automation - Tablet Navigation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1d50c9",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav {
+            background-color: rgba(29, 80, 201, 0.1);
+            border-left: 4px solid #1d50c9;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<main class="flex-1 overflow-y-auto p-6">
+<div class="mx-auto max-w-4xl">
+<div class="flex items-center justify-between mb-6">
+<div>
+<h1 class="text-2xl font-bold">Dashboard</h1>
+<p class="text-sm text-slate-500">Welcome back, Compliance Pro</p>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900">
+<span class="material-symbols-outlined text-lg">calendar_today</span>
+<span>Last 30 Days</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+<div class="flex items-center justify-between pb-2">
+<span class="text-sm font-medium text-slate-500">Total GST Due</span>
+<span class="material-symbols-outlined text-primary">account_balance_wallet</span>
+</div>
+<div class="text-2xl font-bold">₹42,350.00</div>
+<div class="mt-2 flex items-center gap-1 text-xs text-red-500">
+<span class="material-symbols-outlined text-xs">trending_up</span>
+<span>12% from last month</span>
+</div>
+</div>
+<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+<div class="flex items-center justify-between pb-2">
+<span class="text-sm font-medium text-slate-500">ITC Claimable</span>
+<span class="material-symbols-outlined text-emerald-500">receipt_long</span>
+</div>
+<div class="text-2xl font-bold">₹18,200.00</div>
+<div class="mt-2 flex items-center gap-1 text-xs text-emerald-500">
+<span class="material-symbols-outlined text-xs">trending_down</span>
+<span>5% reduction in liability</span>
+</div>
+</div>
+<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+<div class="flex items-center justify-between pb-2">
+<span class="text-sm font-medium text-slate-500">Pending Invoices</span>
+<span class="material-symbols-outlined text-amber-500">pending_actions</span>
+</div>
+<div class="text-2xl font-bold">14</div>
+<div class="mt-2 text-xs text-slate-500">Next filing in 4 days</div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed inset-0 z-40 bg-slate-900/40 backdrop-blur-sm"></div>
+<button class="fixed bottom-8 right-8 z-30 flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white shadow-2xl transition-transform hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-3xl">add</span>
+<span class="absolute -top-12 right-0 whitespace-nowrap rounded bg-slate-800 px-3 py-1.5 text-xs font-bold text-white opacity-0 transition-opacity pointer-events-none sm:group-hover:opacity-100">
+                New Invoice
+            </span>
+</button>
+</div>
+</body></html>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pending Staff Approvals | GST Secure</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#163e9c",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                        "success": "#10b981",
+                        "danger": "#ef4444"
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "2xl": "1rem"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .glass-panel {
+                @apply bg-white/80 backdrop-blur-md dark:bg-slate-900/80;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="flex flex-col min-h-screen">
+<main class="flex-1 max-w-7xl mx-auto w-full p-6 md:p-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+<div>
+<h1 class="text-3xl font-black text-slate-900 dark:text-white tracking-tight">Staff Approvals Dashboard</h1>
+<p class="text-slate-500 dark:text-slate-400 mt-1">Review and manage access requests for your organization.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-4 py-2 text-sm font-bold text-slate-600 bg-white border border-slate-200 rounded-lg hover:bg-slate-50 transition-all">
+<span class="material-symbols-outlined text-lg">download</span>
+                        Export Logs
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 text-sm font-bold text-white bg-primary rounded-lg shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+<span class="material-symbols-outlined text-lg">person_add</span>
+                        Invite Staff
+                    </button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary bg-primary/10 p-2 rounded-lg">pending_actions</span>
+<span class="text-xs font-bold text-amber-600 bg-amber-50 px-2 py-1 rounded">Action Required</span>
+</div>
+<p class="text-3xl font-black text-slate-900 dark:text-white">04</p>
+<p class="text-sm font-medium text-slate-500">Pending Requests</p>
+</div>
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-success bg-success/10 p-2 rounded-lg">group</span>
+</div>
+<p class="text-3xl font-black text-slate-900 dark:text-white">12</p>
+<p class="text-sm font-medium text-slate-500">Active Staff Members</p>
+</div>
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-slate-400 bg-slate-100 p-2 rounded-lg">history</span>
+</div>
+<p class="text-3xl font-black text-slate-900 dark:text-white">184</p>
+<p class="text-sm font-medium text-slate-500">Approvals This Month</p>
+</div>
+</div>
+<section class="mb-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary">list_alt</span>
+<h3 class="text-lg font-bold text-slate-800 dark:text-slate-200">Pending Staff Requests</h3>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-slate-50 dark:bg-slate-800/50 text-[11px] uppercase tracking-widest font-bold text-slate-500 border-b border-slate-200 dark:border-slate-700">
+<th class="px-6 py-4">Name</th>
+<th class="px-6 py-4">Requested Role</th>
+<th class="px-6 py-4">Date Requested</th>
+<th class="px-6 py-4">Phone Number</th>
+<th class="px-6 py-4 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="size-9 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-sm">RK</div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Rahul Kapoor</p>
+<p class="text-xs text-slate-500">rahul.k@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-sm">work</span> Manager
+                                    </span>
+</td>
+<td class="px-6 py-5 text-sm font-medium text-slate-600 dark:text-slate-400">Oct 24, 2023</td>
+<td class="px-6 py-5 text-sm font-medium text-slate-600 dark:text-slate-400">+91 98765 43210</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-2">
+<button class="px-4 py-2 text-xs font-bold text-danger hover:bg-danger/10 border border-danger/20 rounded-lg transition-all">Reject</button>
+<button class="px-4 py-2 text-xs font-bold text-white bg-primary hover:bg-primary/90 rounded-lg shadow-sm transition-all">Approve</button>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-5">
+<div class="flex items-center gap-3">
+<div class="size-9 rounded-full bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-sm">AS</div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-white">Ananya Singh</p>
+<p class="text-xs text-slate-500">a.singh@example.com</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-sm">person</span> Staff
+                                    </span>
+</td>
+<td class="px-6 py-5 text-sm font-medium text-slate-600 dark:text-slate-400">Oct 25, 2023</td>
+<td class="px-6 py-5 text-sm font-medium text-slate-600 dark:text-slate-400">+91 91234 56789</td>
+<td class="px-6 py-5 text-right">
+<div class="flex justify-end gap-2">
+<button class="px-4 py-2 text-xs font-bold text-danger hover:bg-danger/10 border border-danger/20 rounded-lg transition-all">Reject</button>
+<button class="px-4 py-2 text-xs font-bold text-white bg-primary hover:bg-primary/90 rounded-lg shadow-sm transition-all">Approve</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/60 backdrop-blur-sm pointer-events-none opacity-0 transition-opacity">
+<div class="bg-white dark:bg-slate-900 w-full max-w-md rounded-2xl shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="p-6 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<h4 class="font-black text-xl text-slate-900 dark:text-white">Set Permissions</h4>
+<button class="text-slate-400 hover:text-slate-600"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="p-6 space-y-4">
+<p class="text-sm text-slate-500 mb-4">Grant specific access for <span class="font-bold text-slate-900 dark:text-white">Rahul Kapoor</span> as <span class="font-bold text-primary">Manager</span>.</p>
+<div class="space-y-3">
+<label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-50 cursor-pointer">
+<input checked="" class="rounded text-primary focus:ring-primary w-5 h-5" type="checkbox"/>
+<div>
+<p class="text-sm font-bold">View GST Filings</p>
+<p class="text-xs text-slate-500">Read-only access to historical data</p>
+</div>
+</label>
+<label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-50 cursor-pointer">
+<input checked="" class="rounded text-primary focus:ring-primary w-5 h-5" type="checkbox"/>
+<div>
+<p class="text-sm font-bold">Upload Invoices</p>
+<p class="text-xs text-slate-500">Allow bulk CSV and PDF uploads</p>
+</div>
+</label>
+<label class="flex items-center gap-3 p-3 rounded-xl border border-slate-200 dark:border-slate-800 hover:bg-slate-50 cursor-pointer">
+<input class="rounded text-primary focus:ring-primary w-5 h-5" type="checkbox"/>
+<div>
+<p class="text-sm font-bold">Initiate Payments</p>
+<p class="text-xs text-slate-500">Create tax payment drafts (needs owner signature)</p>
+</div>
+</label>
+</div>
+</div>
+<div class="p-6 bg-slate-50 dark:bg-slate-800/50 flex gap-3">
+<button class="flex-1 px-4 py-2.5 text-sm font-bold text-slate-600 bg-white border border-slate-200 rounded-lg">Cancel</button>
+<button class="flex-1 px-4 py-2.5 text-sm font-bold text-white bg-primary rounded-lg shadow-lg shadow-primary/20">Confirm Approval</button>
+</div>
+</div>
+</div>
+<section>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-400">history</span>
+<h3 class="text-lg font-bold text-slate-800 dark:text-slate-200">Recently Approved</h3>
+</div>
+<button class="text-xs font-bold text-primary hover:underline">View All History</button>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+<div class="divide-y divide-slate-100 dark:divide-slate-800">
+<div class="flex items-center justify-between p-4 px-6 hover:bg-slate-50/50">
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-full bg-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-slate-500">person</span>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-800 dark:text-white">Vikram Mehra</p>
+<p class="text-xs text-slate-500">Approved as Accountant • 2 hours ago</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-success">check_circle</span>
+</div>
+<div class="flex items-center justify-between p-4 px-6 hover:bg-slate-50/50">
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-full bg-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-slate-500">person</span>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-800 dark:text-white">Priya Sharma</p>
+<p class="text-xs text-slate-500">Approved as Staff • Yesterday</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-success">check_circle</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="mt-auto p-6 text-center border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+<div class="flex items-center justify-center gap-3 text-xs text-slate-400 font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm text-green-500">verified_user</span>
+<span>Role-Based Access Control Enabled • 256-bit AES Encryption</span>
+</div>
+</footer>
+</div>
+
+</body></html>

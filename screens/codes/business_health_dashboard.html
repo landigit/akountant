@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Business Health Dashboard - GST &amp; Compliance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#163e9c", "background-light": "#f6f6f8", "background-dark": "#111621"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}}}};</script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<main class="flex-1 max-w-[1440px] mx-auto w-full p-6 space-y-8">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="space-y-1">
+<h1 class="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-slate-100">Business Health Overview</h1>
+<p class="text-slate-500 dark:text-slate-400">Real-time GST compliance and financial performance monitoring.</p>
+</div>
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-sm font-bold border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-base">calendar_today</span>
+                        Last 30 Days
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-xl bg-primary text-slate-900 text-sm font-bold shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-base">download</span>
+                        Export MIS
+                    </button>
+</div>
+</div>
+<!-- Top Level Insights: Health Score & Gauge -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Compliance Health Score Gauge Card -->
+<div class="lg:col-span-1 p-8 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center text-center relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-8xl text-primary">verified_user</span>
+</div>
+<h3 class="text-lg font-bold mb-6 text-slate-700 dark:text-slate-300">Compliance Health Score</h3>
+<div class="relative size-48 mb-6">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 100 100">
+<circle class="text-slate-100 dark:text-slate-800" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary stroke-round transition-all duration-1000" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="20.1" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-5xl font-black text-slate-900 dark:text-slate-100 leading-none">92</span>
+<span class="text-sm font-medium text-slate-500 uppercase tracking-widest">of 100</span>
+</div>
+</div>
+<div class="bg-green-500/10 text-green-500 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-2">Excellent Standing</div>
+<p class="text-sm text-slate-500 dark:text-slate-400">All GST returns filed on time this quarter.</p>
+</div>
+<!-- MIS Summary Cards Grid -->
+<div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-3 gap-6">
+<!-- Revenue -->
+<div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="text-xs font-bold text-green-500 bg-green-500/10 px-2 py-1 rounded-md flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span> 12%
+                            </span>
+</div>
+<div class="mt-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Monthly Revenue</p>
+<p class="text-2xl font-black text-slate-900 dark:text-slate-100 mt-1">₹12,45,000</p>
+</div>
+<div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+<p class="text-xs text-slate-400">vs. ₹11.1L last month</p>
+</div>
+</div>
+<!-- Profit -->
+<div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+<span class="text-xs font-bold text-green-500 bg-green-500/10 px-2 py-1 rounded-md flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span> 2.4%
+                            </span>
+</div>
+<div class="mt-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Profit Margin</p>
+<p class="text-2xl font-black text-slate-900 dark:text-slate-100 mt-1">24.5%</p>
+</div>
+<div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+<p class="text-xs text-slate-400">Industry Avg: 18.2%</p>
+</div>
+</div>
+<!-- Tax Liability -->
+<div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<span class="text-xs font-bold text-primary bg-primary/10 px-2 py-1 rounded-md flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">info</span> Pending
+                            </span>
+</div>
+<div class="mt-4">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Tax Liability</p>
+<p class="text-2xl font-black text-slate-900 dark:text-slate-100 mt-1">₹1,12,000</p>
+</div>
+<div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+<p class="text-xs text-slate-400">Due in 4 days</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Analytics & Activity Section -->
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
+<!-- Large Analytics Graph Placeholder -->
+<div class="lg:col-span-3 p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h3 class="font-bold text-lg text-slate-900 dark:text-slate-100">Revenue vs. Tax Trends</h3>
+<p class="text-sm text-slate-500">Visualization of operational growth and tax payout projections</p>
+</div>
+<div class="flex gap-2">
+<span class="flex items-center gap-1.5 text-xs font-medium px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg">
+<span class="size-2 rounded-full bg-primary"></span> Revenue
+                            </span>
+<span class="flex items-center gap-1.5 text-xs font-medium px-3 py-1 bg-slate-100 dark:bg-slate-800 rounded-lg">
+<span class="size-2 rounded-full bg-slate-400"></span> Tax
+                            </span>
+</div>
+</div>
+<!-- Mock Chart area with CSS -->
+<div class="h-64 w-full flex items-end gap-2 px-2">
+<div class="flex-1 bg-primary/20 rounded-t h-[40%] relative group">
+<div class="absolute -top-10 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] px-2 py-1 rounded hidden group-hover:block">8.2L</div>
+<div class="absolute bottom-0 w-full bg-primary rounded-t h-[60%] opacity-80"></div>
+</div>
+<div class="flex-1 bg-primary/20 rounded-t h-[55%] relative group">
+<div class="absolute bottom-0 w-full bg-primary rounded-t h-[65%] opacity-80"></div>
+</div>
+<div class="flex-1 bg-primary/20 rounded-t h-[75%] relative group">
+<div class="absolute bottom-0 w-full bg-primary rounded-t h-[70%] opacity-80"></div>
+</div>
+<div class="flex-1 bg-primary/20 rounded-t h-[65%] relative group">
+<div class="absolute bottom-0 w-full bg-primary rounded-t h-[55%] opacity-80"></div>
+</div>
+<div class="flex-1 bg-primary/20 rounded-t h-[85%] relative group">
+<div class="absolute bottom-0 w-full bg-primary rounded-t h-[80%] opacity-80"></div>
+</div>
+<div class="flex-1 bg-primary/20 rounded-t h-[95%] relative group">
+<div class="absolute bottom-0 w-full bg-primary rounded-t h-[90%] opacity-80"></div>
+</div>
+<div class="flex-1 bg-primary/20 rounded-t h-[80%] relative group">
+<div class="absolute bottom-0 w-full bg-primary rounded-t h-[75%] opacity-80"></div>
+</div>
+</div>
+<div class="flex justify-between mt-4 px-2 text-[10px] text-slate-400 font-bold uppercase tracking-widest">
+<span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span>
+</div>
+</div>
+<!-- Quick Actions Grid -->
+<div class="lg:col-span-1 space-y-6">
+<h3 class="font-bold text-lg text-slate-900 dark:text-slate-100">Quick Actions</h3>
+<div class="grid grid-cols-1 gap-3">
+<a class="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary transition-all group" href="#">
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500 group-hover:bg-primary/20 group-hover:text-primary">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<p class="text-sm font-bold">Daily Sales Report</p>
+<p class="text-[10px] text-slate-500">View today's summary</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary transition-all group" href="#">
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500 group-hover:bg-primary/20 group-hover:text-primary">
+<span class="material-symbols-outlined">delete_sweep</span>
+</div>
+<div>
+<p class="text-sm font-bold">Wastage Analytics</p>
+<p class="text-[10px] text-slate-500">Manage input losses</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary transition-all group" href="#">
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500 group-hover:bg-primary/20 group-hover:text-primary">
+<span class="material-symbols-outlined">task_alt</span>
+</div>
+<div>
+<p class="text-sm font-bold">GST Filing Status</p>
+<p class="text-[10px] text-slate-500">Check return progress</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 rounded-xl bg-primary/10 border border-primary/20 hover:bg-primary/20 transition-all group" href="#">
+<div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">add_business</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary">Add New Branch</p>
+<p class="text-[10px] text-primary/70">Expand operations</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+<!-- Recent Activity/Compliance Checklist -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-12">
+<div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">list_alt</span>
+                        Compliance Tasks
+                    </h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+<span class="text-sm font-medium">GSTR-1 (June) filed</span>
+</div>
+<span class="text-xs text-slate-400">2 days ago</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-yellow-500">pending</span>
+<span class="text-sm font-medium">GSTR-3B Reconciliation</span>
+</div>
+<span class="text-xs text-yellow-500 font-bold">Action Needed</span>
+</div>
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 opacity-60">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-400">schedule</span>
+<span class="text-sm font-medium">Monthly Audit Check</span>
+</div>
+<span class="text-xs text-slate-400">Due Jul 15</span>
+</div>
+</div>
+</div>
+<div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+<h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">security</span>
+                        Access Logs
+                    </h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-xs font-bold">JD</div>
+<div class="flex-1">
+<p class="text-sm font-bold">John Doe <span class="font-normal text-slate-500">(Admin)</span></p>
+<p class="text-xs text-slate-400">Generated Profit &amp; Loss report</p>
+</div>
+<span class="text-[10px] text-slate-400">10:45 AM</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-xs font-bold">RK</div>
+<div class="flex-1">
+<p class="text-sm font-bold">Rahul K. <span class="font-normal text-slate-500">(Accountant)</span></p>
+<p class="text-xs text-slate-400">Updated inventory status</p>
+</div>
+<span class="text-[10px] text-slate-400">09:12 AM</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-xs font-bold">SS</div>
+<div class="flex-1">
+<p class="text-sm font-bold">System <span class="font-normal text-slate-500">(Auto)</span></p>
+<p class="text-xs text-slate-400">Automated tax backup completed</p>
+</div>
+<span class="text-[10px] text-slate-400">04:00 AM</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Global Search Overlay - GST Automate</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1d50c9",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .backdrop-blur-md { backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Background Dashboard Simulation (Blurred behind modal) -->
+<div class="fixed inset-0 z-0 opacity-40 pointer-events-none overflow-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<main class="p-10 grid grid-cols-3 gap-6">
+<div class="h-32 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
+<div class="h-32 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
+<div class="h-32 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
+<div class="col-span-2 h-64 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
+<div class="h-64 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
+</main>
+</div>
+</div>
+<!-- Search Overlay Backdrop -->
+<div class="fixed inset-0 z-50 flex items-start justify-center pt-[10vh] bg-slate-900/60 backdrop-blur-sm">
+<!-- Modal Container -->
+<div class="w-full max-w-2xl bg-white dark:bg-slate-900 rounded-xl shadow-2xl border border-slate-200 dark:border-slate-800 flex flex-col overflow-hidden">
+<!-- Search Header -->
+<div class="flex items-center px-6 py-4 border-b border-slate-100 dark:border-slate-800">
+<span class="material-symbols-outlined text-slate-400 mr-4">search</span>
+<input autofocus="" class="w-full bg-transparent border-none focus:ring-0 text-lg placeholder:text-slate-400 text-slate-900 dark:text-slate-100" placeholder="Find Invoices, Customers, Products... (Cmd+K)" type="text"/>
+<div class="flex items-center gap-1 ml-2">
+<kbd class="px-2 py-1 text-xs font-semibold text-slate-500 bg-slate-100 dark:bg-slate-800 rounded border border-slate-200 dark:border-slate-700">ESC</kbd>
+</div>
+</div>
+<!-- Content Area (Scrollable) -->
+<div class="max-h-[60vh] overflow-y-auto p-2">
+<!-- Recent Searches Section -->
+<div class="px-4 pt-4 pb-2">
+<h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Recent Searches</h3>
+<div class="grid grid-cols-2 gap-2">
+<button class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-left transition-colors group">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary">history</span>
+<span class="text-sm font-medium">INV-101 March</span>
+</button>
+<button class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-left transition-colors group">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary">history</span>
+<span class="text-sm font-medium">Acme Corp Subscription</span>
+</button>
+</div>
+</div>
+<!-- Suggested Actions Section -->
+<div class="px-4 pt-4 pb-2">
+<h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Suggested Actions</h3>
+<div class="space-y-1">
+<button class="w-full flex items-center justify-between p-3 rounded-lg bg-primary/5 dark:bg-primary/10 text-primary hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined">add_circle</span>
+<span class="text-sm font-semibold">Create New Invoice</span>
+</div>
+<span class="text-[10px] font-bold opacity-60">SHIFT+N</span>
+</button>
+<button class="w-full flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-left transition-colors group">
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary">person_add</span>
+<span class="text-sm font-medium">Add New Customer</span>
+</button>
+</div>
+</div>
+<!-- Results Section -->
+<div class="px-4 pt-4 pb-4">
+<h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Top Results</h3>
+<!-- Categories -->
+<div class="space-y-4">
+<!-- Category: Invoices -->
+<div>
+<div class="flex items-center gap-2 mb-1 px-1">
+<span class="text-[10px] font-bold text-slate-400">INVOICES</span>
+</div>
+<div class="space-y-1">
+<a class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800 border border-primary/20" href="#">
+<div class="flex items-center gap-3">
+<div class="size-8 rounded bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm">receipt_long</span>
+</div>
+<div>
+<p class="text-sm font-semibold">INV-102</p>
+<p class="text-xs text-slate-500">Global Tech Solutions • ₹45,000.00</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-sm">keyboard_return</span>
+</a>
+</div>
+</div>
+<!-- Category: Customers -->
+<div>
+<div class="flex items-center gap-2 mb-1 px-1">
+<span class="text-[10px] font-bold text-slate-400">CUSTOMERS</span>
+</div>
+<div class="space-y-1">
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<div class="size-8 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center text-slate-500">
+<span class="material-symbols-outlined text-sm">business</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Acme Corp</p>
+<p class="text-xs text-slate-500">Mumbai, Maharashtra</p>
+</div>
+</a>
+</div>
+</div>
+<!-- Category: Inventory -->
+<div>
+<div class="flex items-center gap-2 mb-1 px-1">
+<span class="text-[10px] font-bold text-slate-400">INVENTORY</span>
+</div>
+<div class="space-y-1">
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
+<div class="size-8 rounded bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600">
+<span class="material-symbols-outlined text-sm">inventory_2</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Organic Milk (A2)</p>
+<p class="text-xs text-slate-500">SKU: MK-001 • 45 units in stock</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Keyboard Hints -->
+<div class="bg-slate-50 dark:bg-slate-800/50 px-6 py-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2">
+<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 shadow-sm">
+<span class="material-symbols-outlined text-xs align-middle">arrow_upward</span>
+</kbd>
+<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 shadow-sm">
+<span class="material-symbols-outlined text-xs align-middle">arrow_downward</span>
+</kbd>
+<span class="text-[10px] text-slate-500 font-medium">to navigate</span>
+</div>
+<div class="flex items-center gap-2">
+<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 shadow-sm">ENTER</kbd>
+<span class="text-[10px] text-slate-500 font-medium">to select</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<span class="text-[10px] text-slate-400">Search by</span>
+<span class="text-[10px] font-bold text-primary">GST Automate AI</span>
+</div>
+</div>
+</div>
+</div>
+</body></html>

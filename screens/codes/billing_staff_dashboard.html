@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Billing Staff Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Restricted Top Navigation Bar -->
+<main class="flex-1 px-6 lg:px-40 py-8 max-w-[1440px] mx-auto w-full">
+<!-- Welcome & Quick Actions -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 mb-8">
+<div class="flex flex-col gap-1">
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-black tracking-tight">Billing Dashboard</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal">Welcome back, Rohan. Ready to manage today's invoices?</p>
+</div>
+<div class="flex gap-3 w-full md:w-auto">
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 rounded-xl h-14 px-8 bg-primary text-white text-base font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+<span class="material-symbols-outlined">add_circle</span>
+<span>New Invoice</span>
+</button>
+<button class="flex items-center justify-center rounded-xl size-14 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 shadow-sm hover:bg-slate-50 transition-all">
+<span class="material-symbols-outlined text-2xl">qr_code_scanner</span>
+</button>
+</div>
+</div>
+<!-- Today's Summary -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+<div class="flex flex-col gap-4 rounded-2xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start">
+<div class="p-2 bg-primary/10 rounded-lg text-primary">
+<span class="material-symbols-outlined">description</span>
+</div>
+<span class="text-emerald-600 bg-emerald-50 dark:bg-emerald-950/30 px-2.5 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span> +12%
+                        </span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Invoices Issued (Today)</p>
+<p class="text-slate-900 dark:text-white text-3xl font-bold mt-1">24</p>
+</div>
+</div>
+<div class="flex flex-col gap-4 rounded-2xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start">
+<div class="p-2 bg-emerald-100 dark:bg-emerald-900/30 rounded-lg text-emerald-600">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<span class="text-rose-600 bg-rose-50 dark:bg-rose-950/30 px-2.5 py-1 rounded-full text-xs font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_down</span> -5%
+                        </span>
+</div>
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Total Collected (Today)</p>
+<p class="text-slate-900 dark:text-white text-3xl font-bold mt-1">₹45,200</p>
+</div>
+</div>
+<!-- Active Sessions/Quick Access card hidden for staff but visual placeholder -->
+<div class="hidden lg:flex flex-col justify-center gap-3 rounded-2xl p-6 bg-primary dark:bg-primary/80 text-white shadow-lg shadow-primary/20">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-3xl">bolt</span>
+<div>
+<p class="font-bold text-lg leading-tight">Fast Fill</p>
+<p class="text-primary-100 text-xs opacity-90">Auto-populate repeat client details</p>
+</div>
+</div>
+<button class="mt-2 w-full py-2 bg-white/20 hover:bg-white/30 rounded-lg text-sm font-semibold transition-all">Enable Assistant</button>
+</div>
+</div>
+<!-- Recent Invoices Table -->
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-sm overflow-hidden">
+<div class="px-6 py-5 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center">
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Recent Invoices</h2>
+<button class="text-primary text-sm font-bold hover:underline">View All Invoices</button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-slate-50 dark:bg-slate-800/50">
+<th class="px-6 py-4 text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">Invoice ID</th>
+<th class="px-6 py-4 text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">Client Name</th>
+<th class="px-6 py-4 text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">Amount</th>
+<th class="px-6 py-4 text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">Status</th>
+<th class="px-6 py-4 text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tr>
+<td class="px-6 py-4 text-sm font-semibold text-slate-900 dark:text-slate-100">#INV-9842</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-300">Aakash Enterprises</td>
+<td class="px-6 py-4 text-sm font-bold text-slate-900 dark:text-slate-100">₹12,400</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-400">
+<span class="size-1.5 rounded-full bg-emerald-500"></span> Paid
+                                    </span>
+</td>
+<td class="px-6 py-4 text-slate-400">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined">print</span></button>
+<button class="hover:text-primary transition-colors ml-3"><span class="material-symbols-outlined">share</span></button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 text-sm font-semibold text-slate-900 dark:text-slate-100">#INV-9841</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-300">Global Logistics Ltd</td>
+<td class="px-6 py-4 text-sm font-bold text-slate-900 dark:text-slate-100">₹2,150</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-400">
+<span class="size-1.5 rounded-full bg-amber-500"></span> Pending
+                                    </span>
+</td>
+<td class="px-6 py-4 text-slate-400">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined">edit</span></button>
+<button class="hover:text-primary transition-colors ml-3"><span class="material-symbols-outlined">send</span></button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 text-sm font-semibold text-slate-900 dark:text-slate-100">#INV-9840</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-300">Modern Retail Solutions</td>
+<td class="px-6 py-4 text-sm font-bold text-slate-900 dark:text-slate-100">₹8,900</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-400">
+<span class="size-1.5 rounded-full bg-emerald-500"></span> Paid
+                                    </span>
+</td>
+<td class="px-6 py-4 text-slate-400">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined">print</span></button>
+<button class="hover:text-primary transition-colors ml-3"><span class="material-symbols-outlined">share</span></button>
+</td>
+</tr>
+<tr>
+<td class="px-6 py-4 text-sm font-semibold text-slate-900 dark:text-slate-100">#INV-9839</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-300">Crafty Designs Pvt</td>
+<td class="px-6 py-4 text-sm font-bold text-slate-900 dark:text-slate-100">₹1,200</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-400">
+<span class="size-1.5 rounded-full bg-rose-500"></span> Overdue
+                                    </span>
+</td>
+<td class="px-6 py-4 text-slate-400">
+<button class="hover:text-primary transition-colors"><span class="material-symbols-outlined">notifications_active</span></button>
+<button class="hover:text-primary transition-colors ml-3"><span class="material-symbols-outlined">more_vert</span></button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-6 py-4 bg-slate-50 dark:bg-slate-800/30 text-center">
+<button class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary transition-colors">Show More Transactions</button>
+</div>
+</div>
+</main>
+<!-- Minimal Footer for Staff -->
+<footer class="mt-auto px-6 lg:px-40 py-6 border-t border-slate-200 dark:border-slate-800">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-slate-400 text-xs">© 2024 GST Automate. Logged in as: Rohan (Billing Staff)</p>
+<div class="flex gap-4">
+<a class="text-slate-400 text-xs hover:text-primary" href="#">Help Center</a>
+<a class="text-slate-400 text-xs hover:text-primary" href="#">Support</a>
+</div>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

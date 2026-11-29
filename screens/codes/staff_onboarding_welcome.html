@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Staff Onboarding Welcome</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "sans": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .dark .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex items-center justify-center p-6 relative overflow-hidden">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary/10 rounded-full blur-[120px] -z-10"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-blue-400/10 rounded-full blur-[120px] -z-10"></div>
+<main class="w-full max-w-[1000px] flex flex-col md:flex-row bg-white dark:bg-slate-900 rounded-2xl shadow-2xl shadow-primary/10 overflow-hidden min-h-[600px]">
+<div class="w-full md:w-5/12 bg-primary p-10 flex flex-col justify-between text-white relative">
+<div class="z-10">
+<div class="flex items-center gap-2 mb-12">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+<span class="text-xl font-bold tracking-tight">GST Secure</span>
+</div>
+<h2 class="text-3xl font-bold leading-tight mb-6">Automating compliance, securing your growth.</h2>
+<p class="text-primary-100/80 text-lg leading-relaxed">
+                    Join over 5,000 businesses managing GST filing, e-invoicing, and staff roles with enterprise-grade security.
+                </p>
+</div>
+<div class="z-10 mt-12">
+<div class="flex items-center gap-4 p-4 rounded-xl bg-white/10 backdrop-blur-md border border-white/20">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-white/30">
+<img alt="Business Owner" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq_XqRzRTF52riXfImw4hcv2E9RG273QSNWhbn_y6Kh2yXQDyxW5ggq4EXhz6NJaB2jeDVCAV6DxfzNI9PEUwCuGqGiJ_AEIjC8VfIr6s8igxJ8F0yY_G1i1eH7Ni531NsI_uQ5BkWCY-yZ5BHbjQorI8XRdbtL5bLU3AwktAQPy362xcJDT7jMaVxTDK_0HGmhL6fL-DmkZ0LetoJto6rV7yGvmONC25b_woNoGGdJa3A4sP8gSZ8kBpaSUJqQ-6bUFHYUknoKw"/>
+</div>
+<div>
+<p class="text-sm font-medium">Rajesh Kumar</p>
+<p class="text-xs text-white/70">Founder, Acme Solutions</p>
+</div>
+</div>
+</div>
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 24px 24px;"></div>
+</div>
+<div class="w-full md:w-7/12 p-8 md:p-14 flex flex-col justify-center">
+<div class="mb-10">
+<span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary mb-4">
+                    Invitation Accepted
+                </span>
+<h1 class="text-4xl font-extrabold text-slate-900 dark:text-white mb-4 leading-tight">
+                    Welcome to <span class="text-primary">Acme Solutions</span> on GST Secure
+                </h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg">
+                    You've been invited by the administrator to join the team and manage business operations.
+                </p>
+</div>
+<div class="mb-10 space-y-6">
+<div class="flex items-center gap-4 p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">admin_panel_settings</span>
+</div>
+<div>
+<p class="text-xs uppercase tracking-widest font-bold text-slate-400 dark:text-slate-500">Assigned Role</p>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Manager</h3>
+</div>
+</div>
+<div class="space-y-4">
+<p class="font-semibold text-slate-700 dark:text-slate-300">With this role, you can:</p>
+<ul class="grid grid-cols-1 gap-3">
+<li class="flex items-start gap-3 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span>Review and approve monthly GST filings</span>
+</li>
+<li class="flex items-start gap-3 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span>Generate compliance and financial reports</span>
+</li>
+<li class="flex items-start gap-3 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary text-xl">check_circle</span>
+<span>Manage billing staff and inventory operations</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="space-y-4">
+<button class="w-full bg-primary hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-xl transition-all shadow-xl shadow-primary/25 flex items-center justify-center gap-2 group">
+                    Get Started
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<p class="text-center text-sm text-slate-400 dark:text-slate-500">
+                    Need help? <a class="text-primary hover:underline" href="#">Visit Help Center</a>
+</p>
+</div>
+</div>
+</main>
+<div class="fixed bottom-6 flex items-center gap-6 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="text-xs font-medium">SSL Encrypted</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">verified</span>
+<span class="text-xs font-medium">ISO 27001 Certified</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">shield</span>
+<span class="text-xs font-medium">GDPR Compliant</span>
+</div>
+</div>
+
+</body></html>

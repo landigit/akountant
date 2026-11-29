@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1435b8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111421",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Invoice Template Gallery | GST Invoice Pro</title>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- Top Navigation Bar -->
+<main class="mx-auto flex w-full max-w-7xl flex-1 items-start gap-8 p-4 md:p-10">
+<!-- Sidebar Filters -->
+<aside class="sticky top-24 hidden w-64 shrink-0 flex-col gap-8 md:flex">
+<div class="flex flex-col gap-6 rounded-xl bg-white dark:bg-slate-900 p-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<div>
+<h3 class="mb-4 text-xs font-bold uppercase tracking-widest text-slate-400">Industry</h3>
+<div class="flex flex-col gap-1">
+<button class="flex items-center gap-3 rounded-lg bg-primary/10 px-3 py-2 text-sm font-bold text-primary transition-colors">
+<span class="material-symbols-outlined text-xl">factory</span>
+                                Retail
+                            </button>
+<button class="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-xl">local_shipping</span>
+                                Logistics
+                            </button>
+<button class="flex items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-xl">home_repair_service</span>
+                                Services
+                            </button>
+</div>
+</div>
+<div class="h-px bg-slate-100 dark:bg-slate-800"></div>
+<div>
+<h3 class="mb-4 text-xs font-bold uppercase tracking-widest text-slate-400">Color Themes</h3>
+<div class="grid grid-cols-4 gap-2">
+<button class="h-8 w-8 rounded-full bg-blue-600 ring-2 ring-primary ring-offset-2 dark:ring-offset-slate-900"></button>
+<button class="h-8 w-8 rounded-full bg-emerald-600 hover:scale-110 transition-transform"></button>
+<button class="h-8 w-8 rounded-full bg-slate-800 hover:scale-110 transition-transform"></button>
+<button class="h-8 w-8 rounded-full bg-rose-600 hover:scale-110 transition-transform"></button>
+<button class="h-8 w-8 rounded-full bg-amber-500 hover:scale-110 transition-transform"></button>
+<button class="h-8 w-8 rounded-full bg-purple-600 hover:scale-110 transition-transform"></button>
+</div>
+</div>
+<div class="h-px bg-slate-100 dark:bg-slate-800"></div>
+<div>
+<h3 class="mb-4 text-xs font-bold uppercase tracking-widest text-slate-400">Template Type</h3>
+<div class="flex flex-col gap-2">
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="h-4 w-4 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">GST Compliant</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="h-4 w-4 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">E-Way Bill Ready</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="h-4 w-4 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Multi-Currency</span>
+</label>
+</div>
+</div>
+<button class="mt-4 flex w-full items-center justify-center gap-2 rounded-lg border border-slate-200 dark:border-slate-700 py-2.5 text-sm font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-lg">restart_alt</span>
+                        Reset Filters
+                    </button>
+</div>
+<div class="rounded-xl bg-gradient-to-br from-primary to-blue-800 p-6 text-white shadow-xl">
+<span class="material-symbols-outlined text-4xl mb-4">verified</span>
+<h4 class="mb-2 text-lg font-bold">Go Pro!</h4>
+<p class="mb-4 text-sm text-blue-100">Unlock 50+ premium templates and advanced tax reporting.</p>
+<button class="w-full rounded-lg bg-white py-2 text-sm font-bold text-primary hover:bg-blue-50 transition-colors">Upgrade Now</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<section class="flex flex-1 flex-col gap-8">
+<div class="flex flex-col gap-2">
+<h1 class="text-3xl font-black tracking-tight text-slate-900 dark:text-white md:text-4xl">Invoice Template Gallery</h1>
+<p class="text-lg text-slate-600 dark:text-slate-400">Professional, GST-compliant templates designed for Indian businesses of all sizes.</p>
+</div>
+<!-- Template Grid -->
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2">
+<!-- Card 1: The Retailer -->
+<div class="group relative flex flex-col overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm transition-all hover:shadow-xl hover:-translate-y-1">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Preview of The Retailer invoice template style" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDc7S2BOYLlZeX0jG-fHL-kdvrScZdfrzzjQDZFqyOsHd6aVR0XMDhMQt8PJJfnUG13LYQNjNaOiMCeGwY338t3FsgfMTqTlPmdF8gSlFHRxMhDuFNkyXQxYf_bEPykwev8_lEE9IJgAxVybS2UKa8a9-Zbdp2oXu27SAE3P0k1BGREqdrPF-_AhLHWnawNQ7F0-ikIlAqZ_Xahj4Zlz710jGj4rTKd6m3zpXOgXCooAaFPpV9ixfg0W6I4NGq2emBpidCuQ5AIIA");'></div>
+<!-- Hover Overlay -->
+<div class="absolute inset-0 flex items-center justify-center gap-3 bg-slate-900/40 opacity-0 transition-opacity duration-300 group-hover:opacity-100 backdrop-blur-[2px]">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white shadow-lg shadow-primary/40 hover:bg-blue-700 transition-colors">Use This</button>
+<button class="rounded-lg bg-white px-4 py-2 text-sm font-bold text-slate-900 shadow-lg hover:bg-slate-100 transition-colors">Customize</button>
+</div>
+</div>
+<div class="flex flex-col p-5">
+<div class="mb-3 flex flex-wrap gap-2">
+<span class="rounded bg-emerald-100 dark:bg-emerald-900/30 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">GST Compliant</span>
+<span class="rounded bg-blue-100 dark:bg-blue-900/30 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400 border border-blue-200 dark:border-blue-800">E-Way Bill Ready</span>
+</div>
+<h3 class="mb-1 text-lg font-bold text-slate-900 dark:text-white">The Retailer</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Amazon-style clean list. Perfect for high-volume consumer goods.</p>
+</div>
+</div>
+<!-- Card 2: The Enterprise -->
+<div class="group relative flex flex-col overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm transition-all hover:shadow-xl hover:-translate-y-1">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Preview of The Enterprise invoice template style" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDIgCeYLno0fJNowG7BWtK5pHbSZEA3SO_DwQNGeZPB0X9yxtiIAVX8BZWC9wunAcICLBwBS4s9dmAejdh1xA8hln7oCzyqTLLiUY6KXBi6ulCU5W2CjeH4DB07tBM0Iyuou4sBPm2T9y4zomh3NlwIsws1J1E7I3jyFbhUs37PZJ1njdqZo_-ji95bul00iCukqHCzp2dsiH3a2ogmues0zJRPaNp9wUHZwvUUDr_YxR57XwqyaBE9mPJmp8yeNSCbavZLZpQI0g");'></div>
+<div class="absolute inset-0 flex items-center justify-center gap-3 bg-slate-900/40 opacity-0 transition-opacity duration-300 group-hover:opacity-100 backdrop-blur-[2px]">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white shadow-lg shadow-primary/40 hover:bg-blue-700 transition-colors">Use This</button>
+<button class="rounded-lg bg-white px-4 py-2 text-sm font-bold text-slate-900 shadow-lg hover:bg-slate-100 transition-colors">Customize</button>
+</div>
+</div>
+<div class="flex flex-col p-5">
+<div class="mb-3 flex flex-wrap gap-2">
+<span class="rounded bg-emerald-100 dark:bg-emerald-900/30 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">GST Compliant</span>
+<span class="rounded bg-blue-100 dark:bg-blue-900/30 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400 border border-blue-200 dark:border-blue-800">E-Way Bill Ready</span>
+</div>
+<h3 class="mb-1 text-lg font-bold text-slate-900 dark:text-white">The Enterprise</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Flipkart-style detailed table with T&amp;C. Best for B2B logistics.</p>
+</div>
+</div>
+<!-- Card 3: Modern Minimalist -->
+<div class="group relative flex flex-col overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm transition-all hover:shadow-xl hover:-translate-y-1">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Preview of Modern Minimalist invoice template style" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDiqlaGneRcJ8_29N0gfKxcwBFjRqPUTp8fNrw4Zp7ntRWq9vl3aotHvkhjxHY7-LRY5pRod2d4OfC32Jgepr8nT6Tmuxgi_CymwbCOI7_4awTVvdr2DCNBeMfwwgmAq6ciZeXrc_szhXfhYrNG5sAbDfeJp23FGszlDba26lUvtoQdzRUzycM5degpJoRpwMHRUOFNWZh8ZAMIXWEFs68OtI4XpoF_jQEovbFMUwwlcZn7l7rewVwZ04b5ttnu2fkvFqJwzESMZQ");'></div>
+<div class="absolute inset-0 flex items-center justify-center gap-3 bg-slate-900/40 opacity-0 transition-opacity duration-300 group-hover:opacity-100 backdrop-blur-[2px]">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white shadow-lg shadow-primary/40 hover:bg-blue-700 transition-colors">Use This</button>
+<button class="rounded-lg bg-white px-4 py-2 text-sm font-bold text-slate-900 shadow-lg hover:bg-slate-100 transition-colors">Customize</button>
+</div>
+</div>
+<div class="flex flex-col p-5">
+<div class="mb-3 flex flex-wrap gap-2">
+<span class="rounded bg-emerald-100 dark:bg-emerald-900/30 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">GST Compliant</span>
+<span class="rounded bg-slate-100 dark:bg-slate-800 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Digital Signature</span>
+</div>
+<h3 class="mb-1 text-lg font-bold text-slate-900 dark:text-white">Modern Minimalist</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Bold typography and white space. Ideal for agencies and services.</p>
+</div>
+</div>
+<!-- Card 4: Professional Classic -->
+<div class="group relative flex flex-col overflow-hidden rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm transition-all hover:shadow-xl hover:-translate-y-1">
+<div class="relative aspect-[3/4] w-full overflow-hidden bg-slate-100 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105" data-alt="Preview of Professional Classic invoice template style" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBl_RRc7b9HTKmwjDU6tvQ6TNVx2XzcbPgpvFrP9Gr-v8HjUVGEY8Lqfw3aQztBvum5vTA4ESiRqxDb5oXXcFMCuBVBCF98cQ2_74gfJFDwnwRIld-xzSgkehGpm05HtYr6abJIpa1Ub9MH_JPGyWaM8LpVutFrBIaZ49delnxsvIXPx3ZaDej2EDqxAp3JRsqKhdJpn3S1LQyxOai-N_WxYKP_MrQiibH2Du9k4Z_stvpLyPULWt581ZS7IY1c3Ksn129niT8-Fg");'></div>
+<div class="absolute inset-0 flex items-center justify-center gap-3 bg-slate-900/40 opacity-0 transition-opacity duration-300 group-hover:opacity-100 backdrop-blur-[2px]">
+<button class="rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white shadow-lg shadow-primary/40 hover:bg-blue-700 transition-colors">Use This</button>
+<button class="rounded-lg bg-white px-4 py-2 text-sm font-bold text-slate-900 shadow-lg hover:bg-slate-100 transition-colors">Customize</button>
+</div>
+</div>
+<div class="flex flex-col p-5">
+<div class="mb-3 flex flex-wrap gap-2">
+<span class="rounded bg-emerald-100 dark:bg-emerald-900/30 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">GST Compliant</span>
+<span class="rounded bg-blue-100 dark:bg-blue-900/30 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400 border border-blue-200 dark:border-blue-800">Multi-Currency</span>
+</div>
+<h3 class="mb-1 text-lg font-bold text-slate-900 dark:text-white">Professional Classic</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400">Standard corporate layout. Trusted by manufacturing firms.</p>
+</div>
+</div>
+</div>
+<!-- Load More Section -->
+<div class="mt-8 flex items-center justify-center border-t border-slate-200 dark:border-slate-800 pt-8">
+<button class="flex items-center gap-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 px-8 py-3 font-bold text-slate-900 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-800 transition-all active:scale-95 shadow-sm">
+<span>Load More Templates</span>
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="mt-20 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-10 py-12">
+<div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 md:flex-row">
+<div class="flex items-center gap-2 text-primary opacity-60">
+<span class="material-symbols-outlined">receipt_long</span>
+<span class="font-extrabold">GST Invoice Pro</span>
+</div>
+<div class="flex gap-10">
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="#">Contact Support</a>
+</div>
+<p class="text-sm text-slate-400">© 2024 GST Invoice Pro. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</body></html>
