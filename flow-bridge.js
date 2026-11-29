@@ -42,6 +42,72 @@
     compliance_dashboard_tracker: { script: "flows/complianceFlow.js", ns: "AkountantComplianceFlow" },
     desktop_gstin_error_correction_center: { script: "flows/complianceFlow.js", ns: "AkountantComplianceFlow" },
     itc_reconciliation_tool: { script: "flows/complianceFlow.js", ns: "AkountantComplianceFlow" },
+
+    // Phase 3: Inventory & Procurement
+    stock_inventory_dashboard: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    expiry_batch_tracker: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    inventory_clerk_expiry_view: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    stock_alerts_reorder_settings: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    inventory_clerk_portal: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    scan_add_stock_camera: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    stock_added_confirmation: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    purchase_order_management: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    new_purchase_order: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    po_preview_dispatch: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    pending_goods_receipt_list: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    goods_receipt_entry_form: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    grn_confirmation_summary: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    damaged_goods_returns_report: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+    printer_setup_calibration: { script: "flows/inventoryFlow.js", ns: "AkountantInventoryFlow" },
+
+    // Phase 3: AI & Automation
+    ai_upload_automation_center: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    ai_bank_statement_parser: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    quick_kyc_scan_auto_fill: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    document_automation_vault: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    ai_expense_control_dashboard: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    ai_expense_control: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    auto_statement_configuration: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    automated_reminder_settings: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    voice_to_entry_assistant: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+    ai_loan_assistant_dashboard: { script: "flows/aiFlow.js", ns: "AkountantAiFlow" },
+
+    // Phase 3: Analytics & Reporting
+    business_health_dashboard: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    business_mis_summary: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    multi_branch_analytics: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    revenue_loss_analytics: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    collections_receivables_dashboard: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    cash_flow_projections: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    liquidity_scenario_planner: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    scenario_action_plan_tasks: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    ai_business_plan_questionnaire: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+    business_plan_editor_preview: { script: "flows/analyticsFlow.js", ns: "AkountantAnalyticsFlow" },
+
+    // Phase 3: Personnel & Security
+    staff_management_directory_dashboard: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    quick_add_staff_modal: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    staff_invitation_sent_confirmation: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    staff_approvals_dashboard: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    pending_staff_approvals: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    staff_profile_activity_history: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    staff_access_controls: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    staff_deactivation_handover: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    role_template_configuration_dashboard: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    create_new_custom_role_template: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    security_license_manager: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    secure_document_portal: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+    backup_data_recovery: { script: "flows/personnelFlow.js", ns: "AkountantPersonnelFlow" },
+
+    // Phase 3: Search, Shell & Tutorials
+    global_command_search_desktop: { script: "flows/utilityFlow.js", ns: "AkountantUtilityFlow" },
+    desktop_global_search_overlay: { script: "flows/utilityFlow.js", ns: "AkountantUtilityFlow" },
+    desktop_system_navigation_bar: { script: "flows/utilityFlow.js", ns: "AkountantUtilityFlow" },
+    tablet_navigation_drawer: { script: "flows/utilityFlow.js", ns: "AkountantUtilityFlow" },
+    video_tutorial_help_library: { script: "flows/utilityFlow.js", ns: "AkountantUtilityFlow" },
+    tutorial_adding_products: { script: "flows/utilityFlow.js", ns: "AkountantUtilityFlow" },
+    tutorial_start_new_invoice: { script: "flows/utilityFlow.js", ns: "AkountantUtilityFlow" },
+    tutorial_share_complete: { script: "flows/utilityFlow.js", ns: "AkountantUtilityFlow" },
   };
 
   function resolveBasePrefix() {
