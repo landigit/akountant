@@ -2,28 +2,47 @@
 <html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#2563eb",
-                        "primary-dark": "#1d4ed8",
-                        "secondary": "#f8fafc",
-                        "accent": "#f2b90d",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <title>Video Tutorial &amp; Help Library</title>
 <style type="text/tailwindcss">
         @layer utilities {
@@ -36,25 +55,26 @@
             }
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-[#fcfdff] font-display text-slate-900">
-<section class="bg-gradient-to-b from-primary to-primary-dark pt-16 pb-24 px-8 text-center text-white">
+<body class="bg-[#F4F4F1] font-display text-slate-900">
+<section class="bg-[#FAFAF8] border-b border-[#E2E2DC] pt-10 pb-14 px-4 sm:px-6 text-center text-[#111111]">
 <div class="max-w-3xl mx-auto">
 <h1 class="text-4xl font-extrabold mb-4 tracking-tight">How can we help you today?</h1>
-<p class="text-primary-100 mb-10 text-lg opacity-90">Search through our 200+ automation and compliance tutorials</p>
+<p class="text-[#525252] mb-10 text-lg opacity-90">Search through our 200+ automation and compliance tutorials</p>
 <div class="relative group">
 <span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary transition-colors">search</span>
 <input class="w-full pl-14 pr-6 py-5 rounded-2xl border-none shadow-2xl text-slate-900 focus:ring-4 focus:ring-accent/50 text-lg placeholder:text-slate-400" placeholder="Search for 'GST Filing', 'Inventory Setup'..." type="text"/>
 </div>
 <div class="mt-6 flex flex-wrap justify-center gap-3">
-<span class="text-sm text-primary-100 opacity-80">Popular:</span>
-<a class="text-sm bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full transition-colors" href="#">GST Returns</a>
-<a class="text-sm bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full transition-colors" href="#">Bulk Import</a>
-<a class="text-sm bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full transition-colors" href="#">Staff Roles</a>
+<span class="text-sm text-[#525252] opacity-80">Popular:</span>
+<a class="text-sm bg-white border border-[#E2E2DC] hover:bg-[#F0F0EC] text-[#111111] px-3 py-1 rounded-full transition-colors" href="#">GST Returns</a>
+<a class="text-sm bg-white border border-[#E2E2DC] hover:bg-[#F0F0EC] text-[#111111] px-3 py-1 rounded-full transition-colors" href="#">Bulk Import</a>
+<a class="text-sm bg-white border border-[#E2E2DC] hover:bg-[#F0F0EC] text-[#111111] px-3 py-1 rounded-full transition-colors" href="#">Staff Roles</a>
 </div>
 </div>
 </section>
-<main class="max-w-7xl mx-auto px-8 -mt-12 mb-20 flex gap-8">
+<main class="max-w-7xl mx-auto px-8 mt-6 mb-12 flex gap-8">
 <div class="flex-1 min-w-0">
 <div class="mb-12">
 <div class="flex items-center justify-between mb-6">
@@ -82,7 +102,7 @@
 </div>
 <div class="p-5">
 <div class="flex items-center gap-2 mb-2">
-<span class="bg-blue-100 text-primary text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded">Compliance</span>
+<span class="bg-[#FEF2F2] text-primary text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded">Compliance</span>
 </div>
 <h3 class="text-lg font-bold group-hover:text-primary transition-colors">Setting up GST &amp; Tax Automation</h3>
 <p class="text-slate-500 text-sm mt-1">Master the fundamentals of automatic tax calculation for your business.</p>
@@ -177,7 +197,7 @@
 <section>
 <div class="flex items-center justify-between mb-6">
 <div class="flex items-center gap-3">
-<div class="size-10 rounded-lg bg-blue-100 text-primary flex items-center justify-center">
+<div class="size-10 rounded-lg bg-[#FEF2F2] text-primary flex items-center justify-center">
 <span class="material-symbols-outlined">inventory_2</span>
 </div>
 <h2 class="text-xl font-bold">Inventory Management</h2>
@@ -241,7 +261,7 @@
 <div class="mb-8">
 <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4">Earned Badges</h4>
 <div class="grid grid-cols-4 gap-2">
-<div class="aspect-square rounded-full bg-blue-50 flex items-center justify-center text-primary group relative">
+<div class="aspect-square rounded-full bg-[#FAFAF8] flex items-center justify-center text-primary group relative">
 <span class="material-symbols-outlined">verified</span>
 <div class="absolute bottom-full mb-2 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] py-1 px-2 rounded opacity-0 group-hover:opacity-100 whitespace-nowrap pointer-events-none">Certified Setup</div>
 </div>

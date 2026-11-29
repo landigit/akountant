@@ -4,28 +4,47 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>GST Automation - Tablet Navigation</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#1d50c9",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style>
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
@@ -35,8 +54,9 @@
             border-left: 4px solid #1d50c9;
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<body class="bg-background-light font-display text-slate-900">
 <div class="relative flex h-screen w-full flex-col overflow-hidden">
 <main class="flex-1 overflow-y-auto p-6">
 <div class="mx-auto max-w-4xl">
@@ -46,14 +66,14 @@
 <p class="text-sm text-slate-500">Welcome back, Compliance Pro</p>
 </div>
 <div class="flex gap-2">
-<button class="flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900">
+<button class="flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium hover:bg-slate-50">
 <span class="material-symbols-outlined text-lg">calendar_today</span>
 <span>Last 30 Days</span>
 </button>
 </div>
 </div>
 <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
 <div class="flex items-center justify-between pb-2">
 <span class="text-sm font-medium text-slate-500">Total GST Due</span>
 <span class="material-symbols-outlined text-primary">account_balance_wallet</span>
@@ -64,7 +84,7 @@
 <span>12% from last month</span>
 </div>
 </div>
-<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
 <div class="flex items-center justify-between pb-2">
 <span class="text-sm font-medium text-slate-500">ITC Claimable</span>
 <span class="material-symbols-outlined text-emerald-500">receipt_long</span>
@@ -75,7 +95,7 @@
 <span>5% reduction in liability</span>
 </div>
 </div>
-<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
 <div class="flex items-center justify-between pb-2">
 <span class="text-sm font-medium text-slate-500">Pending Invoices</span>
 <span class="material-symbols-outlined text-amber-500">pending_actions</span>

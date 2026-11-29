@@ -3,31 +3,51 @@
 <html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#163e9c",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Inter", "sans-serif"]
-                    },
-                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <title>Generate Credit Note | GST Inventory Pro</title>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="flex h-full grow flex-col">
 <!-- Top Navigation Bar -->
 <main class="max-w-[1200px] mx-auto w-full px-6 py-8">
@@ -37,26 +57,26 @@
 <span class="material-symbols-outlined text-slate-400 text-xs">chevron_right</span>
 <a class="text-slate-500 hover:text-primary" href="#">Credit Notes</a>
 <span class="material-symbols-outlined text-slate-400 text-xs">chevron_right</span>
-<span class="text-slate-900 dark:text-white font-medium">Generate Credit Note</span>
+<span class="text-slate-900 font-medium">Generate Credit Note</span>
 </nav>
 <!-- Page Header -->
 <div class="mb-8">
-<h1 class="text-3xl font-black tracking-tight text-slate-900 dark:text-white">Generate Credit Note</h1>
-<p class="text-slate-600 dark:text-slate-400 mt-1">Issue a GST-compliant credit note for returns, deficiencies, or price adjustments.</p>
+<h1 class="text-3xl font-black tracking-tight text-slate-900">Generate Credit Note</h1>
+<p class="text-slate-600 mt-1">Issue a GST-compliant credit note for returns, deficiencies, or price adjustments.</p>
 </div>
 <!-- Form Content -->
 <div class="grid grid-cols-1 gap-8">
 <!-- Invoice Selection Card -->
-<section class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6">
+<section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
 <h2 class="text-lg font-bold mb-4 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">search_check</span>
                         Original Invoice Details
                     </h2>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
 <div class="flex flex-col gap-2">
-<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Select Original Invoice</label>
+<label class="text-sm font-semibold text-slate-700">Select Original Invoice</label>
 <div class="relative">
-<select class="w-full appearance-none bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-4 py-3 pr-10 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary/50 outline-none">
+<select class="w-full appearance-none bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 pr-10 text-slate-900 focus:ring-2 focus:ring-primary/50 outline-none">
 <option value="">Search by INV-# or Customer</option>
 <option selected="" value="1">INV-2023-001 - Acme Corp</option>
 <option value="2">INV-2023-004 - Global Tech</option>
@@ -65,8 +85,8 @@
 </div>
 </div>
 <div class="flex flex-col gap-2">
-<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Reason for Credit Note</label>
-<select class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary/50 outline-none">
+<label class="text-sm font-semibold text-slate-700">Reason for Credit Note</label>
+<select class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-900 focus:ring-2 focus:ring-primary/50 outline-none">
 <option value="sales_return">Sales Return</option>
 <option value="post_sale_discount">Post-sale discount</option>
 <option value="deficient_service">Deficiency in services</option>
@@ -75,8 +95,8 @@
 </select>
 </div>
 <div class="flex flex-col gap-2">
-<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Credit Note Date</label>
-<input class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-4 py-3 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary/50" type="date" value="2023-11-20"/>
+<label class="text-sm font-semibold text-slate-700">Credit Note Date</label>
+<input class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 text-slate-900 focus:ring-2 focus:ring-primary/50" type="date" value="2023-11-20"/>
 </div>
 </div>
 <div class="mt-6 p-4 bg-primary/5 border border-primary/10 rounded-lg grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -99,8 +119,8 @@
 </div>
 </section>
 <!-- Items Table Section -->
-<section class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden">
-<div class="p-6 border-b border-slate-200 dark:border-slate-800">
+<section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+<div class="p-6 border-b border-slate-200">
 <h2 class="text-lg font-bold flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">list_alt</span>
                             Item Details &amp; Adjustments
@@ -109,7 +129,7 @@
 <div class="overflow-x-auto">
 <table class="w-full text-left border-collapse">
 <thead>
-<tr class="bg-slate-50 dark:bg-slate-800/50 text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">
+<tr class="bg-slate-50 text-slate-500 text-xs font-bold uppercase tracking-wider">
 <th class="px-6 py-4">Item &amp; Description</th>
 <th class="px-4 py-4 text-center">Inv Qty</th>
 <th class="px-4 py-4 text-center">Unit Price</th>
@@ -119,21 +139,21 @@
 <th class="px-6 py-4 text-right">Taxable Value</th>
 </tr>
 </thead>
-<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tbody class="divide-y divide-slate-100">
 <tr>
 <td class="px-6 py-5">
-<p class="font-bold text-slate-900 dark:text-white">Dell Latitude 5420</p>
+<p class="font-bold text-slate-900">Dell Latitude 5420</p>
 <p class="text-xs text-slate-500">HSN: 8471</p>
 </td>
 <td class="px-4 py-5 text-center">5</td>
 <td class="px-4 py-5 text-center">₹65,000</td>
 <td class="px-4 py-5">
-<input class="w-full text-center bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded py-2 px-1 focus:ring-primary/30" type="number" value="1"/>
+<input class="w-full text-center bg-white border-slate-200 rounded py-2 px-1 focus:ring-primary/30" type="number" value="1"/>
 </td>
 <td class="px-4 py-5">
 <div class="relative">
 <span class="absolute left-2 top-1/2 -translate-y-1/2 text-slate-400 text-xs">₹</span>
-<input class="w-full pl-6 text-right bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded py-2 px-2 focus:ring-primary/30" type="number" value="0.00"/>
+<input class="w-full pl-6 text-right bg-white border-slate-200 rounded py-2 px-2 focus:ring-primary/30" type="number" value="0.00"/>
 </div>
 </td>
 <td class="px-4 py-5 text-center">18%</td>
@@ -141,18 +161,18 @@
 </tr>
 <tr>
 <td class="px-6 py-5">
-<p class="font-bold text-slate-900 dark:text-white">Logitech MX Master 3S</p>
+<p class="font-bold text-slate-900">Logitech MX Master 3S</p>
 <p class="text-xs text-slate-500">HSN: 8471</p>
 </td>
 <td class="px-4 py-5 text-center">10</td>
 <td class="px-4 py-5 text-center">₹8,500</td>
 <td class="px-4 py-5">
-<input class="w-full text-center bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded py-2 px-1 focus:ring-primary/30" type="number" value="0"/>
+<input class="w-full text-center bg-white border-slate-200 rounded py-2 px-1 focus:ring-primary/30" type="number" value="0"/>
 </td>
 <td class="px-4 py-5">
 <div class="relative">
 <span class="absolute left-2 top-1/2 -translate-y-1/2 text-slate-400 text-xs">₹</span>
-<input class="w-full pl-6 text-right bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 rounded py-2 px-2 focus:ring-primary/30" type="number" value="500.00"/>
+<input class="w-full pl-6 text-right bg-white border-slate-200 rounded py-2 px-2 focus:ring-primary/30" type="number" value="500.00"/>
 </div>
 </td>
 <td class="px-4 py-5 text-center">12%</td>
@@ -164,28 +184,28 @@
 </section>
 <!-- Totals & Actions -->
 <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
-<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6">
-<label class="text-sm font-semibold text-slate-700 dark:text-slate-300 block mb-2">Note / Remarks</label>
-<textarea class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg p-4 text-sm focus:ring-2 focus:ring-primary/50 outline-none h-32" placeholder="Enter details about the return or adjustment for internal records..."></textarea>
+<div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+<label class="text-sm font-semibold text-slate-700 block mb-2">Note / Remarks</label>
+<textarea class="w-full bg-slate-50 border border-slate-200 rounded-lg p-4 text-sm focus:ring-2 focus:ring-primary/50 outline-none h-32" placeholder="Enter details about the return or adjustment for internal records..."></textarea>
 </div>
-<div class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6 divide-y divide-slate-100 dark:divide-slate-800">
+<div class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 divide-y divide-slate-100">
 <div class="pb-4 space-y-3">
 <div class="flex justify-between text-sm">
 <span class="text-slate-500">Sub-Total (Taxable Value)</span>
-<span class="font-medium text-slate-900 dark:text-white">₹65,500.00</span>
+<span class="font-medium text-slate-900">₹65,500.00</span>
 </div>
 <div class="flex justify-between text-sm">
 <span class="text-slate-500">CGST (9% on ₹65k, 6% on ₹500)</span>
-<span class="font-medium text-slate-900 dark:text-white">₹5,880.00</span>
+<span class="font-medium text-slate-900">₹5,880.00</span>
 </div>
 <div class="flex justify-between text-sm">
 <span class="text-slate-500">SGST (9% on ₹65k, 6% on ₹500)</span>
-<span class="font-medium text-slate-900 dark:text-white">₹5,880.00</span>
+<span class="font-medium text-slate-900">₹5,880.00</span>
 </div>
 </div>
 <div class="pt-4">
 <div class="flex justify-between items-center">
-<span class="text-lg font-bold text-slate-900 dark:text-white">Total Credit Amount</span>
+<span class="text-lg font-bold text-slate-900">Total Credit Amount</span>
 <span class="text-2xl font-black text-primary">₹77,260.00</span>
 </div>
 <p class="text-[10px] text-slate-500 text-right mt-1">Inclusive of GST Reversal</p>
@@ -194,7 +214,7 @@
 </div>
 <!-- Footer Actions -->
 <div class="flex justify-end gap-4 pb-12">
-<button class="px-6 py-3 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 font-bold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<button class="px-6 py-3 rounded-lg border border-slate-200 text-slate-600 font-bold hover:bg-slate-50 transition-colors">
                         Cancel
                     </button>
 <button class="px-6 py-3 rounded-lg bg-primary/10 text-primary font-bold hover:bg-primary/20 transition-colors flex items-center gap-2">

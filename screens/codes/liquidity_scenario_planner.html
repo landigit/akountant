@@ -1,24 +1,60 @@
 <!DOCTYPE html>
 
-<html class="" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Liquidity Scenario Planner</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#163e9c", accent: "#06b6d4", "background-dark": "#111621", "card-dark": "#161c28", "background-light": "#f6f6f8"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}}}};</script>
-<style type="text/tailwindcss">
-        body { font-family: 'Inter', sans-serif; }
-        .glow-blue { box-shadow: 0 0 20px rgba(59, 130, 246, 0.15); }
-        .scenario-gradient {
-            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(6, 182, 212, 0.05) 100%);
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
+      }
+    }
+  };
+</script>
+<style type="text/tailwindcss">
+        body { font-family: 'Sora', sans-serif; }
+        
+        
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-dark text-slate-100 min-h-screen">
+<body class="bg-[#F4F4F1] text-[#111111] min-h-screen">
 <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
-<main class="flex-1 px-10 py-8 lg:px-40">
+<main class="flex-1 py-8 px-4 sm:px-6">
 <div class="max-w-[1200px] mx-auto">
 <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
 <div class="space-y-2">
@@ -27,56 +63,56 @@
                         What-If Analysis
                     </div>
 <h1 class="text-4xl font-black tracking-tight">Liquidity Scenario Planner</h1>
-<p class="text-slate-400">Model strategic outcomes to bridge your projected cash gaps.</p>
+<p class="text-[#525252]">Model strategic outcomes to bridge your projected cash gaps.</p>
 </div>
-<div class="bg-rose-500/10 border border-rose-500/30 p-6 rounded-2xl flex items-center gap-6 glow-blue">
-<div class="size-14 rounded-full bg-rose-500/20 flex items-center justify-center text-rose-500">
+<div class="bg-[#FEF2F2] border border-[#FECACA] p-6 rounded-2xl flex items-center gap-6">
+<div class="size-14 rounded-full bg-[#FEE2E2] flex items-center justify-center text-[#D92027]">
 <span class="material-symbols-outlined text-3xl">warning</span>
 </div>
 <div>
-<p class="text-slate-400 text-xs font-bold uppercase tracking-wider">Baseline Projected Deficit</p>
-<h3 class="text-3xl font-black text-rose-500">-$4,500.00</h3>
-<p class="text-slate-500 text-xs">Projected for: Week of Oct 12th</p>
+<p class="text-[#525252] text-xs font-bold uppercase tracking-wider">Baseline Projected Deficit</p>
+<h3 class="text-3xl font-black text-[#D92027]">-$4,500.00</h3>
+<p class="text-[#737373] text-xs">Projected for: Week of Oct 12th</p>
 </div>
 </div>
 </div>
 <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-<div class="bg-card-dark border border-slate-800 rounded-3xl overflow-hidden hover:border-primary/50 transition-all group">
+<div class="bg-white border border-[#E2E2DC] rounded-3xl overflow-hidden hover:border-primary/50 transition-all group">
 <div class="p-6">
 <div class="flex justify-between items-start mb-6">
-<div class="size-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+<div class="size-12 rounded-xl bg-[#F0FDF4] text-[#15803D] flex items-center justify-center">
 <span class="material-symbols-outlined">bolt</span>
 </div>
-<span class="bg-emerald-500/10 text-emerald-500 text-[10px] font-bold px-2 py-1 rounded">LOW RISK</span>
+<span class="bg-[#F0FDF4] text-[#15803D] text-[10px] font-bold px-2 py-1 rounded">LOW RISK</span>
 </div>
 <h3 class="text-xl font-bold mb-2">Accelerate Collections</h3>
-<p class="text-slate-400 text-sm leading-relaxed mb-6">Request early payment from Acme Corp with a 1% early settlement discount.</p>
+<p class="text-[#525252] text-sm leading-relaxed mb-6">Request early payment from Acme Corp with a 1% early settlement discount.</p>
 <div class="space-y-4 mb-8">
 <div class="flex justify-between items-end">
 <div>
-<p class="text-xs text-slate-500 font-bold uppercase">Impact</p>
-<p class="text-emerald-400 font-bold">+$12,375.00</p>
+<p class="text-xs text-[#737373] font-bold uppercase">Impact</p>
+<p class="text-[#15803D] font-bold">+$12,375.00</p>
 </div>
 <div class="text-right">
-<p class="text-xs text-slate-500 font-bold uppercase">Timing</p>
-<p class="text-white text-sm">5 Days Early</p>
+<p class="text-xs text-[#737373] font-bold uppercase">Timing</p>
+<p class="text-[#111111] text-sm">5 Days Early</p>
 </div>
 </div>
-<div class="relative h-24 bg-slate-900/50 rounded-xl p-2 overflow-hidden border border-slate-800/50">
+<div class="relative h-24 bg-[#FAFAF8] rounded-xl p-2 overflow-hidden border border-[#E2E2DC]">
 <svg class="w-full h-full" viewbox="0 0 200 80">
 <path d="M0 60 Q 50 55, 100 75 T 200 50" fill="none" stroke="#475569" stroke-dasharray="4" stroke-width="2"></path>
 <path d="M0 60 Q 50 30, 100 40 T 200 20" fill="none" stroke="#10b981" stroke-width="2.5"></path>
 </svg>
-<div class="absolute bottom-2 left-2 text-[8px] text-slate-500 font-bold uppercase">New Projection</div>
+<div class="absolute bottom-2 left-2 text-[8px] text-[#737373] font-bold uppercase">New Projection</div>
 </div>
 </div>
-<button class="w-full bg-slate-800 hover:bg-emerald-600 text-white font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2 group-hover:shadow-lg">
+<button class="w-full bg-[#111111] hover:bg-[#D92027] text-white font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2 group-hover:shadow-lg">
                             Commit Scenario
                             <span class="material-symbols-outlined text-sm">arrow_forward</span>
 </button>
 </div>
 </div>
-<div class="bg-card-dark border border-slate-800 rounded-3xl overflow-hidden hover:border-primary/50 transition-all group">
+<div class="bg-white border border-[#E2E2DC] rounded-3xl overflow-hidden hover:border-primary/50 transition-all group">
 <div class="p-6">
 <div class="flex justify-between items-start mb-6">
 <div class="size-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center">
@@ -85,33 +121,33 @@
 <span class="bg-amber-500/10 text-amber-500 text-[10px] font-bold px-2 py-1 rounded">MED RISK</span>
 </div>
 <h3 class="text-xl font-bold mb-2">Optimize Payables</h3>
-<p class="text-slate-400 text-sm leading-relaxed mb-6">Delay WeWork lease payment by 10 days to preserve liquidity during gap.</p>
+<p class="text-[#525252] text-sm leading-relaxed mb-6">Delay WeWork lease payment by 10 days to preserve liquidity during gap.</p>
 <div class="space-y-4 mb-8">
 <div class="flex justify-between items-end">
 <div>
-<p class="text-xs text-slate-500 font-bold uppercase">Cash Held</p>
+<p class="text-xs text-[#737373] font-bold uppercase">Cash Held</p>
 <p class="text-amber-400 font-bold">$12,000.00</p>
 </div>
 <div class="text-right">
-<p class="text-xs text-slate-500 font-bold uppercase">Extension</p>
-<p class="text-white text-sm">10 Days Late</p>
+<p class="text-xs text-[#737373] font-bold uppercase">Extension</p>
+<p class="text-[#111111] text-sm">10 Days Late</p>
 </div>
 </div>
-<div class="relative h-24 bg-slate-900/50 rounded-xl p-2 overflow-hidden border border-slate-800/50">
+<div class="relative h-24 bg-[#FAFAF8] rounded-xl p-2 overflow-hidden border border-[#E2E2DC]">
 <svg class="w-full h-full" viewbox="0 0 200 80">
 <path d="M0 60 Q 50 70, 100 75 T 200 80" fill="none" stroke="#475569" stroke-dasharray="4" stroke-width="2"></path>
 <path d="M0 60 L 50 60 L 150 60 T 200 65" fill="none" stroke="#f59e0b" stroke-width="2.5"></path>
 </svg>
-<div class="absolute bottom-2 left-2 text-[8px] text-slate-500 font-bold uppercase">Liquidity Buffer</div>
+<div class="absolute bottom-2 left-2 text-[8px] text-[#737373] font-bold uppercase">Liquidity Buffer</div>
 </div>
 </div>
-<button class="w-full bg-slate-800 hover:bg-amber-600 text-white font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2 group-hover:shadow-lg">
+<button class="w-full bg-[#111111] hover:bg-amber-600 text-white font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2 group-hover:shadow-lg">
                             Commit Scenario
                             <span class="material-symbols-outlined text-sm">arrow_forward</span>
 </button>
 </div>
 </div>
-<div class="bg-card-dark border border-slate-800 rounded-3xl overflow-hidden hover:border-primary/50 transition-all group scenario-gradient">
+<div class="bg-white border border-[#E2E2DC] rounded-3xl overflow-hidden hover:border-primary/50 transition-all group scenario-gradient">
 <div class="p-6">
 <div class="flex justify-between items-start mb-6">
 <div class="size-12 rounded-xl bg-primary/20 text-primary flex items-center justify-center">
@@ -120,24 +156,24 @@
 <span class="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded">PRE-APPROVED</span>
 </div>
 <h3 class="text-xl font-bold mb-2">Credit Bridge</h3>
-<p class="text-slate-400 text-sm leading-relaxed mb-6">Draw from your pre-approved $10k line of credit to ensure positive balance.</p>
+<p class="text-[#525252] text-sm leading-relaxed mb-6">Draw from your pre-approved $10k line of credit to ensure positive balance.</p>
 <div class="space-y-4 mb-8">
 <div class="flex justify-between items-end">
 <div>
-<p class="text-xs text-slate-500 font-bold uppercase">Facility</p>
+<p class="text-xs text-[#737373] font-bold uppercase">Facility</p>
 <p class="text-primary font-bold">$10,000.00</p>
 </div>
 <div class="text-right">
-<p class="text-xs text-slate-500 font-bold uppercase">Interest</p>
-<p class="text-white text-sm">7.5% APR</p>
+<p class="text-xs text-[#737373] font-bold uppercase">Interest</p>
+<p class="text-[#111111] text-sm">7.5% APR</p>
 </div>
 </div>
-<div class="relative h-24 bg-slate-900/50 rounded-xl p-2 overflow-hidden border border-slate-800/50">
+<div class="relative h-24 bg-[#FAFAF8] rounded-xl p-2 overflow-hidden border border-[#E2E2DC]">
 <svg class="w-full h-full" viewbox="0 0 200 80">
 <path d="M0 70 L 100 75 L 200 80" fill="none" stroke="#475569" stroke-dasharray="4" stroke-width="2"></path>
 <path d="M0 70 L 50 40 L 150 35 L 200 30" fill="none" stroke="#3b82f6" stroke-width="2.5"></path>
 </svg>
-<div class="absolute bottom-2 left-2 text-[8px] text-slate-500 font-bold uppercase">Funding Lift</div>
+<div class="absolute bottom-2 left-2 text-[8px] text-[#737373] font-bold uppercase">Funding Lift</div>
 </div>
 </div>
 <button class="w-full bg-primary hover:bg-blue-600 text-white font-bold py-3 rounded-xl transition-all flex items-center justify-center gap-2 shadow-lg shadow-primary/20">
@@ -147,25 +183,25 @@
 </div>
 </div>
 </div>
-<div class="mt-12 p-8 bg-slate-900/40 rounded-3xl border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="mt-12 p-8 bg-white/40 rounded-3xl border border-[#E2E2DC] flex flex-col md:flex-row items-center justify-between gap-8">
 <div class="flex items-center gap-6">
 <div class="size-16 rounded-2xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent">
 <span class="material-symbols-outlined text-4xl">lightbulb</span>
 </div>
 <div>
 <h4 class="text-xl font-bold">Expert Recommendation</h4>
-<p class="text-slate-400 max-w-xl mt-1">Combining <span class="text-emerald-400 font-semibold">Accelerate Collections</span> with a partial <span class="text-primary font-semibold">Credit Bridge</span> draw provides the strongest liquidity ratio while minimizing interest expense.</p>
+<p class="text-[#525252] max-w-xl mt-1">Combining <span class="text-[#15803D] font-semibold">Accelerate Collections</span> with a partial <span class="text-primary font-semibold">Credit Bridge</span> draw provides the strongest liquidity ratio while minimizing interest expense.</p>
 </div>
 </div>
 <div class="flex gap-4">
-<button class="px-6 py-3 border border-slate-700 hover:bg-slate-800 rounded-xl font-bold transition-all">Download Report</button>
+<button class="px-6 py-3 border border-slate-700 hover:bg-[#111111] rounded-xl font-bold transition-all">Download Report</button>
 <button class="px-6 py-3 bg-white text-slate-900 hover:bg-slate-200 rounded-xl font-bold transition-all">Save Plan</button>
 </div>
 </div>
 </div>
 </main>
-<footer class="mt-12 border-t border-slate-800 py-8 px-10 lg:px-40">
-<div class="flex flex-col md:flex-row justify-between items-center gap-6 text-slate-500 text-sm">
+<footer class="mt-12 border-t border-[#E2E2DC] py-8 px-10 px-4 sm:px-6">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 text-[#737373] text-sm">
 <div class="flex items-center gap-2">
 <span class="material-symbols-outlined text-primary text-xl">verified_user</span>
 <span>Bank-grade 256-bit encryption active</span>

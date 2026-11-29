@@ -1,30 +1,49 @@
 <!DOCTYPE html>
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Payment Successful | Secure Confirmation</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#1435b8",
-                        "success": "#10b981",
-                        "background-light": "#f8fafc",
-                        "background-dark": "#0f172a",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.375rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style type="text/tailwindcss">
         @layer utilities {
             .confetti-dot {
@@ -45,8 +64,9 @@
             }
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen relative overflow-hidden">
+<body class="bg-background-light font-display text-slate-900 min-h-screen relative overflow-hidden">
 <div class="absolute inset-0 pointer-events-none overflow-hidden opacity-30">
 <div class="confetti-dot bg-blue-400" style="top: 10%; left: 15%; transform: rotate(45deg);"></div>
 <div class="confetti-dot bg-success" style="top: 25%; left: 85%; transform: rotate(15deg);"></div>
@@ -63,14 +83,14 @@
 <span class="material-symbols-outlined text-6xl">check_circle</span>
 </div>
 </div>
-<h1 class="text-4xl font-black text-slate-900 dark:text-white mb-2 tracking-tight">Payment Successful!</h1>
-<p class="text-slate-500 dark:text-slate-400 text-lg mb-10">Thank you for your payment to <span class="font-semibold text-slate-700 dark:text-slate-200">Acme Corp Private Limited</span></p>
-<div class="bg-white dark:bg-slate-900 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-800 overflow-hidden mb-10">
+<h1 class="text-4xl font-black text-slate-900 mb-2 tracking-tight">Payment Successful!</h1>
+<p class="text-slate-500 text-lg mb-10">Thank you for your payment to <span class="font-semibold text-slate-700">Acme Corp Private Limited</span></p>
+<div class="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden mb-10">
 <div class="p-8 space-y-6">
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-left">
 <div>
 <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.15em] mb-1">Transaction ID</p>
-<p class="text-sm font-bold text-slate-800 dark:text-slate-100 font-mono">TXN-842-9901</p>
+<p class="text-sm font-bold text-slate-800 font-mono">TXN-842-9901</p>
 </div>
 <div>
 <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.15em] mb-1">Amount Paid</p>
@@ -78,10 +98,10 @@
 </div>
 <div>
 <p class="text-[10px] font-black text-slate-400 uppercase tracking-[0.15em] mb-1">Date</p>
-<p class="text-sm font-bold text-slate-800 dark:text-slate-100">October 24, 2023</p>
+<p class="text-sm font-bold text-slate-800">October 24, 2023</p>
 </div>
 </div>
-<div class="pt-6 border-t border-slate-100 dark:border-slate-800 flex items-center justify-center gap-2">
+<div class="pt-6 border-t border-slate-100 flex items-center justify-center gap-2">
 <span class="material-symbols-outlined text-green-500 text-[20px]">verified_user</span>
 <span class="text-xs font-medium text-slate-500">Secured &amp; Verified by UPI Network</span>
 </div>
@@ -92,7 +112,7 @@
 <span class="material-symbols-outlined">download</span>
                         Download Receipt PDF
                     </button>
-<button class="w-full sm:w-auto px-8 py-4 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 rounded-xl font-bold flex items-center justify-center gap-3 transition-all">
+<button class="w-full sm:w-auto px-8 py-4 bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 rounded-xl font-bold flex items-center justify-center gap-3 transition-all">
 <span class="material-symbols-outlined">arrow_back</span>
                         Return to Merchant
                     </button>
@@ -109,7 +129,7 @@
 </div>
 </div>
 </main>
-<footer class="py-8 text-center border-t border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/50 backdrop-blur-sm">
+<footer class="py-8 text-center border-t border-slate-200 bg-white/50 backdrop-blur-sm">
 <p class="text-xs text-slate-500">© 2023 GST PaySync Technologies. Your transaction is processed securely through standard bank gateways.</p>
 </footer>
 </div>

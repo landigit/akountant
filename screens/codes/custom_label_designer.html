@@ -1,38 +1,53 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Custom Label Designer</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#f2b90d",
-                        "background-light": "#f8f8f5",
-                        "background-dark": "#221e10",
-                    },
-                    fontFamily: {
-                        "display": ["Inter", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="flex h-full min-h-screen flex-col">
 <!-- Top Navigation Bar -->
 <main class="flex-1 flex flex-col md:flex-row max-w-[1400px] mx-auto w-full gap-6 p-6">
@@ -41,7 +56,7 @@
 <div class="flex items-center justify-between">
 <div>
 <h1 class="text-2xl font-black tracking-tight">Label Preview</h1>
-<p class="text-slate-500 dark:text-slate-400 text-sm">Real-time visualization of your physical label.</p>
+<p class="text-slate-500 text-sm">Real-time visualization of your physical label.</p>
 </div>
 <div class="flex gap-2">
 <button class="p-2 rounded-lg bg-white border border-slate-200 hover:border-primary transition-colors">
@@ -53,7 +68,7 @@
 </div>
 </div>
 <!-- Canvas Container -->
-<div class="bg-slate-200 dark:bg-background-dark/40 rounded-xl p-8 flex items-center justify-center border-2 border-dashed border-primary/20 min-h-[500px]">
+<div class="bg-slate-200 rounded-xl p-8 flex items-center justify-center border-2 border-dashed border-primary/20 min-h-[500px]">
 <!-- The actual Label representation -->
 <div class="bg-white text-black w-[400px] h-[250px] rounded shadow-2xl p-6 flex flex-col justify-between relative overflow-hidden ring-1 ring-slate-300">
 <div class="flex justify-between items-start">
@@ -104,14 +119,14 @@
 </div>
 <!-- Right Column: Controls -->
 <div class="w-full md:w-[400px] flex flex-col gap-4">
-<div class="bg-white dark:bg-background-dark/30 rounded-xl border border-primary/10 shadow-sm flex flex-col h-full overflow-hidden">
-<div class="p-4 border-b border-primary/10 flex items-center justify-between bg-slate-50 dark:bg-slate-800/20">
+<div class="bg-white rounded-xl border border-primary/10 shadow-sm flex flex-col h-full overflow-hidden">
+<div class="p-4 border-b border-primary/10 flex items-center justify-between bg-slate-50">
 <h3 class="font-bold">Elements to Include</h3>
 <button class="text-primary text-xs font-bold hover:underline">Reset All</button>
 </div>
 <div class="flex-1 overflow-y-auto p-4 space-y-3">
 <!-- Element: Product Name -->
-<div class="group flex flex-col gap-3 p-3 bg-white dark:bg-slate-800 border border-primary/20 rounded-lg shadow-sm">
+<div class="group flex flex-col gap-3 p-3 bg-white border border-primary/20 rounded-lg shadow-sm">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-400 cursor-move">drag_indicator</span>
 <div class="flex-1 flex items-center justify-between">
@@ -138,7 +153,7 @@
 </div>
 </div>
 <!-- Element: Barcode/QR -->
-<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 border border-transparent hover:border-primary/20 rounded-lg transition-all">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
 <div class="flex-1 flex items-center justify-between">
@@ -151,7 +166,7 @@
 </div>
 </div>
 <!-- Element: Price -->
-<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 border border-transparent hover:border-primary/20 rounded-lg transition-all">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
 <div class="flex-1 flex items-center justify-between">
@@ -164,7 +179,7 @@
 </div>
 </div>
 <!-- Element: HSN Code -->
-<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 border border-transparent hover:border-primary/20 rounded-lg transition-all">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
 <div class="flex-1 flex items-center justify-between">
@@ -177,7 +192,7 @@
 </div>
 </div>
 <!-- Element: Batch ID -->
-<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 border border-transparent hover:border-primary/20 rounded-lg transition-all">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
 <div class="flex-1 flex items-center justify-between">
@@ -190,7 +205,7 @@
 </div>
 </div>
 <!-- Element: Expiry Date -->
-<div class="group flex flex-col gap-3 p-3 bg-slate-50 dark:bg-slate-800/40 border border-transparent hover:border-primary/20 rounded-lg transition-all">
+<div class="group flex flex-col gap-3 p-3 bg-slate-50 border border-transparent hover:border-primary/20 rounded-lg transition-all">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-300 cursor-move">drag_indicator</span>
 <div class="flex-1 flex items-center justify-between">
@@ -204,7 +219,7 @@
 </div>
 </div>
 <!-- Footer Buttons -->
-<div class="p-4 border-t border-primary/10 grid grid-cols-2 gap-3 bg-white dark:bg-background-dark/80">
+<div class="p-4 border-t border-primary/10 grid grid-cols-2 gap-3 bg-white">
 <button class="flex items-center justify-center gap-2 rounded-lg h-12 px-4 border-2 border-primary text-slate-900 font-bold hover:bg-primary/5 transition-all">
 <span class="material-symbols-outlined">save</span>
                         Save Template

@@ -1,14 +1,50 @@
 <!DOCTYPE html>
 
-<html class="" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Personalizing App Experience</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#163e9c", "background-light": "#f6f6f8", "background-dark": "#111621"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}}}};</script>
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
+        }
+      }
+    }
+  };
+</script>
 <style>
         .loading-pulse {
             box-shadow: 0 0 0 0 rgba(13, 127, 242, 0.4);
@@ -20,8 +56,9 @@
             100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(13, 127, 242, 0); }
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<body class="bg-background-light font-display text-slate-900 antialiased">
 <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <!-- Navigation Header -->
@@ -41,28 +78,28 @@
 </div>
 <!-- Dynamic Status Text Section -->
 <div class="text-center space-y-4 max-w-lg">
-<h1 class="text-slate-900 dark:text-white text-3xl md:text-4xl font-bold tracking-tight">Personalizing Your App</h1>
+<h1 class="text-slate-900 text-3xl md:text-4xl font-bold tracking-tight">Personalizing Your App</h1>
 <div class="space-y-2">
 <div class="flex items-center justify-center gap-3 text-primary">
 <span class="material-symbols-outlined text-sm animate-pulse">sync</span>
 <p class="text-lg font-medium">Applying Retail Tax Tables...</p>
 </div>
-<p class="text-slate-500 dark:text-slate-400 text-base">Loading Industry-Standard HSN Codes &amp; configuring alerts...</p>
+<p class="text-slate-500 text-base">Loading Industry-Standard HSN Codes &amp; configuring alerts...</p>
 </div>
 </div>
 <!-- Progress Bar (Secondary) -->
-<div class="w-full max-w-md bg-slate-200 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="w-full max-w-md bg-slate-200 h-2 rounded-full overflow-hidden">
 <div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 65%;"></div>
 </div>
 <!-- Pro Tip Card -->
 <div class="w-full max-w-xl @container">
-<div class="flex flex-col gap-4 rounded-xl border border-primary/20 bg-primary/5 dark:bg-primary/10 p-6 @[480px]:flex-row @[480px]:items-center">
+<div class="flex flex-col gap-4 rounded-xl border border-primary/20 bg-primary/5 p-6 @[480px]:flex-row @[480px]:items-center">
 <div class="flex size-12 items-center justify-center rounded-lg bg-primary/20 text-primary shrink-0">
 <span class="material-symbols-outlined">lightbulb</span>
 </div>
 <div class="flex flex-col gap-1 flex-1">
-<p class="text-slate-900 dark:text-white text-base font-bold leading-tight">Pro Tip</p>
-<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+<p class="text-slate-900 text-base font-bold leading-tight">Pro Tip</p>
+<p class="text-slate-600 text-sm leading-relaxed">
                                     This setup helps us automate your tax filings more accurately based on your industry standards.
                                 </p>
 </div>
@@ -73,19 +110,19 @@
 </div>
 </div>
 <!-- Status Log (Subtle) -->
-<div class="w-full max-w-md border-t border-slate-200 dark:border-slate-800 pt-6">
+<div class="w-full max-w-md border-t border-slate-200 pt-6">
 <div class="flex flex-col gap-3">
-<div class="flex items-center gap-3 text-xs text-slate-400 dark:text-slate-500">
+<div class="flex items-center gap-3 text-xs text-slate-400">
 <span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
 <span>Industry-Specific Compliance modules active</span>
 </div>
-<div class="flex items-center gap-3 text-xs text-slate-400 dark:text-slate-500">
+<div class="flex items-center gap-3 text-xs text-slate-400">
 <span class="material-symbols-outlined text-green-500 text-sm">check_circle</span>
 <span>Business ID verification complete</span>
 </div>
-<div class="flex items-center gap-3 text-xs text-slate-400 dark:text-slate-500">
+<div class="flex items-center gap-3 text-xs text-slate-400">
 <span class="material-symbols-outlined text-primary text-sm animate-spin">refresh</span>
-<span class="text-slate-900 dark:text-slate-300">Configuring Inventory Alerts...</span>
+<span class="text-slate-900">Configuring Inventory Alerts...</span>
 </div>
 </div>
 </div>

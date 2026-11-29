@@ -1,26 +1,63 @@
 <!DOCTYPE html>
 
-<html class="" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Staff Access Controls - GST Automate</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#163e9c", "background-light": "#f6f6f8", "background-dark": "#111621"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}}}};</script>
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
+        }
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <!-- Top Navigation Bar -->
-<main class="flex-1 px-4 lg:px-40 py-8">
+<main class="flex-1 px-4 px-4 sm:px-6 py-8">
 <div class="max-w-[1200px] mx-auto">
 <!-- Page Header -->
 <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-8">
 <div>
-<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-black tracking-tight">Staff Access Controls</h1>
-<p class="text-slate-500 dark:text-slate-400 mt-1">Manage team members and define granular data access levels.</p>
+<h1 class="text-slate-900 text-3xl font-black tracking-tight">Staff Access Controls</h1>
+<p class="text-slate-500 mt-1">Manage team members and define granular data access levels.</p>
 </div>
 <button class="flex items-center justify-center gap-2 rounded-xl h-11 px-6 bg-primary text-slate-900 text-sm font-bold shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform">
 <span class="material-symbols-outlined text-[20px]">person_add</span>
@@ -30,9 +67,9 @@
 <div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
 <!-- Left Column: User List -->
 <div class="xl:col-span-2 space-y-6">
-<div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 overflow-hidden shadow-sm">
-<div class="p-4 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 flex justify-between items-center">
-<h3 class="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-2">
+<div class="rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm">
+<div class="p-4 border-b border-slate-200 bg-slate-50 flex justify-between items-center">
+<h3 class="font-bold text-slate-800 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">group</span> Active Team Members
                                     </h3>
 <span class="text-xs font-semibold px-2 py-1 bg-primary/10 text-primary rounded-full uppercase tracking-wider">4 Users Total</span>
@@ -40,7 +77,7 @@
 <div class="overflow-x-auto">
 <table class="w-full text-left">
 <thead>
-<tr class="text-xs text-slate-500 uppercase tracking-wider border-b border-slate-200 dark:border-slate-800">
+<tr class="text-xs text-slate-500 uppercase tracking-wider border-b border-slate-200">
 <th class="px-6 py-4 font-semibold">User Details</th>
 <th class="px-6 py-4 font-semibold">Role</th>
 <th class="px-6 py-4 font-semibold">Last Active</th>
@@ -48,26 +85,26 @@
 <th class="px-6 py-4 font-semibold text-right">Action</th>
 </tr>
 </thead>
-<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tbody class="divide-y divide-slate-100">
 <!-- User Row 1 (Selected) -->
-<tr class="bg-primary/5 dark:bg-primary/10 border-l-4 border-primary">
+<tr class="bg-primary/5 border-l-4 border-primary">
 <td class="px-6 py-4">
 <div class="flex items-center gap-3">
-<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center font-bold text-primary">R</div>
+<div class="h-10 w-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-primary">R</div>
 <div>
-<div class="text-sm font-bold text-slate-900 dark:text-slate-100">Rahul Sharma</div>
+<div class="text-sm font-bold text-slate-900">Rahul Sharma</div>
 <div class="text-xs text-slate-500">rahul@example.com</div>
 </div>
 </div>
 </td>
 <td class="px-6 py-4">
-<span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-medium">Sales Manager</span>
+<span class="px-3 py-1 rounded-full bg-slate-100 text-xs font-medium">Sales Manager</span>
 </td>
 <td class="px-6 py-4 text-xs text-slate-500">2 hours ago</td>
 <td class="px-6 py-4">
 <div class="flex items-center gap-1.5">
 <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
-<span class="text-xs font-medium text-emerald-600 dark:text-emerald-400">Active</span>
+<span class="text-xs font-medium text-emerald-600">Active</span>
 </div>
 </td>
 <td class="px-6 py-4 text-right">
@@ -75,24 +112,24 @@
 </td>
 </tr>
 <!-- User Row 2 -->
-<tr class="hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<tr class="hover:bg-slate-50 transition-colors">
 <td class="px-6 py-4">
 <div class="flex items-center gap-3">
-<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center font-bold text-primary">P</div>
+<div class="h-10 w-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-primary">P</div>
 <div>
-<div class="text-sm font-bold text-slate-900 dark:text-slate-100">Priya Nair</div>
+<div class="text-sm font-bold text-slate-900">Priya Nair</div>
 <div class="text-xs text-slate-500">priya@example.com</div>
 </div>
 </div>
 </td>
 <td class="px-6 py-4">
-<span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-medium">Billing Staff</span>
+<span class="px-3 py-1 rounded-full bg-slate-100 text-xs font-medium">Billing Staff</span>
 </td>
 <td class="px-6 py-4 text-xs text-slate-500">10 mins ago</td>
 <td class="px-6 py-4">
 <div class="flex items-center gap-1.5">
 <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
-<span class="text-xs font-medium text-emerald-600 dark:text-emerald-400">Active</span>
+<span class="text-xs font-medium text-emerald-600">Active</span>
 </div>
 </td>
 <td class="px-6 py-4 text-right">
@@ -100,18 +137,18 @@
 </td>
 </tr>
 <!-- User Row 3 -->
-<tr class="hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<tr class="hover:bg-slate-50 transition-colors">
 <td class="px-6 py-4">
 <div class="flex items-center gap-3">
-<div class="h-10 w-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center font-bold text-primary">A</div>
+<div class="h-10 w-10 rounded-full bg-slate-200 flex items-center justify-center font-bold text-primary">A</div>
 <div>
-<div class="text-sm font-bold text-slate-900 dark:text-slate-100">Amit Singh</div>
+<div class="text-sm font-bold text-slate-900">Amit Singh</div>
 <div class="text-xs text-slate-500">amit@example.com</div>
 </div>
 </div>
 </td>
 <td class="px-6 py-4">
-<span class="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-medium">Accountant</span>
+<span class="px-3 py-1 rounded-full bg-slate-100 text-xs font-medium">Accountant</span>
 </td>
 <td class="px-6 py-4 text-xs text-slate-500">Yesterday</td>
 <td class="px-6 py-4">
@@ -131,7 +168,7 @@
 </div>
 <!-- Right Column: Permissions Sidebar -->
 <div class="xl:col-span-1">
-<div class="rounded-xl border-2 border-primary/30 bg-white dark:bg-slate-900 shadow-xl overflow-hidden sticky top-24">
+<div class="rounded-xl border-2 border-primary/30 bg-white shadow-xl overflow-hidden sticky top-24">
 <div class="p-6 bg-primary text-slate-900">
 <div class="flex items-center gap-3 mb-2">
 <span class="material-symbols-outlined text-[32px]">manage_accounts</span>
@@ -143,50 +180,50 @@
 <div class="space-y-4">
 <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest">Financial Access</h4>
 <!-- Permission Toggle Item -->
-<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors cursor-pointer group">
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer group">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">visibility</span>
 <span class="text-sm font-semibold">Can View Sales</span>
 </div>
 <label class="relative inline-flex items-center cursor-pointer">
 <input checked="" class="sr-only peer" type="checkbox"/>
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
 </label>
 </div>
 <!-- Permission Toggle Item -->
-<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors cursor-pointer group">
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer group">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">receipt_long</span>
 <span class="text-sm font-semibold">Generate Invoices</span>
 </div>
 <label class="relative inline-flex items-center cursor-pointer">
 <input checked="" class="sr-only peer" type="checkbox"/>
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
 </label>
 </div>
 </div>
 <div class="space-y-4">
 <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest">Operational Access</h4>
 <!-- Permission Toggle Item -->
-<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors cursor-pointer group">
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer group">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">inventory_2</span>
 <span class="text-sm font-semibold">Edit Inventory</span>
 </div>
 <label class="relative inline-flex items-center cursor-pointer">
 <input class="sr-only peer" type="checkbox"/>
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
 </label>
 </div>
 <!-- Permission Toggle Item -->
-<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors cursor-pointer group">
+<div class="flex items-center justify-between p-3 rounded-lg bg-slate-50 hover:bg-primary/5 transition-colors cursor-pointer group">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">assessment</span>
 <span class="text-sm font-semibold">Compliance Reports</span>
 </div>
 <label class="relative inline-flex items-center cursor-pointer">
 <input checked="" class="sr-only peer" type="checkbox"/>
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+<div class="w-11 h-6 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
 </label>
 </div>
 </div>
@@ -206,7 +243,7 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
 <!-- Log Card 1 -->
-<div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/30 flex gap-4">
+<div class="p-4 rounded-xl border border-slate-200 bg-white flex gap-4">
 <div class="size-10 rounded-lg bg-emerald-500/10 flex items-center justify-center">
 <span class="material-symbols-outlined text-emerald-500">add_task</span>
 </div>
@@ -216,7 +253,7 @@
 </div>
 </div>
 <!-- Log Card 2 -->
-<div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/30 flex gap-4">
+<div class="p-4 rounded-xl border border-slate-200 bg-white flex gap-4">
 <div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center">
 <span class="material-symbols-outlined text-primary">login</span>
 </div>
@@ -226,7 +263,7 @@
 </div>
 </div>
 <!-- Log Card 3 -->
-<div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/30 flex gap-4">
+<div class="p-4 rounded-xl border border-slate-200 bg-white flex gap-4">
 <div class="size-10 rounded-lg bg-amber-500/10 flex items-center justify-center">
 <span class="material-symbols-outlined text-amber-500">warning</span>
 </div>
@@ -240,7 +277,7 @@
 </div>
 </main>
 <!-- Footer -->
-<footer class="border-t border-slate-200 dark:border-slate-800 px-10 py-6 text-center text-slate-500 text-xs">
+<footer class="border-t border-slate-200 px-10 py-6 text-center text-slate-500 text-xs">
 <p>© 2024 GST Automate. All security measures active. Encryption protocol v4.2.1</p>
 </footer>
 </div>

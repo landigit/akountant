@@ -1,91 +1,108 @@
 <html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "primary": "#163e9c",
-            "background-light": "#f6f6f8",
-            "background-dark": "#111621",
-          },
-          fontFamily: {
-            "display": ["Inter"]
-          },
-          borderRadius: {
-            "DEFAULT": "0.125rem",
-            "lg": "0.25rem",
-            "xl": "0.5rem",
-            "full": "0.75rem"
-          },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
         },
-      },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
+        }
+      }
     }
-  </script>
+  };
+</script>
 <title>Business Plan Editor | GST Automate</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<body class="bg-background-light font-display text-slate-900">
 <div class="relative flex h-screen w-full flex-col overflow-hidden">
 <!-- Top Navigation Bar -->
 <!-- Main Workspace Container -->
 <main class="flex flex-1 overflow-hidden">
 <!-- Left Navigation Sidebar -->
 <!-- Central Editor Area -->
-<section class="flex-1 bg-background-light dark:bg-background-dark overflow-y-auto flex flex-col items-center py-10 px-6">
-<div class="w-full max-w-4xl bg-white dark:bg-slate-900 shadow-xl border border-slate-200 dark:border-slate-800 rounded-lg flex flex-col">
+<section class="flex-1 bg-background-light overflow-y-auto flex flex-col items-center py-10 px-6">
+<div class="w-full max-w-4xl bg-white shadow-xl border border-slate-200 rounded-lg flex flex-col">
 <!-- Editor Toolbar -->
-<div class="flex items-center justify-between px-6 py-3 border-b border-slate-200 dark:border-slate-800 sticky top-0 bg-white dark:bg-slate-900 z-10 rounded-t-lg">
+<div class="flex items-center justify-between px-6 py-3 border-b border-slate-200 sticky top-0 bg-white z-10 rounded-t-lg">
 <div class="flex items-center gap-1">
-<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded text-slate-600 dark:text-slate-300">
+<button class="p-2 hover:bg-slate-100 rounded text-slate-600">
 <span class="material-symbols-outlined text-xl">format_bold</span>
 </button>
-<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded text-slate-600 dark:text-slate-300">
+<button class="p-2 hover:bg-slate-100 rounded text-slate-600">
 <span class="material-symbols-outlined text-xl">format_italic</span>
 </button>
-<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded text-slate-600 dark:text-slate-300">
+<button class="p-2 hover:bg-slate-100 rounded text-slate-600">
 <span class="material-symbols-outlined text-xl">format_underlined</span>
 </button>
-<div class="h-6 w-[1px] bg-slate-200 dark:bg-slate-700 mx-2"></div>
-<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded text-slate-600 dark:text-slate-300">
+<div class="h-6 w-[1px] bg-slate-200 mx-2"></div>
+<button class="p-2 hover:bg-slate-100 rounded text-slate-600">
 <span class="material-symbols-outlined text-xl">format_list_bulleted</span>
 </button>
-<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded text-slate-600 dark:text-slate-300">
+<button class="p-2 hover:bg-slate-100 rounded text-slate-600">
 <span class="material-symbols-outlined text-xl">format_list_numbered</span>
 </button>
-<div class="h-6 w-[1px] bg-slate-200 dark:bg-slate-700 mx-2"></div>
-<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded text-slate-600 dark:text-slate-300">
+<div class="h-6 w-[1px] bg-slate-200 mx-2"></div>
+<button class="p-2 hover:bg-slate-100 rounded text-slate-600">
 <span class="material-symbols-outlined text-xl">add_photo_alternate</span>
 </button>
-<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded text-slate-600 dark:text-slate-300">
+<button class="p-2 hover:bg-slate-100 rounded text-slate-600">
 <span class="material-symbols-outlined text-xl">table_chart</span>
 </button>
 </div>
 <div class="text-xs text-slate-400 font-medium">1,240 words • 4 pages</div>
 </div>
 <!-- Rich Text Content -->
-<div class="p-12 md:px-16 min-h-[1000px] prose dark:prose-invert max-w-none">
+<div class="p-12 md:px-16 min-h-[1000px] prose max-w-none">
 <div class="mb-8">
 <p class="text-sm font-bold text-primary mb-1 uppercase tracking-widest">Section 1.0</p>
-<h1 class="text-3xl font-black text-slate-900 dark:text-white mb-6 border-none">Executive Summary</h1>
+<h1 class="text-3xl font-black text-slate-900 mb-6 border-none">Executive Summary</h1>
 </div>
-<div class="space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed text-lg">
+<div class="space-y-6 text-slate-700 leading-relaxed text-lg">
 <p class="font-medium">
                 Our business, <span class="bg-primary/5 text-primary px-1 rounded border border-primary/20">Nexus Retail Solutions</span>, is poised to redefine the inventory management landscape for small-to-medium scale retailers. By leveraging AI-driven predictive analytics, we provide an end-to-end GST compliance and supply chain automation platform.
               </p>
-<h3 class="text-xl font-bold text-slate-900 dark:text-white mt-10">Business Concept</h3>
+<h3 class="text-xl font-bold text-slate-900 mt-10">Business Concept</h3>
 <p>
                 Nexus Retail Solutions addresses the critical gap in real-time tax compliance and stock optimization. Most small business owners spend over 15 hours weekly on manual record-keeping. Our platform automates these tasks, ensuring 100% accuracy in GST filings while reducing operational costs by an average of 22% within the first six months.
               </p>
-<h3 class="text-xl font-bold text-slate-900 dark:text-white mt-8">Financial Overview</h3>
+<h3 class="text-xl font-bold text-slate-900 mt-8">Financial Overview</h3>
 <p>
                 We are seeking a term loan of ₹50,00,000 to scale our engineering team and expand our marketing reach into five additional tier-2 cities. Our current projections indicate a break-even point at month 14, with a projected Year-3 revenue of ₹4.2 Crore.
               </p>
-<div class="my-8 p-6 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-dashed border-slate-300 dark:border-slate-700">
+<div class="my-8 p-6 bg-slate-50 rounded-xl border border-dashed border-slate-300">
 <p class="text-sm italic text-slate-500 text-center">
                   [Interactive Element: AI-Generated Revenue Chart Placeholder]
                 </p>
@@ -98,10 +115,10 @@
 </div>
 </section>
 <!-- Right Sidebar: AI Suggestions -->
-<aside class="w-80 border-l border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex flex-col shrink-0">
-<div class="p-5 border-b border-slate-200 dark:border-slate-800 flex items-center gap-2">
+<aside class="w-80 border-l border-slate-200 bg-white flex flex-col shrink-0">
+<div class="p-5 border-b border-slate-200 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">auto_awesome</span>
-<h3 class="text-sm font-bold text-slate-900 dark:text-slate-100">AI Review Assistant</h3>
+<h3 class="text-sm font-bold text-slate-900">AI Review Assistant</h3>
 </div>
 <div class="flex-1 overflow-y-auto p-4 space-y-4">
 <div class="p-4 rounded-xl bg-primary/5 border border-primary/10">
@@ -109,43 +126,43 @@
 <span class="material-symbols-outlined text-primary text-sm">tips_and_updates</span>
 <p class="text-xs font-bold text-primary uppercase">Content Optimization</p>
 </div>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium mb-3">Make the financial overview section more data-driven by including specific CAGR percentages.</p>
+<p class="text-sm text-slate-700 font-medium mb-3">Make the financial overview section more data-driven by including specific CAGR percentages.</p>
 <button class="w-full py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/90">Apply Suggestion</button>
 </div>
-<div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
 <div class="flex items-center gap-2 mb-2">
 <span class="material-symbols-outlined text-slate-500 text-sm">g_translate</span>
 <p class="text-xs font-bold text-slate-500 uppercase">Tone Check</p>
 </div>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium mb-3">Your "Executive Summary" sounds very professional. Consider adding a brief story-driven hook to increase investor engagement.</p>
-<button class="w-full py-2 bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-bold rounded-lg hover:bg-slate-300 dark:hover:bg-slate-600">See Examples</button>
+<p class="text-sm text-slate-700 font-medium mb-3">Your "Executive Summary" sounds very professional. Consider adding a brief story-driven hook to increase investor engagement.</p>
+<button class="w-full py-2 bg-slate-200 text-slate-700 text-xs font-bold rounded-lg hover:bg-slate-300">See Examples</button>
 </div>
-<div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
 <div class="flex items-center gap-2 mb-2">
 <span class="material-symbols-outlined text-slate-500 text-sm">verified</span>
 <p class="text-xs font-bold text-slate-500 uppercase">Compliance Check</p>
 </div>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium">All GST data points in the document match your recent compliance filings. <strong>Verified.</strong></p>
+<p class="text-sm text-slate-700 font-medium">All GST data points in the document match your recent compliance filings. <strong>Verified.</strong></p>
 </div>
 <!-- Quick Actions -->
-<div class="pt-4 mt-4 border-t border-slate-200 dark:border-slate-800">
+<div class="pt-4 mt-4 border-t border-slate-200">
 <h4 class="text-xs font-bold text-slate-400 uppercase mb-3 px-1">Quick Tools</h4>
 <div class="grid grid-cols-2 gap-2">
-<button class="flex flex-col items-center gap-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary/50 transition-all">
+<button class="flex flex-col items-center gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 hover:border-primary/50 transition-all">
 <span class="material-symbols-outlined text-primary">short_text</span>
-<span class="text-[10px] font-bold text-slate-600 dark:text-slate-400">Summarize</span>
+<span class="text-[10px] font-bold text-slate-600">Summarize</span>
 </button>
-<button class="flex flex-col items-center gap-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-primary/50 transition-all">
+<button class="flex flex-col items-center gap-2 p-3 rounded-xl bg-slate-50 border border-slate-200 hover:border-primary/50 transition-all">
 <span class="material-symbols-outlined text-primary">spellcheck</span>
-<span class="text-[10px] font-bold text-slate-600 dark:text-slate-400">Grammar</span>
+<span class="text-[10px] font-bold text-slate-600">Grammar</span>
 </button>
 </div>
 </div>
 </div>
 <!-- Chat with AI Box -->
-<div class="p-4 bg-slate-50 dark:bg-slate-800/80 border-t border-slate-200 dark:border-slate-800">
+<div class="p-4 bg-slate-50 border-t border-slate-200">
 <div class="relative">
-<input class="w-full h-10 pl-3 pr-10 text-xs rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 focus:ring-1 focus:ring-primary focus:border-primary outline-none text-slate-900 dark:text-slate-100" placeholder="Ask AI to rewrite..." type="text"/>
+<input class="w-full h-10 pl-3 pr-10 text-xs rounded-lg border border-slate-200 bg-white focus:ring-1 focus:ring-primary focus:border-primary outline-none text-slate-900" placeholder="Ask AI to rewrite..." type="text"/>
 <button class="absolute right-2 top-1.5 text-primary">
 <span class="material-symbols-outlined">send</span>
 </button>

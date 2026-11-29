@@ -4,55 +4,70 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Staff Invitation Sent Confirmation</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#13ec13",
-                        "background-light": "#f6f8f6",
-                        "background-dark": "#102210",
-                    },
-                    fontFamily: {
-                        "display": ["Inter", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style>
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Sora', sans-serif;
         }
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark min-h-screen flex items-center justify-center p-4">
+<body class="bg-background-light min-h-screen flex items-center justify-center p-4">
 <!-- Modal Container -->
-<div class="max-w-[560px] w-full bg-white dark:bg-slate-900 rounded-xl shadow-2xl overflow-hidden border border-slate-200 dark:border-slate-800">
+<div class="max-w-[560px] w-full bg-white rounded-xl shadow-2xl overflow-hidden border border-slate-200">
 <!-- Header / Close Button (Visual only) -->
 <div class="flex justify-end p-4">
-<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
+<button class="text-slate-400 hover:text-slate-600">
 <span class="material-symbols-outlined">close</span>
 </button>
 </div>
 <div class="px-8 pb-10 flex flex-col items-center text-center">
 <!-- Success Icon/Illustration -->
 <div class="mb-6 relative">
-<div class="w-24 h-24 bg-primary/20 dark:bg-primary/10 rounded-full flex items-center justify-center">
+<div class="w-24 h-24 bg-primary/20 rounded-full flex items-center justify-center">
 <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-primary/30">
 <span class="material-symbols-outlined text-white text-4xl font-bold">check</span>
 </div>
@@ -64,20 +79,20 @@
 <!-- Content Area -->
 <div class="layout-content-container flex flex-col flex-1 w-full">
 <div class="flex flex-col gap-3 mb-8">
-<h2 class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-bold leading-tight">
+<h2 class="text-slate-900 tracking-tight text-3xl font-bold leading-tight">
                         Invitation Sent to Rajesh Kumar
                     </h2>
-<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal max-w-md mx-auto">
+<p class="text-slate-600 text-base font-normal leading-normal max-w-md mx-auto">
                         The invitation has been successfully sent to their email address for GST compliance access.
                     </p>
 </div>
 <!-- Action Section -->
 <div class="flex flex-col gap-4 w-full">
-<p class="text-slate-500 dark:text-slate-500 text-sm font-medium leading-normal">
+<p class="text-slate-500 text-sm font-medium leading-normal">
                         Want to share manually?
                     </p>
 <div class="flex flex-col sm:flex-row gap-3 justify-center w-full">
-<button class="flex flex-1 min-w-[160px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-12 px-6 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm font-bold leading-normal tracking-wide hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<button class="flex flex-1 min-w-[160px] cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-lg h-12 px-6 bg-slate-100 text-slate-900 text-sm font-bold leading-normal tracking-wide hover:bg-slate-200 transition-colors">
 <span class="material-symbols-outlined text-lg">content_copy</span>
 <span class="truncate">Copy Invite Link</span>
 </button>
@@ -91,17 +106,17 @@
 <div class="mt-10 p-4 w-full">
 <div class="flex flex-col items-start gap-3 rounded-lg border border-primary/20 bg-primary/5 p-5 text-left sm:flex-row sm:items-center">
 <div class="flex-shrink-0">
-<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-slate-900 dark:text-slate-100">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-slate-900">
 <span class="material-symbols-outlined text-xl">lightbulb</span>
 </div>
 </div>
 <div class="flex flex-col gap-1 flex-1">
-<p class="text-slate-900 dark:text-slate-100 text-sm font-bold leading-tight">Quick Tip</p>
-<p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm font-normal leading-normal">
+<p class="text-slate-900 text-sm font-bold leading-tight">Quick Tip</p>
+<p class="text-slate-600 text-xs sm:text-sm font-normal leading-normal">
                                 Your staff member will need to set their 6-digit Safety PIN to log in for the first time.
                             </p>
 </div>
-<a class="text-xs font-bold leading-normal tracking-wide flex items-center gap-1 text-slate-900 dark:text-slate-100 hover:underline whitespace-nowrap" href="#">
+<a class="text-xs font-bold leading-normal tracking-wide flex items-center gap-1 text-slate-900 hover:underline whitespace-nowrap" href="#">
                             Learn more
                             <span class="material-symbols-outlined text-base">arrow_forward</span>
 </a>
@@ -110,7 +125,7 @@
 </div>
 </div>
 <!-- Bottom Banner/Status -->
-<div class="bg-slate-50 dark:bg-slate-800/50 px-8 py-3 flex justify-center items-center gap-2 border-t border-slate-100 dark:border-slate-800">
+<div class="bg-slate-50 px-8 py-3 flex justify-center items-center gap-2 border-t border-slate-100">
 <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
 <span class="text-[10px] uppercase tracking-widest text-slate-400 font-bold">Secure GST Automation Platform</span>
 </div>

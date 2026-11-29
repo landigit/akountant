@@ -1,34 +1,71 @@
 <!DOCTYPE html>
 
-<html class="" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>AI Expense Control Dashboard</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#163e9c", "background-light": "#f6f6f8", "background-dark": "#111621"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}}}};</script>
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
+        }
+      }
+    }
+  };
+</script>
 <style>
-        body { font-family: 'Inter', sans-serif; }
+        body { font-family: 'Sora', sans-serif; }
         .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light text-slate-900 min-h-screen">
 <!-- Top Navigation Bar -->
 <main class="max-w-[1600px] mx-auto p-6">
 <!-- Dashboard Header -->
 <div class="flex flex-col mb-8">
-<h1 class="text-3xl font-black text-slate-900 dark:text-slate-100 tracking-tight">Financial Health Overview</h1>
-<p class="text-slate-500 dark:text-slate-400 text-base">Real-time liquidity and automated cost-saving insights for your business.</p>
+<h1 class="text-3xl font-black text-slate-900 tracking-tight">Financial Health Overview</h1>
+<p class="text-slate-500 text-base">Real-time liquidity and automated cost-saving insights for your business.</p>
 </div>
 <!-- Main Grid Layout -->
 <div class="grid grid-cols-12 gap-6">
 <!-- Left Panel: Anomalies Detected -->
 <aside class="col-span-12 lg:col-span-3 flex flex-col gap-6">
-<div class="bg-white dark:bg-slate-900 rounded-xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
 <div class="flex items-center justify-between mb-5">
-<h2 class="text-lg font-bold text-slate-900 dark:text-slate-100 flex items-center gap-2">
+<h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-amber-500">warning</span>
                             Anomalies
                         </h2>
@@ -36,38 +73,38 @@
 </div>
 <div class="space-y-4">
 <!-- Anomaly Item -->
-<div class="group p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 hover:border-primary/50 transition-all cursor-pointer">
+<div class="group p-3 rounded-lg bg-slate-50 border border-slate-100 hover:border-primary/50 transition-all cursor-pointer">
 <div class="flex items-start gap-3">
 <div class="bg-red-500/10 text-red-500 p-2 rounded-lg">
 <span class="material-symbols-outlined">bolt</span>
 </div>
 <div class="flex-1">
-<p class="text-sm font-bold text-slate-900 dark:text-slate-100">High Electricity Usage</p>
-<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">24% spike vs. last month trend detected in Main Office.</p>
+<p class="text-sm font-bold text-slate-900">High Electricity Usage</p>
+<p class="text-xs text-slate-500 mt-1">24% spike vs. last month trend detected in Main Office.</p>
 </div>
 </div>
 </div>
 <!-- Anomaly Item -->
-<div class="group p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 hover:border-primary/50 transition-all cursor-pointer">
+<div class="group p-3 rounded-lg bg-slate-50 border border-slate-100 hover:border-primary/50 transition-all cursor-pointer">
 <div class="flex items-start gap-3">
 <div class="bg-amber-500/10 text-amber-500 p-2 rounded-lg">
 <span class="material-symbols-outlined">fertile</span>
 </div>
 <div class="flex-1">
-<p class="text-sm font-bold text-slate-900 dark:text-slate-100">Redundant Subscriptions</p>
-<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Both 'Zoom' and 'Webex' detected with active licenses.</p>
+<p class="text-sm font-bold text-slate-900">Redundant Subscriptions</p>
+<p class="text-xs text-slate-500 mt-1">Both 'Zoom' and 'Webex' detected with active licenses.</p>
 </div>
 </div>
 </div>
 <!-- Anomaly Item -->
-<div class="group p-3 rounded-lg bg-slate-50 dark:bg-slate-800/50 border border-slate-100 dark:border-slate-800 hover:border-primary/50 transition-all cursor-pointer">
+<div class="group p-3 rounded-lg bg-slate-50 border border-slate-100 hover:border-primary/50 transition-all cursor-pointer">
 <div class="flex items-start gap-3">
 <div class="bg-blue-500/10 text-blue-500 p-2 rounded-lg">
 <span class="material-symbols-outlined">payments</span>
 </div>
 <div class="flex-1">
-<p class="text-sm font-bold text-slate-900 dark:text-slate-100">Late Fee Risk</p>
-<p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Vendor 'CloudScale' invoice due in 24h. No payment scheduled.</p>
+<p class="text-sm font-bold text-slate-900">Late Fee Risk</p>
+<p class="text-xs text-slate-500 mt-1">Vendor 'CloudScale' invoice due in 24h. No payment scheduled.</p>
 </div>
 </div>
 </div>
@@ -88,15 +125,15 @@
 </aside>
 <!-- Center Panel: Expense Variance -->
 <section class="col-span-12 lg:col-span-6 flex flex-col gap-6">
-<div class="bg-white dark:bg-slate-900 rounded-xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm flex-1">
+<div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm flex-1">
 <div class="flex items-center justify-between mb-8">
 <div>
-<h2 class="text-lg font-bold text-slate-900 dark:text-slate-100">Expense Variance</h2>
-<p class="text-sm text-slate-500 dark:text-slate-400">Comparing Current vs. Previous Month</p>
+<h2 class="text-lg font-bold text-slate-900">Expense Variance</h2>
+<p class="text-sm text-slate-500">Comparing Current vs. Previous Month</p>
 </div>
 <div class="flex items-center gap-3">
 <div class="flex items-center gap-2 text-xs font-medium">
-<span class="size-2 rounded-full bg-slate-300 dark:bg-slate-700"></span> Last Month
+<span class="size-2 rounded-full bg-slate-300"></span> Last Month
                             </div>
 <div class="flex items-center gap-2 text-xs font-medium">
 <span class="size-2 rounded-full bg-primary"></span> This Month
@@ -112,7 +149,7 @@
 <span class="text-red-500">+15%</span>
 </div>
 <div class="relative h-12 w-full flex items-end gap-1">
-<div class="h-[60%] w-12 bg-slate-200 dark:bg-slate-800 rounded-t" title="Last Month"></div>
+<div class="h-[60%] w-12 bg-slate-200 rounded-t" title="Last Month"></div>
 <div class="h-[85%] w-12 bg-primary rounded-t" title="This Month"></div>
 <div class="absolute right-0 bottom-0 text-slate-400 text-xs">Target: $4,500</div>
 </div>
@@ -124,7 +161,7 @@
 <span class="text-emerald-500">-8%</span>
 </div>
 <div class="relative h-12 w-full flex items-end gap-1">
-<div class="h-[90%] w-12 bg-slate-200 dark:bg-slate-800 rounded-t" title="Last Month"></div>
+<div class="h-[90%] w-12 bg-slate-200 rounded-t" title="Last Month"></div>
 <div class="h-[75%] w-12 bg-primary rounded-t" title="This Month"></div>
 <div class="absolute right-0 bottom-0 text-slate-400 text-xs">Target: $12,000</div>
 </div>
@@ -136,7 +173,7 @@
 <span class="text-slate-400">0%</span>
 </div>
 <div class="relative h-12 w-full flex items-end gap-1">
-<div class="h-[65%] w-12 bg-slate-200 dark:bg-slate-800 rounded-t" title="Last Month"></div>
+<div class="h-[65%] w-12 bg-slate-200 rounded-t" title="Last Month"></div>
 <div class="h-[65%] w-12 bg-primary rounded-t" title="This Month"></div>
 <div class="absolute right-0 bottom-0 text-slate-400 text-xs">Target: $2,100</div>
 </div>
@@ -148,7 +185,7 @@
 <span class="text-red-500">+24%</span>
 </div>
 <div class="relative h-12 w-full flex items-end gap-1">
-<div class="h-[40%] w-12 bg-slate-200 dark:bg-slate-800 rounded-t" title="Last Month"></div>
+<div class="h-[40%] w-12 bg-slate-200 rounded-t" title="Last Month"></div>
 <div class="h-[64%] w-12 bg-primary rounded-t" title="This Month"></div>
 <div class="absolute right-0 bottom-0 text-slate-400 text-xs">Target: $800</div>
 </div>
@@ -158,69 +195,69 @@
 </section>
 <!-- Right Panel: AI Recommendations -->
 <aside class="col-span-12 lg:col-span-3 flex flex-col gap-6">
-<div class="bg-white dark:bg-slate-900 rounded-xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm">
-<h2 class="text-lg font-bold text-slate-900 dark:text-slate-100 flex items-center gap-2 mb-5">
+<div class="bg-white rounded-xl p-5 border border-slate-200 shadow-sm">
+<h2 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-5">
 <span class="material-symbols-outlined text-primary">psychology</span>
                         AI Recommendations
                     </h2>
 <div class="space-y-4">
 <!-- Recommendation Card 1 -->
-<div class="p-4 rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/30">
+<div class="p-4 rounded-xl border border-slate-100 bg-slate-50">
 <div class="flex items-center gap-2 mb-3">
 <div class="size-8 rounded-full bg-emerald-500/10 text-emerald-500 flex items-center justify-center">
 <span class="material-symbols-outlined text-sm">trending_down</span>
 </div>
-<span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider">Save $450/mo</span>
+<span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">Save $450/mo</span>
 </div>
-<h3 class="text-sm font-bold text-slate-900 dark:text-slate-100 mb-2">Switch to Vendor Y</h3>
-<p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-4">
+<h3 class="text-sm font-bold text-slate-900 mb-2">Switch to Vendor Y</h3>
+<p class="text-xs text-slate-500 leading-relaxed mb-4">
                                 Our AI analyzed 15 alternative cloud storage providers. Vendor Y offers the same capacity at 30% lower cost.
                             </p>
 <div class="flex flex-col gap-2">
 <button class="w-full py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/90 transition-colors">Apply Change</button>
-<button class="w-full py-2 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Analyze Impact</button>
+<button class="w-full py-2 bg-slate-100 text-slate-700 text-xs font-bold rounded-lg hover:bg-slate-200 transition-colors">Analyze Impact</button>
 </div>
 </div>
 <!-- Recommendation Card 2 -->
-<div class="p-4 rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/30">
+<div class="p-4 rounded-xl border border-slate-100 bg-slate-50">
 <div class="flex items-center gap-2 mb-3">
 <div class="size-8 rounded-full bg-primary/10 text-primary flex items-center justify-center">
 <span class="material-symbols-outlined text-sm">schedule</span>
 </div>
 <span class="text-xs font-bold text-primary uppercase tracking-wider">Optimization</span>
 </div>
-<h3 class="text-sm font-bold text-slate-900 dark:text-slate-100 mb-2">Consolidate SaaS</h3>
-<p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-4">
+<h3 class="text-sm font-bold text-slate-900 mb-2">Consolidate SaaS</h3>
+<p class="text-xs text-slate-500 leading-relaxed mb-4">
                                 Merging 3 separate Trello instances into a single Enterprise plan will save administrative overhead.
                             </p>
 <div class="flex flex-col gap-2">
 <button class="w-full py-2 bg-primary text-white text-xs font-bold rounded-lg hover:bg-primary/90 transition-colors">Apply Change</button>
-<button class="w-full py-2 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-bold rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">Analyze Impact</button>
+<button class="w-full py-2 bg-slate-100 text-slate-700 text-xs font-bold rounded-lg hover:bg-slate-200 transition-colors">Analyze Impact</button>
 </div>
 </div>
 </div>
 </div>
 <!-- AI Trust Score -->
-<div class="bg-slate-50 dark:bg-slate-900 rounded-xl p-5 border border-slate-200 dark:border-slate-800">
+<div class="bg-slate-50 rounded-xl p-5 border border-slate-200">
 <div class="flex items-center justify-between mb-3">
 <span class="text-xs font-semibold text-slate-500 uppercase">AI Trust Score</span>
 <span class="text-xs font-bold text-primary">98%</span>
 </div>
-<div class="h-1.5 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-1.5 w-full bg-slate-200 rounded-full overflow-hidden">
 <div class="h-full bg-primary rounded-full" style="width: 98%"></div>
 </div>
 </div>
 </aside>
 </div>
 <!-- Recent Transactions Table Section -->
-<div class="mt-8 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
-<div class="p-6 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center">
-<h2 class="text-lg font-bold text-slate-900 dark:text-slate-100">Critical Alerts for Review</h2>
+<div class="mt-8 bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+<div class="p-6 border-b border-slate-200 flex justify-between items-center">
+<h2 class="text-lg font-bold text-slate-900">Critical Alerts for Review</h2>
 <button class="text-sm text-primary font-bold hover:underline">View All Transactions</button>
 </div>
 <div class="overflow-x-auto">
 <table class="w-full text-left">
-<thead class="bg-slate-50 dark:bg-slate-800/50 text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">
+<thead class="bg-slate-50 text-slate-500 text-xs font-bold uppercase tracking-wider">
 <tr>
 <th class="px-6 py-4">Transaction Details</th>
 <th class="px-6 py-4">Category</th>
@@ -230,11 +267,11 @@
 <th class="px-6 py-4 text-right">Actions</th>
 </tr>
 </thead>
-<tbody class="divide-y divide-slate-100 dark:divide-slate-800 text-sm">
+<tbody class="divide-y divide-slate-100 text-sm">
 <tr>
 <td class="px-6 py-4">
 <div class="flex items-center gap-3">
-<div class="size-8 rounded bg-slate-100 dark:bg-slate-800 flex items-center justify-center font-bold text-slate-400">AWS</div>
+<div class="size-8 rounded bg-slate-100 flex items-center justify-center font-bold text-slate-400">AWS</div>
 <span class="font-medium">Amazon Web Services</span>
 </div>
 </td>
@@ -253,7 +290,7 @@
 <tr>
 <td class="px-6 py-4">
 <div class="flex items-center gap-3">
-<div class="size-8 rounded bg-slate-100 dark:bg-slate-800 flex items-center justify-center font-bold text-slate-400">ST</div>
+<div class="size-8 rounded bg-slate-100 flex items-center justify-center font-bold text-slate-400">ST</div>
 <span class="font-medium">Starlink Internet</span>
 </div>
 </td>

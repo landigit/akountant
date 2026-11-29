@@ -1,20 +1,57 @@
 <!DOCTYPE html>
 
-<html class="" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>AI Expense Control - Expense Leakage &amp; AI Insights</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#163e9c", "background-light": "#f6f6f8", "background-dark": "#111621"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}}}};</script>
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
+        }
+      }
+    }
+  };
+</script>
 <style>
-        body { font-family: 'Inter', sans-serif; }
+        body { font-family: 'Sora', sans-serif; }
         .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<body class="bg-background-light text-slate-900 font-display">
 <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <!-- Top Navigation Bar -->
@@ -29,66 +66,66 @@
 <span class="material-symbols-outlined">flare</span>
 <span class="text-sm font-bold tracking-widest uppercase">Smart Monitoring</span>
 </div>
-<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-black leading-tight tracking-[-0.033em]">Expense Leakage &amp; AI Insights</h1>
-<p class="text-slate-500 dark:text-slate-400 text-lg">Real-time anomalies and cost-saving recommendations detected by your AI assistant.</p>
+<h1 class="text-slate-900 text-3xl font-black leading-tight tracking-[-0.033em]">Expense Leakage &amp; AI Insights</h1>
+<p class="text-slate-500 text-lg">Real-time anomalies and cost-saving recommendations detected by your AI assistant.</p>
 </div>
 <!-- Alerts Section -->
 <div class="grid grid-cols-2 gap-6">
 <!-- High Utility Alert -->
-<div class="flex flex-col gap-4 p-6 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm relative overflow-hidden group">
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-white border border-slate-200 shadow-sm relative overflow-hidden group">
 <div class="absolute top-0 right-0 p-3">
-<span class="bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-400 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Priority</span>
+<span class="bg-amber-100 text-amber-700 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Priority</span>
 </div>
 <div class="flex items-start gap-4">
-<div class="size-12 rounded-lg bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center text-amber-600 dark:text-amber-500 shrink-0">
+<div class="size-12 rounded-lg bg-amber-100 flex items-center justify-center text-amber-600 shrink-0">
 <span class="material-symbols-outlined text-2xl">warning</span>
 </div>
 <div class="flex flex-col gap-1">
-<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">⚠️ High Utility Alert</h3>
-<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Electricity usage is up <span class="text-red-500 font-bold">30%</span> compared to last month. Unusual activity detected in Warehouse B after hours.</p>
+<h3 class="text-slate-900 text-lg font-bold">⚠️ High Utility Alert</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Electricity usage is up <span class="text-red-500 font-bold">30%</span> compared to last month. Unusual activity detected in Warehouse B after hours.</p>
 </div>
 </div>
-<div class="flex items-center justify-between mt-2 pt-4 border-t border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between mt-2 pt-4 border-t border-slate-100">
 <span class="text-slate-400 text-[11px] font-medium italic">Detected 2h ago</span>
 <div class="flex gap-2">
-<button class="px-3 py-1.5 text-xs font-bold text-slate-500 dark:text-slate-400 hover:text-primary">Dismiss</button>
+<button class="px-3 py-1.5 text-xs font-bold text-slate-500 hover:text-primary">Dismiss</button>
 <button class="px-4 py-1.5 text-xs font-bold bg-primary text-white rounded-lg">Investigate</button>
 </div>
 </div>
 </div>
 <!-- Savings Tip -->
-<div class="flex flex-col gap-4 p-6 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm relative overflow-hidden">
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-white border border-slate-200 shadow-sm relative overflow-hidden">
 <div class="absolute top-0 right-0 p-3">
-<span class="bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-400 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Savings</span>
+<span class="bg-emerald-100 text-emerald-700 text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Savings</span>
 </div>
 <div class="flex items-start gap-4">
-<div class="size-12 rounded-lg bg-emerald-100 dark:bg-emerald-900/30 flex items-center justify-center text-emerald-600 dark:text-emerald-500 shrink-0">
+<div class="size-12 rounded-lg bg-emerald-100 flex items-center justify-center text-emerald-600 shrink-0">
 <span class="material-symbols-outlined text-2xl">lightbulb</span>
 </div>
 <div class="flex flex-col gap-1">
-<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">💡 Savings Tip</h3>
-<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">Switch to <span class="font-bold text-slate-900 dark:text-white">Vendor X</span> for office supplies to reduce costs by 10%. Predicted annual savings: <span class="text-emerald-500 font-bold">$1,200</span>.</p>
+<h3 class="text-slate-900 text-lg font-bold">💡 Savings Tip</h3>
+<p class="text-slate-600 text-sm leading-relaxed">Switch to <span class="font-bold text-slate-900">Vendor X</span> for office supplies to reduce costs by 10%. Predicted annual savings: <span class="text-emerald-500 font-bold">$1,200</span>.</p>
 </div>
 </div>
-<div class="flex items-center justify-between mt-2 pt-4 border-t border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-between mt-2 pt-4 border-t border-slate-100">
 <span class="text-slate-400 text-[11px] font-medium italic">Available now</span>
 <div class="flex gap-2">
-<button class="px-3 py-1.5 text-xs font-bold text-slate-500 dark:text-slate-400 hover:text-primary">Not interested</button>
+<button class="px-3 py-1.5 text-xs font-bold text-slate-500 hover:text-primary">Not interested</button>
 <button class="px-4 py-1.5 text-xs font-bold bg-primary text-white rounded-lg">Review Vendor</button>
 </div>
 </div>
 </div>
 </div>
 <!-- Budget vs Actual Chart Section -->
-<div class="flex flex-col gap-6 p-8 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex flex-col gap-6 p-8 rounded-xl bg-white border border-slate-200 shadow-sm">
 <div class="flex items-center justify-between">
 <div class="flex flex-col gap-1">
-<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold">Budget vs. Actual Variance</h3>
-<p class="text-slate-500 dark:text-slate-400 text-sm">Monthly expenditure tracking by department</p>
+<h3 class="text-slate-900 text-xl font-bold">Budget vs. Actual Variance</h3>
+<p class="text-slate-500 text-sm">Monthly expenditure tracking by department</p>
 </div>
 <div class="flex gap-2">
 <div class="flex items-center gap-2">
-<div class="size-3 rounded-full bg-slate-300 dark:bg-slate-600"></div>
+<div class="size-3 rounded-full bg-slate-300"></div>
 <span class="text-xs text-slate-500">Budget</span>
 </div>
 <div class="flex items-center gap-2">
@@ -105,9 +142,9 @@
 <span>Marketing</span>
 <span>$12,400 / $10,000</span>
 </div>
-<div class="relative w-full h-8 bg-slate-100 dark:bg-slate-700 rounded-lg overflow-hidden flex">
+<div class="relative w-full h-8 bg-slate-100 rounded-lg overflow-hidden flex">
 <div class="h-full bg-red-500 rounded-l-lg" style="width: 100%"></div>
-<div class="absolute inset-0 border-r-4 border-slate-900/20 dark:border-white/20" style="left: 80%"></div>
+<div class="absolute inset-0 border-r-4 border-slate-900/20" style="left: 80%"></div>
 </div>
 <p class="text-[10px] text-red-500 font-bold uppercase">Overspending by 24%</p>
 </div>
@@ -117,9 +154,9 @@
 <span>Operations</span>
 <span>$8,200 / $9,500</span>
 </div>
-<div class="relative w-full h-8 bg-slate-100 dark:bg-slate-700 rounded-lg overflow-hidden flex">
+<div class="relative w-full h-8 bg-slate-100 rounded-lg overflow-hidden flex">
 <div class="h-full bg-primary rounded-l-lg" style="width: 86%"></div>
-<div class="absolute inset-0 border-r-4 border-slate-900/20 dark:border-white/20" style="left: 100%"></div>
+<div class="absolute inset-0 border-r-4 border-slate-900/20" style="left: 100%"></div>
 </div>
 <p class="text-[10px] text-emerald-500 font-bold uppercase">Under budget by 14%</p>
 </div>
@@ -129,16 +166,16 @@
 <span>IT Services</span>
 <span>$5,100 / $4,500</span>
 </div>
-<div class="relative w-full h-8 bg-slate-100 dark:bg-slate-700 rounded-lg overflow-hidden flex">
+<div class="relative w-full h-8 bg-slate-100 rounded-lg overflow-hidden flex">
 <div class="h-full bg-red-500 rounded-l-lg" style="width: 100%"></div>
-<div class="absolute inset-0 border-r-4 border-slate-900/20 dark:border-white/20" style="left: 88%"></div>
+<div class="absolute inset-0 border-r-4 border-slate-900/20" style="left: 88%"></div>
 </div>
 <p class="text-[10px] text-red-500 font-bold uppercase">Overspending by 13%</p>
 </div>
 </div>
 </div>
 <!-- Chat Interface Concept -->
-<div class="flex flex-col gap-4 p-6 rounded-xl bg-slate-100 dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800">
+<div class="flex flex-col gap-4 p-6 rounded-xl bg-slate-100 border border-slate-200">
 <div class="flex items-center gap-3">
 <div class="size-8 rounded-full bg-primary flex items-center justify-center text-white">
 <span class="material-symbols-outlined text-sm">smart_toy</span>
@@ -146,9 +183,9 @@
 <p class="text-sm font-semibold">Do you want me to pause non-essential marketing spend for this month?</p>
 </div>
 <div class="flex gap-3 pl-11">
-<button class="px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium hover:bg-primary/5 hover:border-primary transition-all">Yes, apply restriction</button>
-<button class="px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium hover:bg-primary/5 hover:border-primary transition-all">Tell me more about the leakage</button>
-<button class="px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-medium hover:bg-primary/5 hover:border-primary transition-all">Remind me tomorrow</button>
+<button class="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium hover:bg-primary/5 hover:border-primary transition-all">Yes, apply restriction</button>
+<button class="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium hover:bg-primary/5 hover:border-primary transition-all">Tell me more about the leakage</button>
+<button class="px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium hover:bg-primary/5 hover:border-primary transition-all">Remind me tomorrow</button>
 </div>
 </div>
 </div>

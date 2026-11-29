@@ -1,33 +1,53 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Partial Payment Tracker</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#163e9c",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<body class="bg-background-light font-display text-slate-900">
 <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <!-- Top Navigation Bar -->
@@ -35,20 +55,20 @@
 <div class="layout-content-container flex flex-col max-w-[1024px] flex-1 px-4">
 <!-- Breadcrumbs -->
 <div class="flex flex-wrap gap-2 mb-6">
-<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:underline" href="#">Home</a>
+<a class="text-slate-500 text-sm font-medium hover:underline" href="#">Home</a>
 <span class="text-slate-400 text-sm font-medium">/</span>
-<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:underline" href="#">Invoices</a>
+<a class="text-slate-500 text-sm font-medium hover:underline" href="#">Invoices</a>
 <span class="text-slate-400 text-sm font-medium">/</span>
-<span class="text-slate-900 dark:text-slate-100 text-sm font-bold">INV-2023-001</span>
+<span class="text-slate-900 text-sm font-bold">INV-2023-001</span>
 </div>
 <!-- Header Section -->
 <div class="flex flex-wrap justify-between items-end gap-3 mb-8">
 <div class="flex min-w-72 flex-col gap-2">
-<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-black leading-tight tracking-tight">Partial Payment Tracker</h1>
-<p class="text-slate-500 dark:text-slate-400 text-lg">Invoice #INV-2023-001 — <span class="font-semibold text-slate-700 dark:text-slate-200">ABC Enterprises</span></p>
+<h1 class="text-slate-900 text-4xl font-black leading-tight tracking-tight">Partial Payment Tracker</h1>
+<p class="text-slate-500 text-lg">Invoice #INV-2023-001 — <span class="font-semibold text-slate-700">ABC Enterprises</span></p>
 </div>
 <div class="flex gap-3">
-<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-11 px-5 bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm font-bold">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-11 px-5 bg-slate-200 text-slate-900 text-sm font-bold">
 <span class="material-symbols-outlined mr-2">download</span>
                             Download PDF
                         </button>
@@ -60,22 +80,22 @@
 </div>
 <!-- Metrics & Progress Section -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-<div class="flex flex-col gap-4 rounded-xl p-8 border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm">
+<div class="flex flex-col gap-4 rounded-xl p-8 border border-slate-200 bg-white shadow-sm">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined text-slate-400">receipt_long</span>
-<p class="text-slate-500 dark:text-slate-400 text-base font-medium">Total Invoice Value</p>
+<p class="text-slate-500 text-base font-medium">Total Invoice Value</p>
 </div>
-<p class="text-slate-900 dark:text-slate-100 text-3xl font-black leading-tight">₹50,000</p>
-<div class="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full">
+<p class="text-slate-900 text-3xl font-black leading-tight">₹50,000</p>
+<div class="h-1.5 w-full bg-slate-100 rounded-full">
 <div class="h-1.5 bg-slate-400 rounded-full" style="width: 100%;"></div>
 </div>
 </div>
 <!-- Progress Ring Representation -->
-<div class="flex flex-col items-center justify-center gap-2 rounded-xl p-8 border border-primary/30 bg-primary/5 dark:bg-primary/10 shadow-sm relative overflow-hidden">
+<div class="flex flex-col items-center justify-center gap-2 rounded-xl p-8 border border-primary/30 bg-primary/5 shadow-sm relative overflow-hidden">
 <div class="relative flex items-center justify-center h-32 w-32">
 <!-- Circular Progress -->
 <svg class="h-32 w-32 transform -rotate-90">
-<circle class="text-slate-200 dark:text-slate-800" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-slate-200" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-width="8"></circle>
 <circle class="text-primary" cx="64" cy="64" fill="transparent" r="58" stroke="currentColor" stroke-dasharray="364.4" stroke-dashoffset="145.76" stroke-width="10"></circle>
 </svg>
 <div class="absolute inset-0 flex flex-col items-center justify-center">
@@ -84,17 +104,17 @@
 </div>
 </div>
 <div class="text-center mt-2">
-<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold">₹30,000</p>
-<p class="text-slate-500 dark:text-slate-400 text-sm">Collected so far</p>
+<p class="text-slate-900 text-2xl font-bold">₹30,000</p>
+<p class="text-slate-500 text-sm">Collected so far</p>
 </div>
 </div>
-<div class="flex flex-col gap-4 rounded-xl p-8 border-2 border-red-500/20 bg-red-50 dark:bg-red-900/10 shadow-sm">
+<div class="flex flex-col gap-4 rounded-xl p-8 border-2 border-red-500/20 bg-red-50 shadow-sm">
 <div class="flex items-center gap-3 text-red-600">
 <span class="material-symbols-outlined">pending_actions</span>
-<p class="text-red-600 dark:text-red-400 text-base font-bold">Balance Due</p>
+<p class="text-red-600 text-base font-bold">Balance Due</p>
 </div>
-<p class="text-red-600 dark:text-red-400 text-3xl font-black leading-tight">₹20,000</p>
-<div class="h-1.5 w-full bg-red-200 dark:bg-red-900/30 rounded-full">
+<p class="text-red-600 text-3xl font-black leading-tight">₹20,000</p>
+<div class="h-1.5 w-full bg-red-200 rounded-full">
 <div class="h-1.5 bg-red-600 rounded-full" style="width: 40%;"></div>
 </div>
 <p class="text-red-600/70 text-sm font-medium italic">40% Payment Pending</p>
@@ -105,21 +125,21 @@
 <!-- Payment History Timeline -->
 <div class="flex flex-col gap-6">
 <div class="flex items-center justify-between">
-<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold">Payment History</h3>
-<span class="text-xs font-bold px-2 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-500">2 Transactions</span>
+<h3 class="text-slate-900 text-xl font-bold">Payment History</h3>
+<span class="text-xs font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">2 Transactions</span>
 </div>
-<div class="relative space-y-8 before:absolute before:inset-0 before:ml-5 before:h-full before:w-0.5 before:-translate-x-px before:bg-slate-200 dark:before:bg-slate-800">
+<div class="relative space-y-8 before:absolute before:inset-0 before:ml-5 before:h-full before:w-0.5 before:-translate-x-px before:bg-slate-200">
 <!-- Entry 1 -->
 <div class="relative flex items-center justify-between pl-12 group">
-<div class="absolute left-0 flex h-10 w-10 items-center justify-center rounded-full border-4 border-background-light dark:border-background-dark bg-primary text-white">
+<div class="absolute left-0 flex h-10 w-10 items-center justify-center rounded-full border-4 border-background-light bg-primary text-white">
 <span class="material-symbols-outlined text-sm">check</span>
 </div>
-<div class="flex-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm hover:border-primary transition-colors">
+<div class="flex-1 rounded-lg border border-slate-200 bg-white p-4 shadow-sm hover:border-primary transition-colors">
 <div class="flex justify-between items-start mb-1">
-<p class="text-slate-900 dark:text-slate-100 font-bold text-base">₹15,000</p>
+<p class="text-slate-900 font-bold text-base">₹15,000</p>
 <span class="text-slate-400 text-xs font-medium uppercase tracking-wider">15 Oct, 2023</span>
 </div>
-<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-2 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-base">payments</span>
 <span>Cash Payment</span>
 </div>
@@ -127,15 +147,15 @@
 </div>
 <!-- Entry 2 -->
 <div class="relative flex items-center justify-between pl-12 group">
-<div class="absolute left-0 flex h-10 w-10 items-center justify-center rounded-full border-4 border-background-light dark:border-background-dark bg-primary text-white">
+<div class="absolute left-0 flex h-10 w-10 items-center justify-center rounded-full border-4 border-background-light bg-primary text-white">
 <span class="material-symbols-outlined text-sm">check</span>
 </div>
-<div class="flex-1 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 shadow-sm hover:border-primary transition-colors">
+<div class="flex-1 rounded-lg border border-slate-200 bg-white p-4 shadow-sm hover:border-primary transition-colors">
 <div class="flex justify-between items-start mb-1">
-<p class="text-slate-900 dark:text-slate-100 font-bold text-base">₹15,000</p>
+<p class="text-slate-900 font-bold text-base">₹15,000</p>
 <span class="text-slate-400 text-xs font-medium uppercase tracking-wider">10 Oct, 2023</span>
 </div>
-<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-2 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-base">qr_code_2</span>
 <span>via UPI Integration</span>
 </div>
@@ -144,28 +164,28 @@
 </div>
 </div>
 <!-- Record New Payment Form -->
-<div class="flex flex-col gap-6 rounded-xl border border-primary/20 bg-white dark:bg-slate-900 p-8 shadow-xl">
+<div class="flex flex-col gap-6 rounded-xl border border-primary/20 bg-white p-8 shadow-xl">
 <div class="flex flex-col gap-1">
-<h3 class="text-slate-900 dark:text-slate-100 text-xl font-black">Record New Payment</h3>
-<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">Enter the payment details manually to update the balance.</p>
+<h3 class="text-slate-900 text-xl font-black">Record New Payment</h3>
+<p class="text-slate-500 text-sm leading-relaxed">Enter the payment details manually to update the balance.</p>
 </div>
 <form class="flex flex-col gap-5">
 <div class="flex flex-col gap-2">
-<label class="text-slate-700 dark:text-slate-300 text-sm font-bold uppercase tracking-wider">Amount Received (₹)</label>
+<label class="text-slate-700 text-sm font-bold uppercase tracking-wider">Amount Received (₹)</label>
 <div class="relative">
 <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400 font-bold">₹</div>
-<input class="w-full pl-8 py-3 rounded-lg bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 focus:border-primary focus:ring-1 focus:ring-primary text-slate-900 dark:text-slate-100 font-bold text-lg" placeholder="0.00" type="number"/>
+<input class="w-full pl-8 py-3 rounded-lg bg-slate-50 border-slate-200 focus:border-primary focus:ring-1 focus:ring-primary text-slate-900 font-bold text-lg" placeholder="0.00" type="number"/>
 </div>
 <p class="text-[10px] text-slate-400">Max permissible: ₹20,000</p>
 </div>
 <div class="grid grid-cols-2 gap-4">
 <div class="flex flex-col gap-2">
-<label class="text-slate-700 dark:text-slate-300 text-sm font-bold uppercase tracking-wider">Date</label>
-<input class="w-full px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 focus:border-primary focus:ring-1 focus:ring-primary text-slate-900 dark:text-slate-100" type="date"/>
+<label class="text-slate-700 text-sm font-bold uppercase tracking-wider">Date</label>
+<input class="w-full px-4 py-3 rounded-lg bg-slate-50 border-slate-200 focus:border-primary focus:ring-1 focus:ring-primary text-slate-900" type="date"/>
 </div>
 <div class="flex flex-col gap-2">
-<label class="text-slate-700 dark:text-slate-300 text-sm font-bold uppercase tracking-wider">Mode</label>
-<select class="w-full px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 focus:border-primary focus:ring-1 focus:ring-primary text-slate-900 dark:text-slate-100">
+<label class="text-slate-700 text-sm font-bold uppercase tracking-wider">Mode</label>
+<select class="w-full px-4 py-3 rounded-lg bg-slate-50 border-slate-200 focus:border-primary focus:ring-1 focus:ring-primary text-slate-900">
 <option value="upi">UPI</option>
 <option value="cash">Cash</option>
 <option value="bank">Bank Transfer</option>
@@ -174,8 +194,8 @@
 </div>
 </div>
 <div class="flex flex-col gap-2">
-<label class="text-slate-700 dark:text-slate-300 text-sm font-bold uppercase tracking-wider">Reference / Note (Optional)</label>
-<input class="w-full px-4 py-3 rounded-lg bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700 focus:border-primary focus:ring-1 focus:ring-primary text-slate-900 dark:text-slate-100" placeholder="e.g. Transaction ID or Payer name" type="text"/>
+<label class="text-slate-700 text-sm font-bold uppercase tracking-wider">Reference / Note (Optional)</label>
+<input class="w-full px-4 py-3 rounded-lg bg-slate-50 border-slate-200 focus:border-primary focus:ring-1 focus:ring-primary text-slate-900" placeholder="e.g. Transaction ID or Payer name" type="text"/>
 </div>
 <button class="mt-4 flex w-full items-center justify-center rounded-xl bg-primary px-6 py-4 text-white text-base font-black shadow-lg shadow-primary/25 hover:brightness-110 active:scale-[0.98] transition-all" type="submit">
 <span class="material-symbols-outlined mr-3">add_circle</span>
@@ -185,14 +205,14 @@
 </div>
 </div>
 <!-- Integration Footer info -->
-<div class="mt-12 p-6 rounded-xl bg-slate-100 dark:bg-slate-800/50 flex flex-wrap items-center justify-between gap-4">
+<div class="mt-12 p-6 rounded-xl bg-slate-100 flex flex-wrap items-center justify-between gap-4">
 <div class="flex items-center gap-4">
-<div class="p-3 bg-white dark:bg-slate-900 rounded-full shadow-sm">
+<div class="p-3 bg-white rounded-full shadow-sm">
 <span class="material-symbols-outlined text-primary">security</span>
 </div>
 <div>
-<p class="text-slate-900 dark:text-slate-100 font-bold text-sm">Automated Reconciliation Active</p>
-<p class="text-slate-500 dark:text-slate-400 text-xs">UPI payments are automatically recorded and matched via your connected accounts.</p>
+<p class="text-slate-900 font-bold text-sm">Automated Reconciliation Active</p>
+<p class="text-slate-500 text-xs">UPI payments are automatically recorded and matched via your connected accounts.</p>
 </div>
 </div>
 <button class="text-primary font-bold text-sm hover:underline">Manage Integrations</button>

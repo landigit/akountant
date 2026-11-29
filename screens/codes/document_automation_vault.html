@@ -1,43 +1,58 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Document Automation &amp; Vault | GST Automate Pro</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#163e9c",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Inter", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style>
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<body class="bg-background-light font-display text-slate-900 antialiased">
 <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <!-- Top Navigation -->
@@ -49,15 +64,15 @@
 <span class="material-symbols-outlined text-sm">auto_awesome</span>
 <span class="text-xs uppercase tracking-widest">Business Finance</span>
 </div>
-<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-black leading-tight tracking-tight mb-3">Automated Loan Document Vault</h1>
-<p class="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">Your business data is automatically transformed into bank-ready financial dossiers. Always current, always professional.</p>
+<h1 class="text-slate-900 text-4xl font-black leading-tight tracking-tight mb-3">Automated Loan Document Vault</h1>
+<p class="text-slate-600 text-lg leading-relaxed">Your business data is automatically transformed into bank-ready financial dossiers. Always current, always professional.</p>
 </div>
 <div class="flex gap-3">
 <button class="flex items-center gap-2 bg-primary text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-primary/90 transition-all shadow-lg shadow-primary/20">
 <span class="material-symbols-outlined text-xl">description</span>
                         Generate AI Business Plan
                     </button>
-<button class="flex items-center gap-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 px-5 py-2.5 rounded-lg font-semibold hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
+<button class="flex items-center gap-2 bg-white border border-slate-200 text-slate-700 px-5 py-2.5 rounded-lg font-semibold hover:bg-slate-50 transition-all">
 <span class="material-symbols-outlined text-xl">sync</span>
                         Refresh All Data
                     </button>
@@ -66,39 +81,39 @@
 <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
 <!-- Main Content: Document List -->
 <div class="lg:col-span-2 space-y-6">
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
-<div class="px-6 py-5 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center">
+<div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
+<div class="px-6 py-5 border-b border-slate-200 flex justify-between items-center">
 <h2 class="text-xl font-bold flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">fact_check</span>
                                 Bank-Ready Documents
                             </h2>
-<span class="bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400 text-xs font-bold px-2 py-1 rounded">Live Sync Active</span>
+<span class="bg-emerald-100 text-emerald-700 text-xs font-bold px-2 py-1 rounded">Live Sync Active</span>
 </div>
 <div class="overflow-x-auto">
 <table class="w-full text-left">
-<thead class="bg-slate-50 dark:bg-slate-800/50">
+<thead class="bg-slate-50">
 <tr>
 <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Document Name</th>
 <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Status</th>
 <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider text-right">Actions</th>
 </tr>
 </thead>
-<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tbody class="divide-y divide-slate-100">
 <!-- Projected Balance Sheet -->
-<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<tr class="hover:bg-slate-50 transition-colors">
 <td class="px-6 py-5">
 <div class="flex items-center gap-3">
-<div class="p-2 bg-blue-50 dark:bg-blue-900/20 rounded-lg text-primary">
+<div class="p-2 bg-[#FAFAF8] rounded-lg text-primary">
 <span class="material-symbols-outlined">account_balance</span>
 </div>
 <div>
-<p class="font-semibold text-slate-900 dark:text-slate-100">Projected Balance Sheet</p>
+<p class="font-semibold text-slate-900">Projected Balance Sheet</p>
 <p class="text-xs text-slate-500">Updated 2 mins ago • FY 2024-25</p>
 </div>
 </div>
 </td>
 <td class="px-6 py-5">
-<span class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400">
+<span class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-700">
 <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Ready
                                             </span>
 </td>
@@ -114,20 +129,20 @@
 </td>
 </tr>
 <!-- P&L Statement -->
-<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<tr class="hover:bg-slate-50 transition-colors">
 <td class="px-6 py-5">
 <div class="flex items-center gap-3">
-<div class="p-2 bg-purple-50 dark:bg-purple-900/20 rounded-lg text-purple-600">
+<div class="p-2 bg-purple-50 rounded-lg text-purple-600">
 <span class="material-symbols-outlined">query_stats</span>
 </div>
 <div>
-<p class="font-semibold text-slate-900 dark:text-slate-100">P&amp;L Statement</p>
+<p class="font-semibold text-slate-900">P&amp;L Statement</p>
 <p class="text-xs text-slate-500">Updated 5 mins ago • Q3 Summary</p>
 </div>
 </div>
 </td>
 <td class="px-6 py-5">
-<span class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400">
+<span class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-700">
 <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Ready
                                             </span>
 </td>
@@ -143,20 +158,20 @@
 </td>
 </tr>
 <!-- GSTR Summary -->
-<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<tr class="hover:bg-slate-50 transition-colors">
 <td class="px-6 py-5">
 <div class="flex items-center gap-3">
-<div class="p-2 bg-orange-50 dark:bg-orange-900/20 rounded-lg text-orange-600">
+<div class="p-2 bg-orange-50 rounded-lg text-orange-600">
 <span class="material-symbols-outlined">receipt_long</span>
 </div>
 <div>
-<p class="font-semibold text-slate-900 dark:text-slate-100">GSTR Summary</p>
+<p class="font-semibold text-slate-900">GSTR Summary</p>
 <p class="text-xs text-slate-500">Daily Sync • Last 12 Months</p>
 </div>
 </div>
 </td>
 <td class="px-6 py-5">
-<span class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400">
+<span class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-emerald-100 text-emerald-700">
 <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Ready
                                             </span>
 </td>
@@ -172,20 +187,20 @@
 </td>
 </tr>
 <!-- Revenue Loss Analytics -->
-<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/30 transition-colors">
+<tr class="hover:bg-slate-50 transition-colors">
 <td class="px-6 py-5">
 <div class="flex items-center gap-3">
-<div class="p-2 bg-rose-50 dark:bg-rose-900/20 rounded-lg text-rose-600">
+<div class="p-2 bg-rose-50 rounded-lg text-rose-600">
 <span class="material-symbols-outlined">monitoring</span>
 </div>
 <div>
-<p class="font-semibold text-slate-900 dark:text-slate-100">Revenue Loss Analytics</p>
+<p class="font-semibold text-slate-900">Revenue Loss Analytics</p>
 <p class="text-xs text-slate-500">Weekly Update • Risk Assessment</p>
 </div>
 </div>
 </td>
 <td class="px-6 py-5">
-<span class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400">
+<span class="inline-flex items-center gap-1.5 py-1 px-2.5 rounded-full text-xs font-medium bg-[#FEF2F2] text-[#D92027]">
 <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Syncing
                                             </span>
 </td>
@@ -205,7 +220,7 @@
 </div>
 </div>
 <!-- AI Business Plan Generator Card -->
-<div class="bg-gradient-to-br from-primary to-blue-800 rounded-xl p-6 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 overflow-hidden relative">
+<div class="bg-[#111111] rounded-xl p-6 text-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-6 overflow-hidden relative">
 <div class="absolute -right-10 -bottom-10 opacity-10">
 <span class="material-symbols-outlined !text-[200px]">auto_awesome_motion</span>
 </div>
@@ -223,20 +238,20 @@
 </div>
 <!-- Sidebar: KYC Upload & Verification -->
 <div class="space-y-6">
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+<div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
 <div class="flex items-center gap-2 mb-6">
 <span class="material-symbols-outlined text-primary">person_search</span>
 <h2 class="text-lg font-bold">OCR KYC Upload</h2>
 </div>
 <div class="space-y-6">
 <!-- Aadhaar Card -->
-<div class="p-4 border-2 border-dashed border-slate-200 dark:border-slate-700 rounded-xl hover:border-primary transition-colors cursor-pointer group text-center">
+<div class="p-4 border-2 border-dashed border-slate-200 rounded-xl hover:border-primary transition-colors cursor-pointer group text-center">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary text-3xl mb-2">upload_file</span>
-<p class="text-sm font-semibold text-slate-700 dark:text-slate-300">Scan Aadhaar Card</p>
+<p class="text-sm font-semibold text-slate-700">Scan Aadhaar Card</p>
 <p class="text-xs text-slate-500">PDF, JPG or PNG (Max 5MB)</p>
 </div>
 <!-- PAN Card -->
-<div class="p-4 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl relative overflow-hidden">
+<div class="p-4 bg-slate-50 border border-slate-200 rounded-xl relative overflow-hidden">
 <div class="flex items-center justify-between mb-3">
 <div class="flex items-center gap-2">
 <span class="material-symbols-outlined text-emerald-500">check_circle</span>
@@ -245,11 +260,11 @@
 <span class="text-[10px] font-bold uppercase text-slate-400 tracking-tighter">OCR SUCCESS</span>
 </div>
 <div class="flex items-center gap-3">
-<div class="size-10 bg-slate-200 dark:bg-slate-700 rounded flex items-center justify-center">
+<div class="size-10 bg-slate-200 rounded flex items-center justify-center">
 <span class="material-symbols-outlined text-slate-500">id_card</span>
 </div>
 <div class="flex-1">
-<div class="h-1.5 w-full bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+<div class="h-1.5 w-full bg-slate-200 rounded-full overflow-hidden">
 <div class="h-full bg-primary rounded-full w-full"></div>
 </div>
 <p class="text-[10px] text-slate-500 mt-1">100% Extracted</p>
@@ -257,7 +272,7 @@
 </div>
 </div>
 <!-- AI Verification Progress -->
-<div class="p-5 bg-primary/5 dark:bg-primary/10 border border-primary/20 rounded-xl">
+<div class="p-5 bg-primary/5 border border-primary/20 rounded-xl">
 <div class="flex items-center justify-between mb-2">
 <h3 class="text-sm font-bold text-primary">AI Verification Progress</h3>
 <span class="text-primary font-bold text-xs">85%</span>
@@ -265,7 +280,7 @@
 <div class="h-2 w-full bg-primary/10 rounded-full overflow-hidden">
 <div class="h-full bg-primary rounded-full w-[85%]" style="transition: width 1s ease-in-out"></div>
 </div>
-<p class="text-[11px] text-slate-500 dark:text-slate-400 mt-3 flex items-center gap-1">
+<p class="text-[11px] text-slate-500 mt-3 flex items-center gap-1">
 <span class="material-symbols-outlined text-[14px]">info</span>
                                     Scanning biometric and textual consistency...
                                 </p>
@@ -273,27 +288,27 @@
 </div>
 </div>
 <!-- Readiness Score -->
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+<div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
 <h2 class="text-sm font-bold text-slate-500 uppercase tracking-wider mb-4">Loan Readiness Score</h2>
 <div class="flex flex-col items-center">
 <div class="relative size-32 flex items-center justify-center mb-4">
 <svg class="size-full -rotate-90" viewbox="0 0 36 36">
-<circle class="stroke-slate-100 dark:stroke-slate-800" cx="18" cy="18" fill="none" r="16" stroke-width="3"></circle>
+<circle class="stroke-slate-100" cx="18" cy="18" fill="none" r="16" stroke-width="3"></circle>
 <circle class="stroke-primary" cx="18" cy="18" fill="none" r="16" stroke-dasharray="100" stroke-dashoffset="25" stroke-width="3"></circle>
 </svg>
 <div class="absolute inset-0 flex flex-col items-center justify-center">
-<span class="text-3xl font-black text-slate-900 dark:text-slate-100">75</span>
+<span class="text-3xl font-black text-slate-900">75</span>
 <span class="text-[10px] font-bold text-slate-500">EXCELLENT</span>
 </div>
 </div>
-<p class="text-xs text-center text-slate-600 dark:text-slate-400">Complete Aadhaar verification to reach <span class="font-bold text-emerald-600">92+</span> score</p>
+<p class="text-xs text-center text-slate-600">Complete Aadhaar verification to reach <span class="font-bold text-emerald-600">92+</span> score</p>
 </div>
 </div>
 </div>
 </div>
 </main>
 <!-- Footer Info -->
-<footer class="max-w-7xl mx-auto w-full px-6 lg:px-10 py-6 border-t border-slate-200 dark:border-slate-800 text-slate-500 text-xs flex justify-between items-center">
+<footer class="max-w-7xl mx-auto w-full px-6 lg:px-10 py-6 border-t border-slate-200 text-slate-500 text-xs flex justify-between items-center">
 <p>© 2024 GST Automate Pro. Bank-grade 256-bit encryption active.</p>
 <div class="flex gap-4">
 <a class="hover:text-primary" href="#">Privacy Policy</a>

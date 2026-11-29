@@ -1,29 +1,49 @@
 <!DOCTYPE html>
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Customer Payment Portal | Secure Checkout</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#1435b8",
-                        "background-light": "#f8fafc",
-                        "background-dark": "#0f172a",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.375rem", "lg": "0.75rem", "xl": "1rem", "full": "9999px"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style type="text/tailwindcss">
         @layer utilities {
             .qr-gradient {
@@ -31,74 +51,75 @@
             }
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
 <main class="flex-1 px-4 sm:px-6 py-8 max-w-[1200px] mx-auto w-full">
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 <div class="lg:col-span-7 space-y-6">
-<div class="bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
-<div class="p-8 border-b border-slate-100 dark:border-slate-800 flex justify-between items-start bg-slate-50/50 dark:bg-slate-800/30">
+<div class="bg-white rounded-xl shadow-xl border border-slate-200 overflow-hidden">
+<div class="p-8 border-b border-slate-100 flex justify-between items-start bg-slate-50/50">
 <div>
 <span class="inline-block px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full mb-4 uppercase tracking-widest">Official Invoice</span>
-<h1 class="text-3xl font-black text-slate-900 dark:text-white">INVOICE</h1>
-<p class="text-sm text-slate-500 mt-1">Invoice ID: <span class="font-mono font-bold text-slate-700 dark:text-slate-300">#INV-2023-0842</span></p>
+<h1 class="text-3xl font-black text-slate-900">INVOICE</h1>
+<p class="text-sm text-slate-500 mt-1">Invoice ID: <span class="font-mono font-bold text-slate-700">#INV-2023-0842</span></p>
 </div>
 <div class="text-right">
 <p class="text-xs text-slate-400 uppercase font-bold tracking-widest mb-1">Issue Date</p>
-<p class="text-sm font-bold text-slate-900 dark:text-white">October 24, 2023</p>
+<p class="text-sm font-bold text-slate-900">October 24, 2023</p>
 </div>
 </div>
 <div class="p-8">
-<div class="grid grid-cols-12 gap-4 border-b border-slate-200 dark:border-slate-800 pb-3 mb-4">
+<div class="grid grid-cols-12 gap-4 border-b border-slate-200 pb-3 mb-4">
 <div class="col-span-8 text-xs font-bold text-slate-400 uppercase tracking-widest">Description</div>
 <div class="col-span-4 text-xs font-bold text-slate-400 uppercase tracking-widest text-right">Amount</div>
 </div>
 <div class="space-y-4">
 <div class="grid grid-cols-12 gap-4 items-center">
 <div class="col-span-8">
-<h4 class="text-sm font-bold text-slate-900 dark:text-white">Software Subscription - Annual Plan</h4>
+<h4 class="text-sm font-bold text-slate-900">Software Subscription - Annual Plan</h4>
 <p class="text-xs text-slate-500">Premium enterprise features for Global Tech Solutions (100+ seats)</p>
 </div>
-<div class="col-span-4 text-right text-sm font-semibold text-slate-900 dark:text-white">₹ 45,000.00</div>
+<div class="col-span-4 text-right text-sm font-semibold text-slate-900">₹ 45,000.00</div>
 </div>
 <div class="grid grid-cols-12 gap-4 items-center pt-2">
 <div class="col-span-8">
-<p class="text-sm text-slate-600 dark:text-slate-400 italic">GST (18% Integrated Tax)</p>
+<p class="text-sm text-slate-600 italic">GST (18% Integrated Tax)</p>
 </div>
-<div class="col-span-4 text-right text-sm font-semibold text-slate-900 dark:text-white">₹ 8,100.00</div>
+<div class="col-span-4 text-right text-sm font-semibold text-slate-900">₹ 8,100.00</div>
 </div>
 </div>
-<div class="mt-8 pt-6 border-t border-slate-200 dark:border-slate-800 space-y-3">
-<div class="flex justify-between items-center px-4 py-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg border border-slate-100 dark:border-slate-700">
-<span class="text-sm font-bold text-slate-600 dark:text-slate-400 uppercase tracking-wider">Total Payable Amount</span>
+<div class="mt-8 pt-6 border-t border-slate-200 space-y-3">
+<div class="flex justify-between items-center px-4 py-3 bg-slate-50 rounded-lg border border-slate-100">
+<span class="text-sm font-bold text-slate-600 uppercase tracking-wider">Total Payable Amount</span>
 <span class="text-2xl font-black text-primary">₹ 53,100.00</span>
 </div>
 </div>
 </div>
-<div class="p-8 bg-slate-50 dark:bg-slate-800/20 border-t border-slate-100 dark:border-slate-800 grid grid-cols-2 gap-8">
+<div class="p-8 bg-slate-50 border-t border-slate-100 grid grid-cols-2 gap-8">
 <div>
 <h5 class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2">Sender Information</h5>
-<p class="text-xs font-bold text-slate-800 dark:text-slate-200">Acme Corp Private Limited</p>
+<p class="text-xs font-bold text-slate-800">Acme Corp Private Limited</p>
 <p class="text-xs text-slate-500 leading-relaxed mt-1">GSTIN: 22AAAAA0000A1Z5<br/>Tech Hub, Silicon Valley, CA</p>
 </div>
 <div class="flex flex-col items-end">
-<button class="flex items-center gap-2 text-xs font-bold text-primary hover:text-blue-700 transition-colors bg-blue-50 dark:bg-blue-900/20 px-4 py-2 rounded-lg border border-primary/10">
+<button class="flex items-center gap-2 text-xs font-bold text-primary hover:text-[#D92027] transition-colors bg-[#FAFAF8] px-4 py-2 rounded-lg border border-primary/10">
 <span class="material-symbols-outlined text-[18px]">download</span>
                                 Download Invoice PDF
                             </button>
 </div>
 </div>
 </div>
-<div class="flex items-center gap-3 p-4 bg-blue-50 dark:bg-blue-900/10 border border-blue-100 dark:border-blue-800 rounded-xl">
+<div class="flex items-center gap-3 p-4 bg-[#FAFAF8] border border-[#E2E2DC] rounded-xl">
 <span class="material-symbols-outlined text-primary">verified_user</span>
-<p class="text-xs text-slate-600 dark:text-slate-400">
+<p class="text-xs text-slate-600">
                         This is a secure checkout page. Your payment information is encrypted and processed through certified bank gateways.
                     </p>
 </div>
 </div>
 <div class="lg:col-span-5 lg:sticky lg:top-24">
-<div class="bg-white dark:bg-slate-900 rounded-2xl shadow-2xl border-2 border-primary/10 overflow-hidden">
+<div class="bg-white rounded-2xl shadow-2xl border-2 border-primary/10 overflow-hidden">
 <div class="p-6 bg-primary text-white">
 <h3 class="text-lg font-bold flex items-center gap-2">
 <span class="material-symbols-outlined">bolt</span>
@@ -108,12 +129,12 @@
 </div>
 <div class="p-8 flex flex-col items-center">
 <div class="relative group">
-<div class="absolute -inset-1 bg-gradient-to-r from-primary to-blue-400 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
-<div class="relative bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-100 dark:border-slate-700 shadow-sm">
-<div class="size-64 bg-slate-50 dark:bg-slate-900 rounded-xl flex items-center justify-center border-2 border-dashed border-slate-200 dark:border-slate-700 relative">
+<div class="absolute -inset-1 bg-[#111111] rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+<div class="relative bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+<div class="size-64 bg-slate-50 rounded-xl flex items-center justify-center border-2 border-dashed border-slate-200 relative">
 <span class="material-symbols-outlined text-8xl text-slate-300">qr_code_2</span>
 <div class="absolute inset-0 flex items-center justify-center">
-<div class="size-16 bg-white dark:bg-slate-800 rounded-full shadow-lg flex items-center justify-center border border-slate-100 dark:border-slate-700">
+<div class="size-16 bg-white rounded-full shadow-lg flex items-center justify-center border border-slate-100">
 <span class="material-symbols-outlined text-primary text-3xl font-bold">payments</span>
 </div>
 </div>
@@ -125,7 +146,7 @@
 </div>
 <div class="mt-6 text-center">
 <p class="text-xs text-slate-500 uppercase font-black tracking-widest mb-1">Payment Amount</p>
-<h2 class="text-4xl font-black text-slate-900 dark:text-white">₹ 53,100.00</h2>
+<h2 class="text-4xl font-black text-slate-900">₹ 53,100.00</h2>
 <p class="text-[10px] text-slate-400 mt-1">Transaction Ref: <span class="font-mono">PAY-842-9901</span></p>
 </div>
 <div class="w-full mt-8 space-y-4">
@@ -134,9 +155,9 @@
                                 Pay via UPI App
                             </button>
 <div class="flex items-center gap-2 py-2">
-<div class="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
+<div class="h-[1px] flex-1 bg-slate-200"></div>
 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Supports All Apps</span>
-<div class="h-[1px] flex-1 bg-slate-200 dark:bg-slate-800"></div>
+<div class="h-[1px] flex-1 bg-slate-200"></div>
 </div>
 <div class="flex justify-center gap-6 opacity-60 grayscale hover:grayscale-0 transition-all">
 <span class="material-symbols-outlined text-3xl" title="Google Pay">account_balance_wallet</span>
@@ -147,13 +168,13 @@
 </div>
 </div>
 <div class="px-8 pb-8">
-<div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl p-4 border border-slate-100 dark:border-slate-800">
+<div class="bg-slate-50 rounded-xl p-4 border border-slate-100">
 <div class="flex items-center gap-3">
-<div class="size-8 rounded-full bg-amber-100 dark:bg-amber-900/30 flex items-center justify-center text-amber-600 dark:text-amber-400">
+<div class="size-8 rounded-full bg-amber-100 flex items-center justify-center text-amber-600">
 <span class="material-symbols-outlined text-lg">info</span>
 </div>
 <div>
-<p class="text-xs font-bold text-slate-900 dark:text-white">Need help with your payment?</p>
+<p class="text-xs font-bold text-slate-900">Need help with your payment?</p>
 <p class="text-[10px] text-slate-500">Contact support at billing@acmecorp.com</p>
 </div>
 </div>
@@ -173,7 +194,7 @@
 </div>
 </div>
 </main>
-<footer class="mt-auto py-8 text-center border-t border-slate-200 dark:border-slate-800">
+<footer class="mt-auto py-8 text-center border-t border-slate-200">
 <p class="text-xs text-slate-500">© 2023 GST PaySync Technologies. All rights reserved. Secure Cloud Payments.</p>
 </footer>
 </div>

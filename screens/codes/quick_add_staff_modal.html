@@ -1,47 +1,67 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Quick Add Staff Modal</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#136dec",
-                        "background-light": "#f6f7f8",
-                        "background-dark": "#101822",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style>
-        body { font-family: 'Inter', sans-serif; }
+        body { font-family: 'Sora', sans-serif; }
         .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex items-center justify-center p-4">
+<body class="bg-background-light text-slate-900 min-h-screen flex items-center justify-center p-4">
 <!-- Modal Container -->
-<div class="w-full max-w-[960px] bg-white dark:bg-slate-900 rounded-xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+<div class="w-full max-w-[960px] bg-white rounded-xl shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
 <!-- Header & Stepper Section -->
-<div class="border-b border-slate-200 dark:border-slate-800 p-6 md:px-10">
+<div class="border-b border-slate-200 p-6 md:px-10">
 <div class="flex flex-wrap justify-between items-start gap-4 mb-6">
 <div class="flex flex-col gap-1">
-<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-bold tracking-tight">Quick Add Staff</h1>
-<p class="text-slate-500 dark:text-slate-400 text-sm">Onboard new team members with specific compliance access.</p>
+<h1 class="text-slate-900 text-3xl font-bold tracking-tight">Quick Add Staff</h1>
+<p class="text-slate-500 text-sm">Onboard new team members with specific compliance access.</p>
 </div>
-<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">
+<button class="text-slate-400 hover:text-slate-600 transition-colors">
 <span class="material-symbols-outlined text-3xl">close</span>
 </button>
 </div>
@@ -49,9 +69,9 @@
 <div class="flex flex-col gap-3">
 <div class="flex justify-between items-center">
 <span class="text-primary text-sm font-semibold uppercase tracking-wider">Step 1 of 3: Basic Details</span>
-<span class="text-slate-900 dark:text-slate-100 text-sm font-medium">33% Complete</span>
+<span class="text-slate-900 text-sm font-medium">33% Complete</span>
 </div>
-<div class="w-full bg-slate-200 dark:bg-slate-700 h-2 rounded-full overflow-hidden">
+<div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
 <div class="bg-primary h-full w-1/3 transition-all duration-500"></div>
 </div>
 </div>
@@ -61,33 +81,33 @@
 <!-- Step 1 Content: Basic Details -->
 <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
 <div class="space-y-6">
-<h2 class="text-xl font-bold text-slate-900 dark:text-slate-100 flex items-center gap-2">
+<h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">person_add</span>
                         1. Employee Information
                     </h2>
 <div class="space-y-4">
 <label class="flex flex-col gap-2">
-<span class="text-slate-700 dark:text-slate-300 text-sm font-medium">Full Name</span>
-<input class="w-full rounded-lg border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-primary h-12 px-4 shadow-sm" placeholder="e.g. John Doe" type="text"/>
+<span class="text-slate-700 text-sm font-medium">Full Name</span>
+<input class="w-full rounded-lg border-slate-300 bg-white text-slate-900 focus:border-primary focus:ring-primary h-12 px-4 shadow-sm" placeholder="e.g. John Doe" type="text"/>
 </label>
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
 <label class="flex flex-col gap-2">
-<span class="text-slate-700 dark:text-slate-300 text-sm font-medium">Mobile Number</span>
-<input class="w-full rounded-lg border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-primary h-12 px-4 shadow-sm" placeholder="+91 98765 43210" type="tel"/>
+<span class="text-slate-700 text-sm font-medium">Mobile Number</span>
+<input class="w-full rounded-lg border-slate-300 bg-white text-slate-900 focus:border-primary focus:ring-primary h-12 px-4 shadow-sm" placeholder="+91 98765 43210" type="tel"/>
 </label>
 <label class="flex flex-col gap-2">
-<span class="text-slate-700 dark:text-slate-300 text-sm font-medium">Email Address</span>
-<input class="w-full rounded-lg border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-primary h-12 px-4 shadow-sm" placeholder="john.doe@business.com" type="email"/>
+<span class="text-slate-700 text-sm font-medium">Email Address</span>
+<input class="w-full rounded-lg border-slate-300 bg-white text-slate-900 focus:border-primary focus:ring-primary h-12 px-4 shadow-sm" placeholder="john.doe@business.com" type="email"/>
 </label>
 </div>
 </div>
 </div>
-<div class="bg-primary/5 dark:bg-primary/10 rounded-xl p-6 border border-primary/20">
+<div class="bg-primary/5 rounded-xl p-6 border border-primary/20">
 <h3 class="font-semibold text-primary mb-2 flex items-center gap-2">
 <span class="material-symbols-outlined">info</span>
                         Why is this needed?
                     </h3>
-<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+<p class="text-sm text-slate-600 leading-relaxed">
                         We use these details to send a secure invitation link and set up two-factor authentication (2FA) for sensitive GST filing operations.
                     </p>
 </div>
@@ -95,7 +115,7 @@
 <!-- Step 2 Content: Select Role -->
 <div class="space-y-6">
 <div class="flex items-center justify-between">
-<h2 class="text-xl font-bold text-slate-900 dark:text-slate-100 flex items-center gap-2">
+<h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">verified_user</span>
                         2. Select Access Role
                     </h2>
@@ -113,57 +133,57 @@
 <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white mb-4">
 <span class="material-symbols-outlined">admin_panel_settings</span>
 </div>
-<h4 class="font-bold text-slate-900 dark:text-slate-100 mb-1">Manager</h4>
-<p class="text-xs text-slate-500 dark:text-slate-400 mb-4 leading-snug">Full access to GST filings, staff management, and financial reports.</p>
+<h4 class="font-bold text-slate-900 mb-1">Manager</h4>
+<p class="text-xs text-slate-500 mb-4 leading-snug">Full access to GST filings, staff management, and financial reports.</p>
 <button class="text-primary text-xs font-semibold uppercase tracking-wider hover:text-primary/80">View Permissions</button>
 </div>
 <!-- Billing Staff Card -->
-<div class="relative group cursor-pointer border border-slate-200 dark:border-slate-700 hover:border-primary/50 bg-white dark:bg-slate-800 rounded-xl p-5 transition-all">
-<div class="w-10 h-10 bg-slate-100 dark:bg-slate-700 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 mb-4 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<div class="relative group cursor-pointer border border-slate-200 hover:border-primary/50 bg-white rounded-xl p-5 transition-all">
+<div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 mb-4 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
 <span class="material-symbols-outlined">receipt_long</span>
 </div>
-<h4 class="font-bold text-slate-900 dark:text-slate-100 mb-1">Billing Staff</h4>
-<p class="text-xs text-slate-500 dark:text-slate-400 mb-4 leading-snug">Create invoices, manage customers, and view sales dashboards.</p>
+<h4 class="font-bold text-slate-900 mb-1">Billing Staff</h4>
+<p class="text-xs text-slate-500 mb-4 leading-snug">Create invoices, manage customers, and view sales dashboards.</p>
 <button class="text-primary text-xs font-semibold uppercase tracking-wider hover:text-primary/80">View Permissions</button>
 </div>
 <!-- Inventory Clerk Card -->
-<div class="relative group cursor-pointer border border-slate-200 dark:border-slate-700 hover:border-primary/50 bg-white dark:bg-slate-800 rounded-xl p-5 transition-all">
-<div class="w-10 h-10 bg-slate-100 dark:bg-slate-700 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 mb-4 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<div class="relative group cursor-pointer border border-slate-200 hover:border-primary/50 bg-white rounded-xl p-5 transition-all">
+<div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 mb-4 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
 <span class="material-symbols-outlined">inventory_2</span>
 </div>
-<h4 class="font-bold text-slate-900 dark:text-slate-100 mb-1">Inventory Clerk</h4>
-<p class="text-xs text-slate-500 dark:text-slate-400 mb-4 leading-snug">Update stock levels, manage warehouses, and handle HSN codes.</p>
+<h4 class="font-bold text-slate-900 mb-1">Inventory Clerk</h4>
+<p class="text-xs text-slate-500 mb-4 leading-snug">Update stock levels, manage warehouses, and handle HSN codes.</p>
 <button class="text-primary text-xs font-semibold uppercase tracking-wider hover:text-primary/80">View Permissions</button>
 </div>
 <!-- Compliance Auditor Card -->
-<div class="relative group cursor-pointer border border-slate-200 dark:border-slate-700 hover:border-primary/50 bg-white dark:bg-slate-800 rounded-xl p-5 transition-all">
-<div class="w-10 h-10 bg-slate-100 dark:bg-slate-700 rounded-lg flex items-center justify-center text-slate-600 dark:text-slate-300 mb-4 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<div class="relative group cursor-pointer border border-slate-200 hover:border-primary/50 bg-white rounded-xl p-5 transition-all">
+<div class="w-10 h-10 bg-slate-100 rounded-lg flex items-center justify-center text-slate-600 mb-4 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
 <span class="material-symbols-outlined">gavel</span>
 </div>
-<h4 class="font-bold text-slate-900 dark:text-slate-100 mb-1">Compliance Auditor</h4>
-<p class="text-xs text-slate-500 dark:text-slate-400 mb-4 leading-snug">Read-only access to GST reports and audit logs for verification.</p>
+<h4 class="font-bold text-slate-900 mb-1">Compliance Auditor</h4>
+<p class="text-xs text-slate-500 mb-4 leading-snug">Read-only access to GST reports and audit logs for verification.</p>
 <button class="text-primary text-xs font-semibold uppercase tracking-wider hover:text-primary/80">View Permissions</button>
 </div>
 </div>
 </div>
 </div>
 <!-- Sticky Footer Action Bar -->
-<div class="border-t border-slate-200 dark:border-slate-800 p-6 bg-slate-50 dark:bg-slate-900/50 flex flex-col sm:flex-row justify-between items-center gap-4">
+<div class="border-t border-slate-200 p-6 bg-slate-50 flex flex-col sm:flex-row justify-between items-center gap-4">
 <div class="flex items-center gap-3">
 <div class="flex -space-x-2">
-<div class="w-8 h-8 rounded-full border-2 border-white dark:border-slate-900 bg-slate-200 flex items-center justify-center overflow-hidden">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200 flex items-center justify-center overflow-hidden">
 <img class="w-full h-full object-cover" data-alt="User avatar thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq_XqRzRTF52riXfImw4hcv2E9RG273QSNWhbn_y6Kh2yXQDyxW5ggq4EXhz6NJaB2jeDVCAV6DxfzNI9PEUwCuGqGiJ_AEIjC8VfIr6s8igxJ8F0yY_G1i1eH7Ni531NsI_uQ5BkWCY-yZ5BHbjQorI8XRdbtL5bLU3AwktAQPy362xcJDT7jMaVxTDK_0HGmhL6fL-DmkZ0LetoJto6rV7yGvmONC25b_woNoGGdJa3A4sP8gSZ8kBpaSUJqQ-6bUFHYUknoKw"/>
 </div>
-<div class="w-8 h-8 rounded-full border-2 border-white dark:border-slate-900 bg-primary flex items-center justify-center text-[10px] text-white font-bold">
+<div class="w-8 h-8 rounded-full border-2 border-white bg-primary flex items-center justify-center text-[10px] text-white font-bold">
                         JD
                     </div>
 </div>
-<p class="text-sm text-slate-500 dark:text-slate-400">
-                    Reviewing <span class="font-semibold text-slate-900 dark:text-slate-100">"John Doe"</span> as <span class="font-semibold text-slate-900 dark:text-slate-100">Manager</span>
+<p class="text-sm text-slate-500">
+                    Reviewing <span class="font-semibold text-slate-900">"John Doe"</span> as <span class="font-semibold text-slate-900">Manager</span>
 </p>
 </div>
 <div class="flex items-center gap-3 w-full sm:w-auto">
-<button class="flex-1 sm:flex-none px-6 h-12 rounded-lg border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<button class="flex-1 sm:flex-none px-6 h-12 rounded-lg border border-slate-300 text-slate-700 font-semibold hover:bg-slate-100 transition-colors">
                     Back
                 </button>
 <button class="flex-1 sm:flex-none px-8 h-12 rounded-lg bg-primary text-white font-semibold hover:bg-primary/90 transition-shadow shadow-lg shadow-primary/20 flex items-center justify-center gap-2">

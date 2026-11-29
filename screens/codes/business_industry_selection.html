@@ -4,38 +4,58 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Business Industry Selection - GST Automate</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-          darkMode: "class",
-          theme: {
-            extend: {
-              colors: {
-                "primary": "#f2b90d",
-                "background-light": "#f8f8f5",
-                "background-dark": "#221e10",
-              },
-              fontFamily: {
-                "display": ["Inter"]
-              },
-              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
-            },
-          },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style>
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Sora', sans-serif;
         }
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<body class="bg-background-light text-slate-900 font-display">
 <div class="relative flex min-h-screen flex-col">
 <!-- Navigation Header -->
 <!-- Main Content Section -->
@@ -43,105 +63,105 @@
 <div class="max-w-4xl w-full">
 <!-- Hero Text -->
 <div class="text-center mb-12">
-<h1 class="text-4xl md:text-5xl font-black text-slate-900 dark:text-slate-50 mb-4 tracking-tight">
+<h1 class="text-4xl md:text-5xl font-black text-slate-900 mb-4 tracking-tight">
                         What kind of business do you run?
                     </h1>
-<p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
+<p class="text-lg text-slate-600 max-w-2xl mx-auto">
                         Select your industry to personalize your compliance experience and automate your GST filings effectively.
                     </p>
 </div>
 <!-- Industry Grid -->
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
 <!-- Retail Card -->
-<div class="group cursor-pointer bg-white dark:bg-slate-900 border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="group cursor-pointer bg-white border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
 <div class="flex flex-col items-center text-center gap-4">
 <div class="size-16 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-slate-900 transition-colors">
 <span class="material-symbols-outlined text-3xl" data-icon="storefront">storefront</span>
 </div>
 <div>
-<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100">Retail Shop</h3>
-<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Point of sale, inventory &amp; GST</p>
+<h3 class="text-lg font-bold text-slate-900">Retail Shop</h3>
+<p class="text-sm text-slate-500 mt-1">Point of sale, inventory &amp; GST</p>
 </div>
 </div>
 </div>
 <!-- F&B Card -->
-<div class="group cursor-pointer bg-white dark:bg-slate-900 border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="group cursor-pointer bg-white border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
 <div class="flex flex-col items-center text-center gap-4">
 <div class="size-16 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-slate-900 transition-colors">
 <span class="material-symbols-outlined text-3xl" data-icon="restaurant">restaurant</span>
 </div>
 <div>
-<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100">Food &amp; Beverage</h3>
-<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Restaurants, cafes &amp; catering</p>
+<h3 class="text-lg font-bold text-slate-900">Food &amp; Beverage</h3>
+<p class="text-sm text-slate-500 mt-1">Restaurants, cafes &amp; catering</p>
 </div>
 </div>
 </div>
 <!-- Healthcare Card -->
-<div class="group cursor-pointer bg-white dark:bg-slate-900 border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="group cursor-pointer bg-white border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
 <div class="flex flex-col items-center text-center gap-4">
 <div class="size-16 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-slate-900 transition-colors">
 <span class="material-symbols-outlined text-3xl" data-icon="medical_services">medical_services</span>
 </div>
 <div>
-<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100">Healthcare</h3>
-<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Medical, pharma &amp; wellness</p>
+<h3 class="text-lg font-bold text-slate-900">Healthcare</h3>
+<p class="text-sm text-slate-500 mt-1">Medical, pharma &amp; wellness</p>
 </div>
 </div>
 </div>
 <!-- Services Card -->
-<div class="group cursor-pointer bg-white dark:bg-slate-900 border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="group cursor-pointer bg-white border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
 <div class="flex flex-col items-center text-center gap-4">
 <div class="size-16 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-slate-900 transition-colors">
 <span class="material-symbols-outlined text-3xl" data-icon="settings_accessibility">settings_accessibility</span>
 </div>
 <div>
-<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100">Professional Services</h3>
-<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Consultants, agencies &amp; legal</p>
+<h3 class="text-lg font-bold text-slate-900">Professional Services</h3>
+<p class="text-sm text-slate-500 mt-1">Consultants, agencies &amp; legal</p>
 </div>
 </div>
 </div>
 <!-- Wholesale Card -->
-<div class="group cursor-pointer bg-white dark:bg-slate-900 border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="group cursor-pointer bg-white border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
 <div class="flex flex-col items-center text-center gap-4">
 <div class="size-16 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-slate-900 transition-colors">
 <span class="material-symbols-outlined text-3xl" data-icon="inventory_2">inventory_2</span>
 </div>
 <div>
-<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100">Wholesale</h3>
-<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Bulk trade, B2B &amp; distribution</p>
+<h3 class="text-lg font-bold text-slate-900">Wholesale</h3>
+<p class="text-sm text-slate-500 mt-1">Bulk trade, B2B &amp; distribution</p>
 </div>
 </div>
 </div>
 <!-- Manufacturing Card -->
-<div class="group cursor-pointer bg-white dark:bg-slate-900 border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
+<div class="group cursor-pointer bg-white border-2 border-transparent hover:border-primary rounded-xl p-6 shadow-sm hover:shadow-md transition-all">
 <div class="flex flex-col items-center text-center gap-4">
 <div class="size-16 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-slate-900 transition-colors">
 <span class="material-symbols-outlined text-3xl" data-icon="factory">factory</span>
 </div>
 <div>
-<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100">Manufacturing</h3>
-<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Production, factory &amp; assembly</p>
+<h3 class="text-lg font-bold text-slate-900">Manufacturing</h3>
+<p class="text-sm text-slate-500 mt-1">Production, factory &amp; assembly</p>
 </div>
 </div>
 </div>
 </div>
 <!-- Footer Links -->
 <div class="text-center">
-<button class="text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 underline decoration-primary/50 underline-offset-4 font-medium transition-colors">
+<button class="text-slate-500 hover:text-slate-900 underline decoration-primary/50 underline-offset-4 font-medium transition-colors">
                         Skip for now
                     </button>
 </div>
 </div>
 </main>
 <!-- Page Footer -->
-<footer class="mt-auto py-10 px-6 lg:px-20 border-t border-slate-200 dark:border-slate-800">
+<footer class="mt-auto py-10 px-6 lg:px-6 border-t border-slate-200">
 <div class="flex flex-col md:flex-row items-center justify-between gap-6 max-w-[1440px] mx-auto">
-<div class="flex items-center gap-8 text-sm font-medium text-slate-500 dark:text-slate-400">
+<div class="flex items-center gap-8 text-sm font-medium text-slate-500">
 <a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
 <a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
 <a class="hover:text-primary transition-colors" href="#">Help Center</a>
 </div>
-<p class="text-sm text-slate-400 dark:text-slate-500">
+<p class="text-sm text-slate-400">
                     © 2024 GST Automate Inc. All rights reserved.
                 </p>
 </div>

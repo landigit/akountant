@@ -1,32 +1,52 @@
 <!DOCTYPE html>
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Damaged Goods &amp; Returns Report</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#163e9c",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                        "danger": "#dc2626",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<body class="bg-background-light font-display text-slate-900 antialiased">
 <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
 <main class="mx-auto w-full max-w-7xl flex-1 px-6 py-8">
 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
@@ -36,11 +56,11 @@
 <span class="material-symbols-outlined text-[14px]">chevron_right</span>
 <span class="text-primary">Damaged &amp; Returns</span>
 </nav>
-<h1 class="text-4xl font-black tracking-tight text-slate-900 dark:text-slate-50">Damaged Goods &amp; Returns</h1>
-<p class="text-slate-500 dark:text-slate-400 max-w-lg">Track defective shipments, manage vendor returns, and generate GST-compliant debit notes.</p>
+<h1 class="text-4xl font-black tracking-tight text-slate-900">Damaged Goods &amp; Returns</h1>
+<p class="text-slate-500 max-w-lg">Track defective shipments, manage vendor returns, and generate GST-compliant debit notes.</p>
 </div>
 <div class="flex items-center gap-3">
-<button class="flex items-center gap-2 rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-2.5 text-sm font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-50">
+<button class="flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-50">
 <span class="material-symbols-outlined text-[18px]">file_download</span>
                     Export CSV
                 </button>
@@ -51,58 +71,58 @@
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-<div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm">
+<div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
 <div class="flex items-center justify-between mb-2">
 <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Total Damaged Value</span>
 <span class="material-symbols-outlined text-danger">trending_up</span>
 </div>
 <div class="flex items-baseline gap-2">
-<h3 class="text-3xl font-black text-slate-900 dark:text-white">$14,240.50</h3>
+<h3 class="text-3xl font-black text-slate-900">$14,240.50</h3>
 <span class="text-xs font-bold text-danger">+12% vs last month</span>
 </div>
-<div class="mt-4 h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="mt-4 h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
 <div class="h-full bg-danger rounded-full" style="width: 65%"></div>
 </div>
 </div>
-<div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm">
+<div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
 <div class="flex items-center justify-between mb-2">
 <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Pending Returns</span>
 <span class="material-symbols-outlined text-amber-500">pending_actions</span>
 </div>
 <div class="flex items-baseline gap-2">
-<h3 class="text-3xl font-black text-slate-900 dark:text-white">28</h3>
+<h3 class="text-3xl font-black text-slate-900">28</h3>
 <span class="text-xs font-bold text-slate-500">Items awaiting pickup</span>
 </div>
-<div class="mt-4 h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="mt-4 h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
 <div class="h-full bg-amber-500 rounded-full" style="width: 40%"></div>
 </div>
 </div>
-<div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm">
+<div class="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
 <div class="flex items-center justify-between mb-2">
 <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Debit Notes Processed</span>
 <span class="material-symbols-outlined text-emerald-500">fact_check</span>
 </div>
 <div class="flex items-baseline gap-2">
-<h3 class="text-3xl font-black text-slate-900 dark:text-white">$9,820.00</h3>
+<h3 class="text-3xl font-black text-slate-900">$9,820.00</h3>
 <span class="text-xs font-bold text-emerald-500">GST Adjusted</span>
 </div>
-<div class="mt-4 h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="mt-4 h-1.5 w-full bg-slate-100 rounded-full overflow-hidden">
 <div class="h-full bg-emerald-500 rounded-full" style="width: 85%"></div>
 </div>
 </div>
 </div>
 <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
 <aside class="lg:col-span-1 space-y-6">
-<div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 shadow-sm">
+<div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
 <h3 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-4">Search &amp; Filters</h3>
 <div class="space-y-4">
 <div class="relative">
 <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-[20px]">search</span>
-<input class="w-full rounded-lg border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 pl-10 text-sm focus:border-primary focus:ring-primary dark:text-white" placeholder="PO, Vendor or Item..." type="text"/>
+<input class="w-full rounded-lg border-slate-200 bg-slate-50 pl-10 text-sm focus:border-primary focus:ring-primary" placeholder="PO, Vendor or Item..." type="text"/>
 </div>
 <div class="space-y-2">
 <label class="text-xs font-bold text-slate-500 uppercase tracking-tight">Damage Reason</label>
-<select class="w-full rounded-lg border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 text-sm focus:border-primary focus:ring-primary dark:text-white">
+<select class="w-full rounded-lg border-slate-200 bg-slate-50 text-sm focus:border-primary focus:ring-primary">
 <option>All Reasons</option>
 <option>Broken Seal</option>
 <option>Expired</option>
@@ -116,15 +136,15 @@
 <div class="flex flex-col gap-2">
 <label class="flex items-center gap-3 cursor-pointer group">
 <input checked="" class="rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
-<span class="text-sm text-slate-600 dark:text-slate-400 group-hover:text-primary">Logged</span>
+<span class="text-sm text-slate-600 group-hover:text-primary">Logged</span>
 </label>
 <label class="flex items-center gap-3 cursor-pointer group">
 <input class="rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
-<span class="text-sm text-slate-600 dark:text-slate-400 group-hover:text-primary">Awaiting Pickup</span>
+<span class="text-sm text-slate-600 group-hover:text-primary">Awaiting Pickup</span>
 </label>
 <label class="flex items-center gap-3 cursor-pointer group">
 <input class="rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
-<span class="text-sm text-slate-600 dark:text-slate-400 group-hover:text-primary">In Transit</span>
+<span class="text-sm text-slate-600 group-hover:text-primary">In Transit</span>
 </label>
 </div>
 </div>
@@ -135,35 +155,35 @@
 <span class="material-symbols-outlined">gavel</span>
 <span class="text-sm font-bold">GST Compliance</span>
 </div>
-<p class="text-xs leading-relaxed text-slate-600 dark:text-slate-400">Generating a Debit Note automatically adjusts your GSTR-1 and reduces your input tax credit liability for the current tax period.</p>
+<p class="text-xs leading-relaxed text-slate-600">Generating a Debit Note automatically adjusts your GSTR-1 and reduces your input tax credit liability for the current tax period.</p>
 </div>
 </aside>
 <div class="lg:col-span-3">
 <div class="flex items-center justify-between mb-4 px-1">
-<span class="text-sm font-medium text-slate-500">Showing <strong class="text-slate-900 dark:text-white">14</strong> flagged items from recent receipts</span>
+<span class="text-sm font-medium text-slate-500">Showing <strong class="text-slate-900">14</strong> flagged items from recent receipts</span>
 <div class="flex gap-2">
-<button class="p-2 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-400 hover:text-primary transition-colors">
+<button class="p-2 rounded-lg bg-white border border-slate-200 text-slate-400 hover:text-primary transition-colors">
 <span class="material-symbols-outlined text-[20px]">filter_list</span>
 </button>
 </div>
 </div>
 <div class="space-y-4">
-<div class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-md transition-shadow">
 <div class="flex flex-col md:flex-row md:items-center p-5 gap-6">
 <div class="flex-1 min-w-0">
 <div class="flex items-center gap-2 mb-2">
 <span class="text-[10px] font-black tracking-widest text-white bg-danger px-2 py-0.5 rounded uppercase">Broken Seal</span>
 <span class="text-xs text-slate-400 font-medium">PO-2024-0892 • Oct 20</span>
 </div>
-<h4 class="truncate text-lg font-bold text-slate-900 dark:text-white">Global Logistics Ltd</h4>
+<h4 class="truncate text-lg font-bold text-slate-900">Global Logistics Ltd</h4>
 <div class="flex flex-wrap items-center gap-y-2 gap-x-6 mt-3">
-<div class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-1.5 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-[18px] text-primary">inventory_2</span>
-<span class="font-medium text-slate-700 dark:text-slate-200 uppercase text-xs">High-Speed SSD 2TB (8 units)</span>
+<span class="font-medium text-slate-700 uppercase text-xs">High-Speed SSD 2TB (8 units)</span>
 </div>
-<div class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-1.5 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-[18px]">payments</span>
-<span class="font-bold text-slate-900 dark:text-white">$3,200.00</span>
+<span class="font-bold text-slate-900">$3,200.00</span>
 </div>
 </div>
 </div>
@@ -176,35 +196,35 @@
 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Workflow:</span>
 <div class="flex gap-1">
 <div class="h-1.5 w-6 rounded-full bg-emerald-500"></div>
-<div class="h-1.5 w-6 rounded-full bg-slate-200 dark:bg-slate-800"></div>
-<div class="h-1.5 w-6 rounded-full bg-slate-200 dark:bg-slate-800"></div>
+<div class="h-1.5 w-6 rounded-full bg-slate-200"></div>
+<div class="h-1.5 w-6 rounded-full bg-slate-200"></div>
 </div>
 <span class="text-[10px] font-bold text-primary uppercase">Logged</span>
 </div>
 </div>
 </div>
 </div>
-<div class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-md transition-shadow">
 <div class="flex flex-col md:flex-row md:items-center p-5 gap-6 border-l-4 border-l-amber-500">
 <div class="flex-1 min-w-0">
 <div class="flex items-center gap-2 mb-2">
 <span class="text-[10px] font-black tracking-widest text-slate-700 bg-amber-100 px-2 py-0.5 rounded uppercase">Expired</span>
 <span class="text-xs text-slate-400 font-medium">PO-2024-0901 • Oct 18</span>
 </div>
-<h4 class="truncate text-lg font-bold text-slate-900 dark:text-white">Swift Parts Supply</h4>
+<h4 class="truncate text-lg font-bold text-slate-900">Swift Parts Supply</h4>
 <div class="flex flex-wrap items-center gap-y-2 gap-x-6 mt-3">
-<div class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-1.5 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-[18px] text-primary">inventory_2</span>
-<span class="font-medium text-slate-700 dark:text-slate-200 uppercase text-xs">Lithium Ion Battery Pack (15 units)</span>
+<span class="font-medium text-slate-700 uppercase text-xs">Lithium Ion Battery Pack (15 units)</span>
 </div>
-<div class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-1.5 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-[18px]">payments</span>
-<span class="font-bold text-slate-900 dark:text-white">$750.40</span>
+<span class="font-bold text-slate-900">$750.40</span>
 </div>
 </div>
 </div>
 <div class="flex flex-col gap-3 md:items-end">
-<button class="w-full md:w-auto flex items-center justify-center gap-2 rounded-lg border border-primary text-primary px-5 py-2.5 text-xs font-black uppercase tracking-wider bg-white dark:bg-slate-900 hover:bg-primary/5 transition-all">
+<button class="w-full md:w-auto flex items-center justify-center gap-2 rounded-lg border border-primary text-primary px-5 py-2.5 text-xs font-black uppercase tracking-wider bg-white hover:bg-primary/5 transition-all">
 <span class="material-symbols-outlined text-[18px]">receipt_long</span>
                                     View Debit Note #DN-044
                                 </button>
@@ -213,29 +233,29 @@
 <div class="flex gap-1">
 <div class="h-1.5 w-6 rounded-full bg-emerald-500"></div>
 <div class="h-1.5 w-6 rounded-full bg-emerald-500"></div>
-<div class="h-1.5 w-6 rounded-full bg-slate-200 dark:bg-slate-800"></div>
+<div class="h-1.5 w-6 rounded-full bg-slate-200"></div>
 </div>
 <span class="text-[10px] font-bold text-amber-600 uppercase">Awaiting Pickup</span>
 </div>
 </div>
 </div>
 </div>
-<div class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-md transition-shadow">
 <div class="flex flex-col md:flex-row md:items-center p-5 gap-6">
 <div class="flex-1 min-w-0">
 <div class="flex items-center gap-2 mb-2">
 <span class="text-[10px] font-black tracking-widest text-white bg-slate-600 px-2 py-0.5 rounded uppercase">Physical Damage</span>
 <span class="text-xs text-slate-400 font-medium">PO-2024-0755 • Oct 15</span>
 </div>
-<h4 class="truncate text-lg font-bold text-slate-900 dark:text-white">Nexus Manufacturing</h4>
+<h4 class="truncate text-lg font-bold text-slate-900">Nexus Manufacturing</h4>
 <div class="flex flex-wrap items-center gap-y-2 gap-x-6 mt-3">
-<div class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-1.5 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-[18px] text-primary">inventory_2</span>
-<span class="font-medium text-slate-700 dark:text-slate-200 uppercase text-xs">Casing Components - Grade A (50 units)</span>
+<span class="font-medium text-slate-700 uppercase text-xs">Casing Components - Grade A (50 units)</span>
 </div>
-<div class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-1.5 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-[18px]">payments</span>
-<span class="font-bold text-slate-900 dark:text-white">$4,200.00</span>
+<span class="font-bold text-slate-900">$4,200.00</span>
 </div>
 </div>
 </div>
@@ -248,35 +268,35 @@
 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Workflow:</span>
 <div class="flex gap-1">
 <div class="h-1.5 w-6 rounded-full bg-emerald-500"></div>
-<div class="h-1.5 w-6 rounded-full bg-slate-200 dark:bg-slate-800"></div>
-<div class="h-1.5 w-6 rounded-full bg-slate-200 dark:bg-slate-800"></div>
+<div class="h-1.5 w-6 rounded-full bg-slate-200"></div>
+<div class="h-1.5 w-6 rounded-full bg-slate-200"></div>
 </div>
 <span class="text-[10px] font-bold text-primary uppercase">Logged</span>
 </div>
 </div>
 </div>
 </div>
-<div class="flex flex-col rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col rounded-xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-md transition-shadow">
 <div class="flex flex-col md:flex-row md:items-center p-5 gap-6 border-l-4 border-l-emerald-500">
 <div class="flex-1 min-w-0">
 <div class="flex items-center gap-2 mb-2">
 <span class="text-[10px] font-black tracking-widest text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded uppercase">Incorrect Item</span>
 <span class="text-xs text-slate-400 font-medium">PO-2024-0612 • Oct 12</span>
 </div>
-<h4 class="truncate text-lg font-bold text-slate-900 dark:text-white">Vertex Wholesale</h4>
+<h4 class="truncate text-lg font-bold text-slate-900">Vertex Wholesale</h4>
 <div class="flex flex-wrap items-center gap-y-2 gap-x-6 mt-3">
-<div class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-1.5 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-[18px] text-primary">inventory_2</span>
-<span class="font-medium text-slate-700 dark:text-slate-200 uppercase text-xs">Standard Wireless Mouse (25 units)</span>
+<span class="font-medium text-slate-700 uppercase text-xs">Standard Wireless Mouse (25 units)</span>
 </div>
-<div class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 text-sm">
+<div class="flex items-center gap-1.5 text-slate-500 text-sm">
 <span class="material-symbols-outlined text-[18px]">payments</span>
-<span class="font-bold text-slate-900 dark:text-white">$625.00</span>
+<span class="font-bold text-slate-900">$625.00</span>
 </div>
 </div>
 </div>
 <div class="flex flex-col gap-3 md:items-end">
-<div class="flex items-center gap-2 py-2.5 px-4 bg-emerald-50 dark:bg-emerald-900/20 text-emerald-700 dark:text-emerald-400 rounded-lg border border-emerald-100 dark:border-emerald-900/30">
+<div class="flex items-center gap-2 py-2.5 px-4 bg-emerald-50 text-emerald-700 rounded-lg border border-emerald-100">
 <span class="material-symbols-outlined text-[18px]">check_circle</span>
 <span class="text-xs font-black uppercase tracking-wider">Return Completed</span>
 </div>
@@ -294,19 +314,19 @@
 </div>
 </div>
 <div class="mt-8 flex items-center justify-center gap-2">
-<button class="flex h-10 w-10 items-center justify-center rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-400 hover:bg-slate-50">
+<button class="flex h-10 w-10 items-center justify-center rounded border border-slate-200 bg-white text-slate-400 hover:bg-slate-50">
 <span class="material-symbols-outlined">chevron_left</span>
 </button>
 <button class="flex h-10 w-10 items-center justify-center rounded bg-primary text-white font-bold">1</button>
-<button class="flex h-10 w-10 items-center justify-center rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400 hover:bg-slate-50">2</button>
-<button class="flex h-10 w-10 items-center justify-center rounded border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-400 hover:bg-slate-50">
+<button class="flex h-10 w-10 items-center justify-center rounded border border-slate-200 bg-white text-slate-600 hover:bg-slate-50">2</button>
+<button class="flex h-10 w-10 items-center justify-center rounded border border-slate-200 bg-white text-slate-400 hover:bg-slate-50">
 <span class="material-symbols-outlined">chevron_right</span>
 </button>
 </div>
 </div>
 </div>
 </main>
-<footer class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark py-6 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<footer class="mt-auto border-t border-slate-200 bg-white py-6 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
 <div class="mx-auto max-w-7xl px-6 flex flex-col md:flex-row items-center justify-between gap-4">
 <div class="flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">verified_user</span>

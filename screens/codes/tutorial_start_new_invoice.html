@@ -3,31 +3,51 @@
 <html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#f2b90d",
-                        "background-light": "#f8f8f5",
-                        "background-dark": "#221e10",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <title>Tutorial: Start New Invoice</title>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<body class="bg-background-light font-display text-slate-900">
 <!-- Dashboard Background (Blurred) -->
 <div class="relative min-h-screen w-full flex flex-col blur-[2px] pointer-events-none select-none">
 <!-- Top Nav Bar Component -->
@@ -38,7 +58,7 @@
 <p class="text-slate-500">Welcome back! Here is what's happening with your business today.</p>
 </div>
 <!-- This is the button that will be spotlighted -->
-<button class="flex items-center gap-2 bg-primary text-background-dark px-6 py-3 rounded-xl font-bold text-lg shadow-lg">
+<button class="flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-xl font-bold text-lg shadow-lg">
 <span class="material-symbols-outlined">add</span>
                     New Invoice
                 </button>
@@ -67,7 +87,7 @@
 </main>
 </div>
 <!-- Overlay Layer -->
-<div class="fixed inset-0 z-40 bg-background-dark/60 pointer-events-none">
+<div class="fixed inset-0 z-40 bg-[#F4F4F1]/60 pointer-events-none">
 <!-- SVG Mask for Spotlight -->
 <svg class="w-full h-full">
 <defs>
@@ -77,31 +97,31 @@
 <circle cx="86.5%" cy="145px" fill="black" r="85"></circle>
 </mask>
 </defs>
-<rect class="text-background-dark/70" fill="currentColor" height="100%" mask="url(#spotlight-mask)" width="100%"></rect>
+<rect class="text-[#111111]/45" fill="currentColor" height="100%" mask="url(#spotlight-mask)" width="100%"></rect>
 </svg>
 </div>
 <!-- Interactive Elements (Actual clickable/focusable parts during tutorial) -->
 <div class="fixed inset-0 z-50 pointer-events-none">
 <!-- Spotlighted Button Clone (Functional) -->
 <div class="absolute" style="top: 112px; right: 90px; pointer-events: auto;">
-<button class="flex items-center gap-2 bg-primary text-background-dark px-6 py-3 rounded-xl font-bold text-lg shadow-[0_0_30px_rgba(242,185,13,0.5)] transform hover:scale-105 transition-transform">
+<button class="flex items-center gap-2 bg-primary text-white px-6 py-3 rounded-xl font-bold text-lg shadow-[0_0_30px_rgba(242,185,13,0.5)] transform hover:scale-105 transition-transform">
 <span class="material-symbols-outlined">add</span>
                 New Invoice
             </button>
 </div>
 <!-- Coach Mark / Tooltip -->
 <div class="absolute" style="top: 185px; right: 280px; pointer-events: auto;">
-<div class="relative bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-2xl w-[320px] border-2 border-primary">
+<div class="relative bg-white p-6 rounded-2xl shadow-2xl w-[320px] border-2 border-primary">
 <!-- Avatar and Message -->
 <div class="flex items-start gap-4 mb-4">
 <div class="size-12 rounded-full bg-primary/20 flex-shrink-0 flex items-center justify-center overflow-hidden border-2 border-primary">
 <img alt="Friendly Guide Avatar" class="w-full h-full" data-alt="Friendly business guide avatar with a smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrc39XyZPMQYPNAiLUA8IItRZSqgQ6ZebcmftYk4oJTearpSgLrrxg37JNxqom9C9hm2N-4wGzl1_evC1hvI1oAWl91vcEcl9FbkMriJ1qloR9DHTk82yt8VwCPIfkbwOeLxcGzTrEioypwu5bWsuyMRPP1hRHqcdZ7a5kTPYzLIrWdO5Hd38aV5WXHTUckSIBk9BwiXMNT5a_yWJyVLmWvHIziIlhXCDjsuajUVPbKQLBQrSCmwaN693JaagnkX-XPYTvNzZn2w"/>
 </div>
 <div class="flex-1">
-<p class="text-slate-900 dark:text-white font-medium text-lg leading-snug">
+<p class="text-slate-900 font-medium text-lg leading-snug">
                             Let's start your first sale!
                         </p>
-<p class="text-slate-500 dark:text-slate-300 text-sm mt-1">
+<p class="text-slate-500 text-sm mt-1">
                             Tap here to create an invoice.
                         </p>
 </div>
@@ -113,19 +133,19 @@
 <div class="size-2 rounded-full bg-primary/20"></div>
 <div class="size-2 rounded-full bg-primary/20"></div>
 </div>
-<button class="bg-primary text-background-dark px-5 py-2 rounded-lg font-bold text-sm flex items-center gap-1 hover:bg-primary/90">
+<button class="bg-primary text-white px-5 py-2 rounded-lg font-bold text-sm flex items-center gap-1 hover:bg-primary/90">
                         Next
                         <span class="material-symbols-outlined text-sm">arrow_forward</span>
 </button>
 </div>
 <!-- Tooltip Pointer Arrow -->
-<div class="absolute -right-3 top-1/2 -translate-y-1/2 w-0 h-0 border-t-[12px] border-t-transparent border-b-[12px] border-b-transparent border-l-[12px] border-l-white dark:border-l-slate-800 drop-shadow-sm"></div>
+<div class="absolute -right-3 top-1/2 -translate-y-1/2 w-0 h-0 border-t-[12px] border-t-transparent border-b-[12px] border-b-transparent border-l-[12px] border-l-white drop-shadow-sm"></div>
 </div>
 </div>
 </div>
 <!-- Exit Tutorial Shortcut -->
 <div class="fixed bottom-8 left-8 z-50 pointer-events-auto">
-<button class="text-slate-400 hover:text-white text-sm font-medium flex items-center gap-2 bg-background-dark/40 px-4 py-2 rounded-full backdrop-blur-sm">
+<button class="text-slate-400 hover:text-white text-sm font-medium flex items-center gap-2 bg-[#F4F4F1]/40 px-4 py-2 rounded-full backdrop-blur-sm">
             Skip Tutorial
             <span class="material-symbols-outlined text-xs">close</span>
 </button>

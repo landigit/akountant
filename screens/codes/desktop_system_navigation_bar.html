@@ -1,39 +1,53 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>GST Automate - Desktop Navigation</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#1d50c9",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                        "navy-900": "#0f172a",
-                    },
-                    fontFamily: {
-                        "display": ["Inter", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="flex flex-col h-screen">
 <!-- Top Navigation Bar -->
 <div class="flex flex-1 overflow-hidden">
@@ -43,7 +57,7 @@
 <div class="max-w-5xl mx-auto">
 <div class="flex items-center justify-between mb-8">
 <div>
-<h1 class="text-2xl font-bold text-navy-900 dark:text-white">Business Overview</h1>
+<h1 class="text-2xl font-bold text-navy-900">Business Overview</h1>
 <p class="text-slate-500 mt-1">Monitor your GST compliance and branch performance.</p>
 </div>
 <button class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg font-semibold flex items-center gap-2 transition-all">
@@ -53,30 +67,30 @@
 </div>
 <!-- Placeholder Content Blocks -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
-<div class="size-10 rounded-lg bg-blue-50 dark:bg-blue-900/20 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-4">
+<div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+<div class="size-10 rounded-lg bg-[#FAFAF8] text-[#D92027] flex items-center justify-center mb-4">
 <span class="material-symbols-outlined">trending_up</span>
 </div>
 <h3 class="text-slate-500 text-sm font-medium">Monthly Turnover</h3>
-<p class="text-2xl font-bold text-navy-900 dark:text-white mt-1">₹12.45L</p>
+<p class="text-2xl font-bold text-navy-900 mt-1">₹12.45L</p>
 </div>
-<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
-<div class="size-10 rounded-lg bg-orange-50 dark:bg-orange-900/20 text-orange-600 dark:text-orange-400 flex items-center justify-center mb-4">
+<div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+<div class="size-10 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center mb-4">
 <span class="material-symbols-outlined">assignment_late</span>
 </div>
 <h3 class="text-slate-500 text-sm font-medium">Pending GSTR-1</h3>
-<p class="text-2xl font-bold text-navy-900 dark:text-white mt-1">4 Days Left</p>
+<p class="text-2xl font-bold text-navy-900 mt-1">4 Days Left</p>
 </div>
-<div class="bg-white dark:bg-background-dark p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
-<div class="size-10 rounded-lg bg-green-50 dark:bg-green-900/20 text-green-600 dark:text-green-400 flex items-center justify-center mb-4">
+<div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+<div class="size-10 rounded-lg bg-green-50 text-green-600 flex items-center justify-center mb-4">
 <span class="material-symbols-outlined">account_balance_wallet</span>
 </div>
 <h3 class="text-slate-500 text-sm font-medium">ITC Available</h3>
-<p class="text-2xl font-bold text-navy-900 dark:text-white mt-1">₹1.82L</p>
+<p class="text-2xl font-bold text-navy-900 mt-1">₹1.82L</p>
 </div>
 </div>
 <!-- Decorative Graphic -->
-<div class="mt-8 rounded-2xl bg-gradient-to-br from-primary to-blue-800 h-64 w-full relative overflow-hidden flex items-center px-12">
+<div class="mt-8 rounded-2xl bg-[#111111] h-64 w-full relative overflow-hidden flex items-center px-12">
 <div class="relative z-10 text-white max-w-md">
 <h2 class="text-3xl font-bold">Automate your GST Filings</h2>
 <p class="mt-4 text-primary/20 bg-white/10 backdrop-blur-md rounded-lg p-4 border border-white/20 text-white/90">

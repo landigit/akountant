@@ -4,56 +4,76 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Global Search Overlay - GST Automate</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#1d50c9",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style>
-        body { font-family: 'Inter', sans-serif; }
+        body { font-family: 'Sora', sans-serif; }
         .backdrop-blur-md { backdrop-filter: blur(12px); }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <!-- Background Dashboard Simulation (Blurred behind modal) -->
 <div class="fixed inset-0 z-0 opacity-40 pointer-events-none overflow-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <main class="p-10 grid grid-cols-3 gap-6">
-<div class="h-32 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
-<div class="h-32 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
-<div class="h-32 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
-<div class="col-span-2 h-64 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
-<div class="h-64 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-800"></div>
+<div class="h-32 bg-white rounded-xl border border-slate-200"></div>
+<div class="h-32 bg-white rounded-xl border border-slate-200"></div>
+<div class="h-32 bg-white rounded-xl border border-slate-200"></div>
+<div class="col-span-2 h-64 bg-white rounded-xl border border-slate-200"></div>
+<div class="h-64 bg-white rounded-xl border border-slate-200"></div>
 </main>
 </div>
 </div>
 <!-- Search Overlay Backdrop -->
 <div class="fixed inset-0 z-50 flex items-start justify-center pt-[10vh] bg-slate-900/60 backdrop-blur-sm">
 <!-- Modal Container -->
-<div class="w-full max-w-2xl bg-white dark:bg-slate-900 rounded-xl shadow-2xl border border-slate-200 dark:border-slate-800 flex flex-col overflow-hidden">
+<div class="w-full max-w-2xl bg-white rounded-xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden">
 <!-- Search Header -->
-<div class="flex items-center px-6 py-4 border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center px-6 py-4 border-b border-slate-100">
 <span class="material-symbols-outlined text-slate-400 mr-4">search</span>
-<input autofocus="" class="w-full bg-transparent border-none focus:ring-0 text-lg placeholder:text-slate-400 text-slate-900 dark:text-slate-100" placeholder="Find Invoices, Customers, Products... (Cmd+K)" type="text"/>
+<input autofocus="" class="w-full bg-transparent border-none focus:ring-0 text-lg placeholder:text-slate-400 text-slate-900" placeholder="Find Invoices, Customers, Products... (Cmd+K)" type="text"/>
 <div class="flex items-center gap-1 ml-2">
-<kbd class="px-2 py-1 text-xs font-semibold text-slate-500 bg-slate-100 dark:bg-slate-800 rounded border border-slate-200 dark:border-slate-700">ESC</kbd>
+<kbd class="px-2 py-1 text-xs font-semibold text-slate-500 bg-slate-100 rounded border border-slate-200">ESC</kbd>
 </div>
 </div>
 <!-- Content Area (Scrollable) -->
@@ -62,11 +82,11 @@
 <div class="px-4 pt-4 pb-2">
 <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Recent Searches</h3>
 <div class="grid grid-cols-2 gap-2">
-<button class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-left transition-colors group">
+<button class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 text-left transition-colors group">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">history</span>
 <span class="text-sm font-medium">INV-101 March</span>
 </button>
-<button class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-left transition-colors group">
+<button class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 text-left transition-colors group">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">history</span>
 <span class="text-sm font-medium">Acme Corp Subscription</span>
 </button>
@@ -76,14 +96,14 @@
 <div class="px-4 pt-4 pb-2">
 <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Suggested Actions</h3>
 <div class="space-y-1">
-<button class="w-full flex items-center justify-between p-3 rounded-lg bg-primary/5 dark:bg-primary/10 text-primary hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<button class="w-full flex items-center justify-between p-3 rounded-lg bg-primary/5 text-primary hover:bg-primary/10 transition-colors">
 <div class="flex items-center gap-3">
 <span class="material-symbols-outlined">add_circle</span>
 <span class="text-sm font-semibold">Create New Invoice</span>
 </div>
 <span class="text-[10px] font-bold opacity-60">SHIFT+N</span>
 </button>
-<button class="w-full flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 text-left transition-colors group">
+<button class="w-full flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 text-left transition-colors group">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">person_add</span>
 <span class="text-sm font-medium">Add New Customer</span>
 </button>
@@ -100,7 +120,7 @@
 <span class="text-[10px] font-bold text-slate-400">INVOICES</span>
 </div>
 <div class="space-y-1">
-<a class="flex items-center justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800 border border-primary/20" href="#">
+<a class="flex items-center justify-between p-3 rounded-lg bg-slate-50 border border-primary/20" href="#">
 <div class="flex items-center gap-3">
 <div class="size-8 rounded bg-primary/10 flex items-center justify-center text-primary">
 <span class="material-symbols-outlined text-sm">receipt_long</span>
@@ -120,8 +140,8 @@
 <span class="text-[10px] font-bold text-slate-400">CUSTOMERS</span>
 </div>
 <div class="space-y-1">
-<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
-<div class="size-8 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center text-slate-500">
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 transition-colors" href="#">
+<div class="size-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500">
 <span class="material-symbols-outlined text-sm">business</span>
 </div>
 <div>
@@ -137,8 +157,8 @@
 <span class="text-[10px] font-bold text-slate-400">INVENTORY</span>
 </div>
 <div class="space-y-1">
-<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors" href="#">
-<div class="size-8 rounded bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600">
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-slate-50 transition-colors" href="#">
+<div class="size-8 rounded bg-orange-100 flex items-center justify-center text-orange-600">
 <span class="material-symbols-outlined text-sm">inventory_2</span>
 </div>
 <div>
@@ -152,19 +172,19 @@
 </div>
 </div>
 <!-- Footer Keyboard Hints -->
-<div class="bg-slate-50 dark:bg-slate-800/50 px-6 py-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<div class="bg-slate-50 px-6 py-3 border-t border-slate-100 flex items-center justify-between">
 <div class="flex items-center gap-6">
 <div class="flex items-center gap-2">
-<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 shadow-sm">
+<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white rounded border border-slate-200 shadow-sm">
 <span class="material-symbols-outlined text-xs align-middle">arrow_upward</span>
 </kbd>
-<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 shadow-sm">
+<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white rounded border border-slate-200 shadow-sm">
 <span class="material-symbols-outlined text-xs align-middle">arrow_downward</span>
 </kbd>
 <span class="text-[10px] text-slate-500 font-medium">to navigate</span>
 </div>
 <div class="flex items-center gap-2">
-<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700 shadow-sm">ENTER</kbd>
+<kbd class="px-1.5 py-0.5 text-[10px] font-bold text-slate-500 bg-white rounded border border-slate-200 shadow-sm">ENTER</kbd>
 <span class="text-[10px] text-slate-500 font-medium">to select</span>
 </div>
 </div>

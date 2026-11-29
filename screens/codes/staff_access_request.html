@@ -3,32 +3,47 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Staff Access Request | GST Secure</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#163e9c",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style type="text/tailwindcss">
         @layer base {
             select {
@@ -41,41 +56,42 @@
             }
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="layout-container flex h-full grow flex-col">
 <main class="flex-1 flex items-center justify-center p-6 lg:p-12">
-<div class="w-full max-w-[640px] bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="w-full max-w-[640px] bg-white rounded-xl shadow-xl border border-slate-200 overflow-hidden">
 <div class="p-8 lg:p-10">
 <div class="text-center mb-10">
 <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-primary/10 text-primary mb-4">
 <span class="material-symbols-outlined text-3xl">person_add</span>
 </div>
-<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-black leading-tight tracking-[-0.033em] mb-2">Staff Access Request</h1>
-<p class="text-slate-500 dark:text-slate-400 text-base font-normal">Apply for access to your organization's GST dashboard</p>
+<h1 class="text-slate-900 text-3xl font-black leading-tight tracking-[-0.033em] mb-2">Staff Access Request</h1>
+<p class="text-slate-500 text-base font-normal">Apply for access to your organization's GST dashboard</p>
 </div>
 <form class="space-y-6">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="flex flex-col gap-2">
-<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Full Name</label>
-<input class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 h-11 px-4 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="e.g. Rahul Sharma" type="text"/>
+<label class="text-slate-900 text-sm font-semibold">Full Name</label>
+<input class="w-full rounded-lg border border-slate-300 bg-white h-11 px-4 text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="e.g. Rahul Sharma" type="text"/>
 </div>
 <div class="flex flex-col gap-2">
-<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Official Mobile Number</label>
-<input class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 h-11 px-4 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="+91 00000 00000" type="tel"/>
+<label class="text-slate-900 text-sm font-semibold">Official Mobile Number</label>
+<input class="w-full rounded-lg border border-slate-300 bg-white h-11 px-4 text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="+91 00000 00000" type="tel"/>
 </div>
 </div>
 <div class="flex flex-col gap-2">
-<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Work Email Address</label>
+<label class="text-slate-900 text-sm font-semibold">Work Email Address</label>
 <div class="relative">
-<input class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 h-11 px-4 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="rahul@company.com" type="email"/>
+<input class="w-full rounded-lg border border-slate-300 bg-white h-11 px-4 text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="rahul@company.com" type="email"/>
 <span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 text-xl">mail</span>
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="flex flex-col gap-2">
-<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Reason for Request</label>
-<select class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 h-11 px-4 text-slate-900 dark:text-slate-100 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all">
+<label class="text-slate-900 text-sm font-semibold">Reason for Request</label>
+<select class="w-full rounded-lg border border-slate-300 bg-white h-11 px-4 text-slate-900 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all">
 <option disabled="" selected="" value="">Select department</option>
 <option value="billing">Billing &amp; Invoicing</option>
 <option value="inventory">Inventory Management</option>
@@ -84,21 +100,21 @@
 </select>
 </div>
 <div class="flex flex-col gap-2">
-<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Manager/Owner Email</label>
-<input class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 h-11 px-4 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="approver@company.com" type="email"/>
+<label class="text-slate-900 text-sm font-semibold">Manager/Owner Email</label>
+<input class="w-full rounded-lg border border-slate-300 bg-white h-11 px-4 text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="approver@company.com" type="email"/>
 </div>
 </div>
-<div class="pt-4 border-t border-slate-100 dark:border-slate-800">
+<div class="pt-4 border-t border-slate-100">
 <div class="flex flex-col gap-2">
-<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold flex items-center gap-2">
+<label class="text-slate-900 text-sm font-semibold flex items-center gap-2">
 <span class="material-symbols-outlined text-primary text-lg">store</span>
                                 Search for Business
                             </label>
 <div class="relative">
-<input class="w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/50 h-12 px-10 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all italic" placeholder="Search by GSTIN or Shop Name..." type="text"/>
+<input class="w-full rounded-lg border border-slate-300 bg-slate-50 h-12 px-10 text-slate-900 placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all italic" placeholder="Search by GSTIN or Shop Name..." type="text"/>
 <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
 </div>
-<p class="text-xs text-slate-500 dark:text-slate-400 italic">Linking the correct business ensures your request reaches the right administrator.</p>
+<p class="text-xs text-slate-500 italic">Linking the correct business ensures your request reaches the right administrator.</p>
 </div>
 </div>
 <div class="mt-10 space-y-4">
@@ -115,13 +131,13 @@
 </div>
 </form>
 </div>
-<div class="bg-slate-50 dark:bg-slate-800/50 p-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-center gap-3 text-xs text-slate-500 dark:text-slate-400 uppercase tracking-widest font-bold">
+<div class="bg-slate-50 p-4 border-t border-slate-200 flex items-center justify-center gap-3 text-xs text-slate-500 uppercase tracking-widest font-bold">
 <span class="material-symbols-outlined text-base text-green-600">verified_user</span>
 <span>Tier-4 Data Encryption Enabled</span>
 </div>
 </div>
 </main>
-<footer class="py-6 text-center text-slate-400 dark:text-slate-600 text-xs">
+<footer class="py-6 text-center text-slate-400 text-xs">
 <p>© 2024 GST Secure Compliance Automation. All rights reserved.</p>
 </footer>
 </div>

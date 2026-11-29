@@ -1,20 +1,57 @@
 <!DOCTYPE html>
 
-<html class="" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Revenue Loss Analytics</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#163e9c", "background-light": "#f6f6f8", "background-dark": "#111621"}, fontFamily: {display: "Inter"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}}}};</script>
+<script id="tailwind-config">
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
+        }
+      }
+    }
+  };
+</script>
 <style>
-        body { font-family: 'Inter', sans-serif; }
+        body { font-family: 'Sora', sans-serif; }
         .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<body class="bg-background-light text-slate-900 font-display">
 <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
 <!-- Top Navigation Bar -->
 <div class="flex flex-1 flex-col lg:flex-row">
@@ -24,11 +61,11 @@
 <!-- Hero Header Section -->
 <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
 <div>
-<h1 class="text-slate-900 dark:text-white text-3xl font-black leading-tight tracking-tight">Revenue Loss &amp; Leakage Tracker</h1>
-<p class="text-slate-500 dark:text-slate-400 text-lg">Real-time diagnostic of financial leaks and missed opportunities.</p>
+<h1 class="text-slate-900 text-3xl font-black leading-tight tracking-tight">Revenue Loss &amp; Leakage Tracker</h1>
+<p class="text-slate-500 text-lg">Real-time diagnostic of financial leaks and missed opportunities.</p>
 </div>
 <div class="flex gap-3">
-<button class="flex items-center gap-2 px-4 py-2 bg-slate-200 dark:bg-slate-800 rounded-lg text-sm font-semibold border border-slate-300 dark:border-slate-700">
+<button class="flex items-center gap-2 px-4 py-2 bg-slate-200 rounded-lg text-sm font-semibold border border-slate-300">
 <span class="material-symbols-outlined text-sm">download</span> Export Report
                     </button>
 <button class="flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-lg text-sm font-semibold shadow-lg shadow-primary/30">
@@ -37,18 +74,18 @@
 </div>
 </div>
 <!-- Primary Metric Card -->
-<div class="bg-white dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-xl p-8 flex flex-col md:flex-row justify-between items-center gap-6 shadow-sm">
+<div class="bg-white border border-slate-200 rounded-xl p-8 flex flex-col md:flex-row justify-between items-center gap-6 shadow-sm">
 <div class="flex flex-col gap-2">
-<h3 class="text-slate-500 dark:text-slate-400 text-sm font-semibold uppercase tracking-widest">Estimated Monthly Revenue Loss</h3>
+<h3 class="text-slate-500 text-sm font-semibold uppercase tracking-widest">Estimated Monthly Revenue Loss</h3>
 <div class="flex items-baseline gap-4">
-<span class="text-slate-900 dark:text-white text-5xl font-black tracking-tighter">$12,450.00</span>
+<span class="text-slate-900 text-5xl font-black tracking-tighter">$12,450.00</span>
 <span class="text-rose-500 bg-rose-500/10 px-2 py-1 rounded text-sm font-bold flex items-center gap-1">
 <span class="material-symbols-outlined text-xs">trending_up</span> +8.5%
                         </span>
 </div>
 <p class="text-slate-400 text-xs italic">Calculated based on the last 30 days of transactions &amp; inventory logs.</p>
 </div>
-<div class="h-24 w-full md:w-64 bg-slate-100 dark:bg-slate-900 rounded-lg overflow-hidden border border-slate-200 dark:border-slate-800">
+<div class="h-24 w-full md:w-64 bg-slate-100 rounded-lg overflow-hidden border border-slate-200">
 <!-- Simple representation of a mini chart -->
 <div class="flex items-end h-full px-2 gap-1 pb-2">
 <div class="bg-primary/40 w-full h-1/4 rounded-sm"></div>
@@ -64,7 +101,7 @@
 <!-- Detailed Breakdown Section -->
 <div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
 <!-- Card: Unpaid Invoices -->
-<div class="bg-white dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-xl p-6 flex flex-col justify-between">
+<div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
 <div>
 <div class="flex justify-between items-start mb-4">
 <div class="p-2 bg-blue-500/10 text-blue-500 rounded-lg">
@@ -72,16 +109,16 @@
 </div>
 <span class="text-rose-500 font-bold text-sm">Critical</span>
 </div>
-<h4 class="text-slate-900 dark:text-white text-lg font-bold mb-1">Unpaid Invoices</h4>
-<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Outstanding payments older than 30 days.</p>
-<p class="text-slate-900 dark:text-white text-2xl font-black mb-6">$8,120.00</p>
+<h4 class="text-slate-900 text-lg font-bold mb-1">Unpaid Invoices</h4>
+<p class="text-slate-500 text-sm mb-4">Outstanding payments older than 30 days.</p>
+<p class="text-slate-900 text-2xl font-black mb-6">$8,120.00</p>
 </div>
 <button class="w-full py-3 bg-primary text-white rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-primary/90 transition-all">
 <span class="material-symbols-outlined text-sm">mail</span> Nudge Vendors
                     </button>
 </div>
 <!-- Card: Inventory Wastage -->
-<div class="bg-white dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-xl p-6 flex flex-col justify-between">
+<div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
 <div>
 <div class="flex justify-between items-start mb-4">
 <div class="p-2 bg-orange-500/10 text-orange-500 rounded-lg">
@@ -89,16 +126,16 @@
 </div>
 <span class="text-orange-500 font-bold text-sm">High</span>
 </div>
-<h4 class="text-slate-900 dark:text-white text-lg font-bold mb-1">Inventory Wastage</h4>
-<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Damaged goods or expired stock value.</p>
-<p class="text-slate-900 dark:text-white text-2xl font-black mb-6">$3,450.00</p>
+<h4 class="text-slate-900 text-lg font-bold mb-1">Inventory Wastage</h4>
+<p class="text-slate-500 text-sm mb-4">Damaged goods or expired stock value.</p>
+<p class="text-slate-900 text-2xl font-black mb-6">$3,450.00</p>
 </div>
-<button class="w-full py-3 bg-slate-200 dark:bg-slate-700 text-slate-900 dark:text-white rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-slate-300 dark:hover:bg-slate-600 transition-all">
+<button class="w-full py-3 bg-slate-200 text-slate-900 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-slate-300 transition-all">
 <span class="material-symbols-outlined text-sm">edit_document</span> Record Damage
                     </button>
 </div>
 <!-- Card: Missed ITC -->
-<div class="bg-white dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-xl p-6 flex flex-col justify-between">
+<div class="bg-white border border-slate-200 rounded-xl p-6 flex flex-col justify-between">
 <div>
 <div class="flex justify-between items-start mb-4">
 <div class="p-2 bg-emerald-500/10 text-emerald-500 rounded-lg">
@@ -106,11 +143,11 @@
 </div>
 <span class="text-emerald-500 font-bold text-sm">Medium</span>
 </div>
-<h4 class="text-slate-900 dark:text-white text-lg font-bold mb-1">Missed Tax Credits</h4>
-<p class="text-slate-500 dark:text-slate-400 text-sm mb-4">Unclaimed input tax credits on expenses.</p>
-<p class="text-slate-900 dark:text-white text-2xl font-black mb-6">$880.00</p>
+<h4 class="text-slate-900 text-lg font-bold mb-1">Missed Tax Credits</h4>
+<p class="text-slate-500 text-sm mb-4">Unclaimed input tax credits on expenses.</p>
+<p class="text-slate-900 text-2xl font-black mb-6">$880.00</p>
 </div>
-<button class="w-full py-3 bg-slate-200 dark:bg-slate-700 text-slate-900 dark:text-white rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-slate-300 dark:hover:bg-slate-600 transition-all">
+<button class="w-full py-3 bg-slate-200 text-slate-900 rounded-lg font-bold flex items-center justify-center gap-2 hover:bg-slate-300 transition-all">
 <span class="material-symbols-outlined text-sm">attach_file</span> Upload Receipts
                     </button>
 </div>
@@ -118,11 +155,11 @@
 <!-- Pie Chart Section and Recent Transactions -->
 <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
 <!-- Wastage by Category (Visual Representation) -->
-<div class="bg-white dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-xl p-8">
-<h3 class="text-slate-900 dark:text-white text-xl font-bold mb-6">Wastage by Category</h3>
+<div class="bg-white border border-slate-200 rounded-xl p-8">
+<h3 class="text-slate-900 text-xl font-bold mb-6">Wastage by Category</h3>
 <div class="flex flex-col md:flex-row items-center justify-center gap-12">
 <!-- Custom CSS Pie Chart Placeholder -->
-<div class="relative h-48 w-48 rounded-full border-[20px] border-slate-200 dark:border-slate-700 flex items-center justify-center">
+<div class="relative h-48 w-48 rounded-full border-[20px] border-slate-200 flex items-center justify-center">
 <div class="absolute inset-0 rounded-full border-[20px] border-rose-500 border-l-transparent border-t-transparent border-r-transparent rotate-[145deg]"></div>
 <div class="absolute inset-0 rounded-full border-[20px] border-primary border-b-transparent border-l-transparent rotate-[45deg]"></div>
 <div class="flex flex-col items-center">
@@ -135,18 +172,18 @@
 <div class="flex items-center gap-3">
 <div class="w-3 h-3 rounded-full bg-rose-500"></div>
 <div class="flex flex-col">
-<span class="text-sm font-bold text-slate-900 dark:text-white">Perishables</span>
+<span class="text-sm font-bold text-slate-900">Perishables</span>
 <span class="text-xs text-slate-500">Food, Chemicals (68%)</span>
 </div>
 </div>
 <div class="flex items-center gap-3">
 <div class="w-3 h-3 rounded-full bg-primary"></div>
 <div class="flex flex-col">
-<span class="text-sm font-bold text-slate-900 dark:text-white">Non-perishables</span>
+<span class="text-sm font-bold text-slate-900">Non-perishables</span>
 <span class="text-xs text-slate-500">Packaging, Hardware (32%)</span>
 </div>
 </div>
-<div class="mt-2 pt-4 border-t border-slate-200 dark:border-slate-700">
+<div class="mt-2 pt-4 border-t border-slate-200">
 <p class="text-sm text-slate-500 leading-relaxed italic">
                                     "Significant loss detected in 'Cold Storage' unit. Check thermostat settings."
                                 </p>
@@ -155,34 +192,34 @@
 </div>
 </div>
 <!-- Top Leaking Vendors/Categories -->
-<div class="bg-white dark:bg-slate-800/40 border border-slate-200 dark:border-slate-700 rounded-xl p-8">
-<h3 class="text-slate-900 dark:text-white text-xl font-bold mb-6">Top Leakage Sources</h3>
+<div class="bg-white border border-slate-200 rounded-xl p-8">
+<h3 class="text-slate-900 text-xl font-bold mb-6">Top Leakage Sources</h3>
 <div class="flex flex-col gap-6">
-<div class="flex justify-between items-center p-4 bg-slate-50 dark:bg-slate-900/50 rounded-lg border-l-4 border-rose-500">
+<div class="flex justify-between items-center p-4 bg-slate-50 rounded-lg border-l-4 border-rose-500">
 <div class="flex gap-4 items-center">
-<div class="w-10 h-10 rounded bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-primary font-bold">SV</div>
+<div class="w-10 h-10 rounded bg-slate-200 flex items-center justify-center text-primary font-bold">SV</div>
 <div>
-<p class="text-slate-900 dark:text-white font-bold">Starlight Ventures</p>
+<p class="text-slate-900 font-bold">Starlight Ventures</p>
 <p class="text-slate-500 text-xs">Unpaid for 45 days</p>
 </div>
 </div>
 <p class="text-rose-500 font-bold">$4,200.00</p>
 </div>
-<div class="flex justify-between items-center p-4 bg-slate-50 dark:bg-slate-900/50 rounded-lg border-l-4 border-orange-500">
+<div class="flex justify-between items-center p-4 bg-slate-50 rounded-lg border-l-4 border-orange-500">
 <div class="flex gap-4 items-center">
-<div class="w-10 h-10 rounded bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-primary font-bold">FW</div>
+<div class="w-10 h-10 rounded bg-slate-200 flex items-center justify-center text-primary font-bold">FW</div>
 <div>
-<p class="text-slate-900 dark:text-white font-bold">FreshWare Logistics</p>
+<p class="text-slate-900 font-bold">FreshWare Logistics</p>
 <p class="text-slate-500 text-xs">Damaged on arrival</p>
 </div>
 </div>
 <p class="text-orange-500 font-bold">$1,150.00</p>
 </div>
-<div class="flex justify-between items-center p-4 bg-slate-50 dark:bg-slate-900/50 rounded-lg border-l-4 border-emerald-500">
+<div class="flex justify-between items-center p-4 bg-slate-50 rounded-lg border-l-4 border-emerald-500">
 <div class="flex gap-4 items-center">
-<div class="w-10 h-10 rounded bg-slate-200 dark:bg-slate-800 flex items-center justify-center text-primary font-bold">TX</div>
+<div class="w-10 h-10 rounded bg-slate-200 flex items-center justify-center text-primary font-bold">TX</div>
 <div>
-<p class="text-slate-900 dark:text-white font-bold">Corporate Supplies</p>
+<p class="text-slate-900 font-bold">Corporate Supplies</p>
 <p class="text-slate-500 text-xs">Missed GST Credit</p>
 </div>
 </div>
@@ -199,7 +236,7 @@
 </div>
 <div>
 <h4 class="text-primary font-bold">Proactive Insight</h4>
-<p class="text-slate-700 dark:text-slate-300 text-sm">Automating your vendor follow-ups could recover up to <span class="font-bold">$5,000</span> this month.</p>
+<p class="text-slate-700 text-sm">Automating your vendor follow-ups could recover up to <span class="font-bold">$5,000</span> this month.</p>
 </div>
 </div>
 <button class="bg-primary text-white px-8 py-3 rounded-lg font-bold shadow-lg shadow-primary/40 hover:scale-[1.02] transition-transform">

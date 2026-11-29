@@ -1,71 +1,85 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>AI Loan Assistant Dashboard</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#114cd4",
-                        "accent-gold": "#d4af37",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#101622",
-                    },
-                    fontFamily: {
-                        "display": ["Inter", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
-<main class="flex-1 flex flex-col lg:flex-row max-w-[1440px] mx-auto w-full px-6 lg:px-20 py-8 gap-8">
+<main class="flex-1 flex flex-col lg:flex-row max-w-[1440px] mx-auto w-full px-6 lg:px-6 py-8 gap-8">
 <div class="flex-1 flex flex-col gap-8">
-<section class="bg-white dark:bg-slate-900 rounded-2xl p-6 lg:p-8 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden relative">
+<section class="bg-white rounded-2xl p-6 lg:p-8 border border-slate-200 shadow-sm overflow-hidden relative">
 <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -mr-32 -mt-32"></div>
 <div class="relative flex flex-col lg:flex-row items-center gap-8">
 <div class="relative flex items-center justify-center size-40 lg:size-48">
 <svg class="size-full transform -rotate-90">
-<circle class="text-slate-100 dark:text-slate-800" cx="50%" cy="50%" fill="transparent" r="45%" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-slate-100" cx="50%" cy="50%" fill="transparent" r="45%" stroke="currentColor" stroke-width="12"></circle>
 <circle class="text-primary" cx="50%" cy="50%" fill="transparent" r="45%" stroke="currentColor" stroke-dasharray="283" stroke-dashoffset="51" stroke-linecap="round" stroke-width="12"></circle>
 </svg>
 <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
-<span class="text-4xl lg:text-5xl font-black text-slate-900 dark:text-white">82</span>
+<span class="text-4xl lg:text-5xl font-black text-slate-900">82</span>
 <span class="text-xs font-bold text-slate-500 uppercase">Readiness</span>
 </div>
 </div>
 <div class="flex-1 text-center lg:text-left">
-<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 text-xs font-bold mb-4">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-bold mb-4">
 <span class="material-symbols-outlined text-sm">trending_up</span>
                                     Excellent Standing
                                 </div>
-<h1 class="text-2xl lg:text-3xl font-bold text-slate-900 dark:text-white mb-2 tracking-tight">AI Loan Assistant</h1>
-<p class="text-slate-600 dark:text-slate-400 text-sm max-w-xl leading-relaxed">
+<h1 class="text-2xl lg:text-3xl font-bold text-slate-900 mb-2 tracking-tight">AI Loan Assistant</h1>
+<p class="text-slate-600 text-sm max-w-xl leading-relaxed">
                                     Based on your GST filings and consistent cash flow of the last 6 months, you are highly eligible for government-backed credit schemes with lower interest rates.
                                 </p>
 <div class="flex flex-wrap gap-4 mt-6">
-<div class="px-4 py-2 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-lg">
+<div class="px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg">
 <p class="text-[10px] uppercase font-bold text-slate-500">Eligible Limit</p>
 <p class="text-lg font-bold text-primary">₹45.00 Lakh</p>
 </div>
-<div class="px-4 py-2 bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 rounded-lg">
+<div class="px-4 py-2 bg-slate-50 border border-slate-200 rounded-lg">
 <p class="text-[10px] uppercase font-bold text-slate-500">Best Rate</p>
 <p class="text-lg font-bold text-primary">8.5% p.a.</p>
 </div>
@@ -74,7 +88,7 @@
 </div>
 </section>
 <div class="flex items-center justify-between">
-<h3 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<h3 class="text-xl font-bold text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">target</span>
                             Matching Loan Schemes
                         </h3>
@@ -83,19 +97,19 @@
 </div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-<div class="group bg-white dark:bg-slate-900 border-2 border-primary/20 hover:border-primary rounded-2xl p-6 transition-all shadow-sm flex flex-col relative">
+<div class="group bg-white border-2 border-primary/20 hover:border-primary rounded-2xl p-6 transition-all shadow-sm flex flex-col relative">
 <div class="absolute top-4 right-4 bg-primary/10 text-primary text-[10px] font-black px-2 py-1 rounded uppercase">95% Match</div>
 <div class="size-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
 <span class="material-symbols-outlined">storefront</span>
 </div>
-<h4 class="text-lg font-bold text-slate-900 dark:text-white mb-1">Mudra Loan</h4>
+<h4 class="text-lg font-bold text-slate-900 mb-1">Mudra Loan</h4>
 <p class="text-xs text-slate-500 mb-6">Pradhan Mantri Mudra Yojana</p>
 <div class="space-y-4 mb-6">
-<div class="flex justify-between items-end border-b border-slate-100 dark:border-slate-800 pb-2">
+<div class="flex justify-between items-end border-b border-slate-100 pb-2">
 <span class="text-xs text-slate-500">Max Amount</span>
 <span class="text-sm font-bold">₹10 Lakh</span>
 </div>
-<div class="flex justify-between items-end border-b border-slate-100 dark:border-slate-800 pb-2">
+<div class="flex justify-between items-end border-b border-slate-100 pb-2">
 <span class="text-xs text-slate-500">Interest Rate</span>
 <span class="text-sm font-bold">8.50% - 12%</span>
 </div>
@@ -103,26 +117,26 @@
 <div class="bg-primary/5 rounded-lg p-3 mb-6">
 <div class="flex items-start gap-2">
 <span class="material-symbols-outlined text-primary text-lg">info</span>
-<p class="text-xs text-slate-700 dark:text-slate-300 leading-tight">
+<p class="text-xs text-slate-700 leading-tight">
 <span class="font-bold">AI Insight:</span> Your 100% GSTR-3B compliance on-time makes you a Shishu category priority.
                                     </p>
 </div>
 </div>
 <button class="w-full bg-primary text-white py-3 rounded-xl font-bold text-sm hover:opacity-90 transition-opacity mt-auto">Apply Now</button>
 </div>
-<div class="group bg-white dark:bg-slate-900 border-2 border-accent-gold/20 hover:border-accent-gold rounded-2xl p-6 transition-all shadow-sm flex flex-col relative">
+<div class="group bg-white border-2 border-accent-gold/20 hover:border-accent-gold rounded-2xl p-6 transition-all shadow-sm flex flex-col relative">
 <div class="absolute top-4 right-4 bg-accent-gold/10 text-accent-gold text-[10px] font-black px-2 py-1 rounded uppercase">88% Match</div>
 <div class="size-12 bg-accent-gold/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-accent-gold group-hover:text-white transition-colors">
 <span class="material-symbols-outlined">security</span>
 </div>
-<h4 class="text-lg font-bold text-slate-900 dark:text-white mb-1">CGTMSE</h4>
+<h4 class="text-lg font-bold text-slate-900 mb-1">CGTMSE</h4>
 <p class="text-xs text-slate-500 mb-6">Collateral Free Loan</p>
 <div class="space-y-4 mb-6">
-<div class="flex justify-between items-end border-b border-slate-100 dark:border-slate-800 pb-2">
+<div class="flex justify-between items-end border-b border-slate-100 pb-2">
 <span class="text-xs text-slate-500">Max Amount</span>
 <span class="text-sm font-bold">₹2 Crore</span>
 </div>
-<div class="flex justify-between items-end border-b border-slate-100 dark:border-slate-800 pb-2">
+<div class="flex justify-between items-end border-b border-slate-100 pb-2">
 <span class="text-xs text-slate-500">Interest Rate</span>
 <span class="text-sm font-bold">From 9.25%</span>
 </div>
@@ -130,39 +144,39 @@
 <div class="bg-accent-gold/5 rounded-lg p-3 mb-6">
 <div class="flex items-start gap-2">
 <span class="material-symbols-outlined text-accent-gold text-lg">psychology</span>
-<p class="text-xs text-slate-700 dark:text-slate-300 leading-tight">
+<p class="text-xs text-slate-700 leading-tight">
 <span class="font-bold">AI Insight:</span> Recommended for your factory expansion based on last quarter's 20% growth.
                                     </p>
 </div>
 </div>
 <button class="w-full bg-accent-gold text-white py-3 rounded-xl font-bold text-sm hover:opacity-90 transition-opacity mt-auto">Request Callback</button>
 </div>
-<div class="group bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary/50 rounded-2xl p-6 transition-all shadow-sm flex flex-col relative">
-<div class="absolute top-4 right-4 bg-slate-100 dark:bg-slate-800 text-slate-500 text-[10px] font-black px-2 py-1 rounded uppercase">72% Match</div>
-<div class="size-12 bg-slate-100 dark:bg-slate-800 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
+<div class="group bg-white border border-slate-200 hover:border-primary/50 rounded-2xl p-6 transition-all shadow-sm flex flex-col relative">
+<div class="absolute top-4 right-4 bg-slate-100 text-slate-500 text-[10px] font-black px-2 py-1 rounded uppercase">72% Match</div>
+<div class="size-12 bg-slate-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary/10 group-hover:text-primary transition-colors">
 <span class="material-symbols-outlined">rocket_launch</span>
 </div>
-<h4 class="text-lg font-bold text-slate-900 dark:text-white mb-1">PMEGP</h4>
+<h4 class="text-lg font-bold text-slate-900 mb-1">PMEGP</h4>
 <p class="text-xs text-slate-500 mb-6">Employment Generation</p>
 <div class="space-y-4 mb-6">
-<div class="flex justify-between items-end border-b border-slate-100 dark:border-slate-800 pb-2">
+<div class="flex justify-between items-end border-b border-slate-100 pb-2">
 <span class="text-xs text-slate-500">Max Amount</span>
 <span class="text-sm font-bold">₹50 Lakh</span>
 </div>
-<div class="flex justify-between items-end border-b border-slate-100 dark:border-slate-800 pb-2">
+<div class="flex justify-between items-end border-b border-slate-100 pb-2">
 <span class="text-xs text-slate-500">Interest Rate</span>
 <span class="text-sm font-bold">Subsidized (15-35%)</span>
 </div>
 </div>
-<div class="bg-slate-50 dark:bg-slate-800/50 rounded-lg p-3 mb-6">
+<div class="bg-slate-50 rounded-lg p-3 mb-6">
 <div class="flex items-start gap-2">
 <span class="material-symbols-outlined text-slate-400 text-lg">lightbulb</span>
-<p class="text-xs text-slate-700 dark:text-slate-300 leading-tight">
+<p class="text-xs text-slate-700 leading-tight">
 <span class="font-bold">AI Insight:</span> Requires verification of your UDYAM registration for subsidy eligibility.
                                     </p>
 </div>
 </div>
-<button class="w-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 py-3 rounded-xl font-bold text-sm hover:bg-slate-200 transition-colors mt-auto">Check Eligibility</button>
+<button class="w-full bg-slate-100 text-slate-700 py-3 rounded-xl font-bold text-sm hover:bg-slate-200 transition-colors mt-auto">Check Eligibility</button>
 </div>
 </div>
 <div class="bg-primary/5 border border-primary/20 rounded-2xl p-6">
@@ -171,10 +185,10 @@
 <span class="material-symbols-outlined text-3xl">chat_bubble</span>
 </div>
 <div class="flex-1 text-center lg:text-left">
-<h4 class="text-lg font-bold text-slate-900 dark:text-white">Need a customized financing plan?</h4>
-<p class="text-sm text-slate-600 dark:text-slate-400">Our AI assistant can build a multi-scheme bridge loan plan specifically for your upcoming inventory cycle.</p>
+<h4 class="text-lg font-bold text-slate-900">Need a customized financing plan?</h4>
+<p class="text-sm text-slate-600">Our AI assistant can build a multi-scheme bridge loan plan specifically for your upcoming inventory cycle.</p>
 </div>
-<button class="px-8 py-3 bg-white dark:bg-slate-800 border-2 border-primary text-primary font-bold rounded-xl hover:bg-primary hover:text-white transition-all">Talk to AI Assistant</button>
+<button class="px-8 py-3 bg-white border-2 border-primary text-primary font-bold rounded-xl hover:bg-primary hover:text-white transition-all">Talk to AI Assistant</button>
 </div>
 </div>
 </div>

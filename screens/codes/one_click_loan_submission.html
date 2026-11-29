@@ -1,42 +1,57 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>One-Click Loan Submission</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#163e9c",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Inter", "sans-serif"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style>
-        body { font-family: 'Inter', sans-serif; }
+        body { font-family: 'Sora', sans-serif; }
         .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<body class="bg-background-light text-slate-900 font-display">
 <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <!-- Top Navigation -->
@@ -44,30 +59,30 @@
 <div class="layout-content-container flex flex-col max-w-[1024px] flex-1 px-4 sm:px-10">
 <!-- Breadcrumbs -->
 <nav class="flex items-center gap-2 mb-6">
-<a class="text-slate-500 dark:text-slate-400 text-sm font-medium hover:text-primary" href="#">Loans Dashboard</a>
+<a class="text-slate-500 text-sm font-medium hover:text-primary" href="#">Loans Dashboard</a>
 <span class="material-symbols-outlined text-sm text-slate-400">chevron_right</span>
-<span class="text-slate-900 dark:text-white text-sm font-semibold">One-Click Mudra Loan Submission</span>
+<span class="text-slate-900 text-sm font-semibold">One-Click Mudra Loan Submission</span>
 </nav>
 <!-- Header Section -->
-<div class="bg-white dark:bg-slate-900 rounded-xl p-6 border border-slate-200 dark:border-slate-800 mb-8 shadow-sm">
+<div class="bg-white rounded-xl p-6 border border-slate-200 mb-8 shadow-sm">
 <div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
 <div class="flex flex-col gap-2">
-<div class="flex items-center gap-2 px-3 py-1 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-bold rounded-full w-fit">
+<div class="flex items-center gap-2 px-3 py-1 bg-green-100 text-green-700 text-xs font-bold rounded-full w-fit">
 <span class="material-symbols-outlined text-sm">verified</span> Verified Pre-Approval
                             </div>
-<h1 class="text-slate-900 dark:text-white text-3xl font-extrabold tracking-tight">Mudra Loan - ₹10,00,000</h1>
-<p class="text-slate-500 dark:text-slate-400 text-base flex items-center gap-2">
+<h1 class="text-slate-900 text-3xl font-extrabold tracking-tight">Mudra Loan - ₹10,00,000</h1>
+<p class="text-slate-500 text-base flex items-center gap-2">
 <span class="material-symbols-outlined text-xl">account_balance</span> Partner: State Bank of India (SBI)
                             </p>
 </div>
-<div class="flex items-center gap-4 bg-primary/5 dark:bg-primary/10 p-4 rounded-lg border border-primary/20">
+<div class="flex items-center gap-4 bg-primary/5 p-4 rounded-lg border border-primary/20">
 <div class="text-right">
-<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-wider">Interest Rate</p>
+<p class="text-xs text-slate-500 uppercase font-bold tracking-wider">Interest Rate</p>
 <p class="text-xl font-black text-primary">8.5% p.a.</p>
 </div>
 <div class="h-10 w-px bg-primary/20"></div>
 <div class="text-right">
-<p class="text-xs text-slate-500 dark:text-slate-400 uppercase font-bold tracking-wider">Tenure</p>
+<p class="text-xs text-slate-500 uppercase font-bold tracking-wider">Tenure</p>
 <p class="text-xl font-black text-primary">60 Months</p>
 </div>
 </div>
@@ -77,9 +92,9 @@
 <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
 <!-- Form Details -->
 <div class="lg:col-span-2 space-y-6">
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
-<div class="px-6 py-4 border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 flex items-center justify-between">
-<h3 class="font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
+<div class="px-6 py-4 border-b border-slate-200 bg-slate-50 flex items-center justify-between">
+<h3 class="font-bold text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">fact_check</span>
                                     Application Review
                                 </h3>
@@ -88,57 +103,57 @@
 <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-8">
 <div class="space-y-1">
 <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Business Legal Name</p>
-<p class="text-slate-900 dark:text-white font-semibold">Acme Solutions Tech Private Limited</p>
+<p class="text-slate-900 font-semibold">Acme Solutions Tech Private Limited</p>
 </div>
 <div class="space-y-1">
 <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">GSTIN Number</p>
-<p class="text-slate-900 dark:text-white font-mono font-semibold">27AAAAA0000A1Z5</p>
+<p class="text-slate-900 font-mono font-semibold">27AAAAA0000A1Z5</p>
 </div>
 <div class="space-y-1">
 <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Udyam Registration</p>
-<p class="text-slate-900 dark:text-white font-semibold">UDYAM-MH-01-1234567</p>
+<p class="text-slate-900 font-semibold">UDYAM-MH-01-1234567</p>
 </div>
 <div class="space-y-1">
 <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Entity PAN</p>
-<p class="text-slate-900 dark:text-white font-mono font-semibold">ABCDE1234F</p>
+<p class="text-slate-900 font-mono font-semibold">ABCDE1234F</p>
 </div>
 <div class="space-y-1">
 <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Annual Turnover (FY 23-24)</p>
-<p class="text-slate-900 dark:text-white font-semibold">₹1,24,50,000</p>
+<p class="text-slate-900 font-semibold">₹1,24,50,000</p>
 </div>
 <div class="space-y-1">
 <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">Repayment Bank Account</p>
-<p class="text-slate-900 dark:text-white font-semibold">SBI - XXXX-XXXX-8901</p>
+<p class="text-slate-900 font-semibold">SBI - XXXX-XXXX-8901</p>
 </div>
 </div>
-<div class="p-6 bg-slate-50 dark:bg-slate-800/30 border-t border-slate-200 dark:border-slate-800">
+<div class="p-6 bg-slate-50 border-t border-slate-200">
 <label class="flex items-start gap-4 cursor-pointer">
 <div class="relative flex items-center h-6">
 <input checked="" class="h-5 w-5 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
 </div>
 <div class="flex flex-col">
-<span class="text-sm font-bold text-slate-900 dark:text-white">Consent for Bank API Access</span>
-<span class="text-xs text-slate-500 dark:text-slate-400">I hereby authorize GST &amp; Compliance Pro to securely share my GST, Udyam, and Banking history with SBI for loan processing via India Stack APIs.</span>
+<span class="text-sm font-bold text-slate-900">Consent for Bank API Access</span>
+<span class="text-xs text-slate-500">I hereby authorize GST &amp; Compliance Pro to securely share my GST, Udyam, and Banking history with SBI for loan processing via India Stack APIs.</span>
 </div>
 </label>
 </div>
 </div>
 <!-- Live Application Tracker -->
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
-<h3 class="font-bold text-slate-900 dark:text-white mb-6 flex items-center gap-2">
+<div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+<h3 class="font-bold text-slate-900 mb-6 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">analytics</span>
                                 Live Application Tracker
                             </h3>
 <div class="relative">
 <!-- Connection Line -->
-<div class="absolute left-4 top-0 h-full w-0.5 bg-slate-100 dark:bg-slate-800"></div>
+<div class="absolute left-4 top-0 h-full w-0.5 bg-slate-100"></div>
 <div class="space-y-8 relative">
 <div class="flex gap-4 items-center">
 <div class="z-10 flex size-8 items-center justify-center rounded-full bg-green-500 text-white">
 <span class="material-symbols-outlined text-sm">check</span>
 </div>
 <div>
-<p class="text-sm font-bold text-slate-900 dark:text-white">Data Synced</p>
+<p class="text-sm font-bold text-slate-900">Data Synced</p>
 <p class="text-xs text-slate-500">GST and Udyam data successfully retrieved via API</p>
 </div>
 </div>
@@ -147,7 +162,7 @@
 <span class="material-symbols-outlined text-sm">check</span>
 </div>
 <div>
-<p class="text-sm font-bold text-slate-900 dark:text-white">Documents Verified</p>
+<p class="text-sm font-bold text-slate-900">Documents Verified</p>
 <p class="text-xs text-slate-500">KYC and PAN authenticity confirmed by NSDL</p>
 </div>
 </div>
@@ -206,37 +221,37 @@
                                     </p>
 </div>
 </div>
-<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 shadow-sm">
+<div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
 <h5 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-4">Why use API submission?</h5>
 <div class="space-y-4">
 <div class="flex gap-3">
 <span class="material-symbols-outlined text-green-500 text-lg">speed</span>
-<p class="text-xs text-slate-600 dark:text-slate-400">10x faster processing than manual document submission.</p>
+<p class="text-xs text-slate-600">10x faster processing than manual document submission.</p>
 </div>
 <div class="flex gap-3">
 <span class="material-symbols-outlined text-green-500 text-lg">shield</span>
-<p class="text-xs text-slate-600 dark:text-slate-400">Zero data tampering risk. Direct bank-to-GST portal sync.</p>
+<p class="text-xs text-slate-600">Zero data tampering risk. Direct bank-to-GST portal sync.</p>
 </div>
 <div class="flex gap-3">
 <span class="material-symbols-outlined text-green-500 text-lg">account_balance_wallet</span>
-<p class="text-xs text-slate-600 dark:text-slate-400">Higher approval chances with verified compliance history.</p>
+<p class="text-xs text-slate-600">Higher approval chances with verified compliance history.</p>
 </div>
 </div>
 </div>
-<button class="w-full border-2 border-slate-200 dark:border-slate-800 text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 py-3 rounded-xl font-bold text-sm transition-colors">
+<button class="w-full border-2 border-slate-200 text-slate-500 hover:bg-slate-50 py-3 rounded-xl font-bold text-sm transition-colors">
                                 Save as Draft
                             </button>
 </div>
 </div>
 </div>
 <!-- Trust Footer -->
-<div class="mt-12 py-8 border-t border-slate-200 dark:border-slate-800 flex flex-col md:flex-row items-center justify-between gap-6 opacity-60">
+<div class="mt-12 py-8 border-t border-slate-200 flex flex-col md:flex-row items-center justify-between gap-6 opacity-60">
 <div class="flex items-center gap-8">
 <img alt="Partner Logo 1" class="h-6 grayscale" data-alt="Official partner bank or government portal logo placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMCqp5J3J87srj1LMbg_mMRoMBL5MgLcoU6JPJ95V9s33mG0ZWkpi2knWVsSuiMc_u1kwpHxrx18MOs-Uf6FfIDSTg1PRU99mkJLp7s3XjvwRwSZKM6Q4pF_MtzN_sakSxWi9Z5J2xVzkGpNYQETMYtUXFYSRRk89KQ54KUn5NlnizM_-zwAsxS16o0daiQDK_4WH4oVOcE8gwEUCWjohmKklREDVUgdyi3rYHKNGmdnODvMeouLAvxxgecIYiv10isOjJaYFRSg"/>
 <img alt="Partner Logo 2" class="h-6 grayscale" data-alt="Secure payment or API provider logo placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJNbU9BCjCLYDJP2_k1Obmwzt3fzr_Mym54uJEBkbs-ZYLtE7Fi7VUonGEzP3WxHsIiz7FFuqkc-9XfayEx2-NwNl0Xhp3CP2NIwyl4v74SXrevSxCecWZWy984-K7apYzHorYL4lPRufKrzDSY4IBLdz60lRraG8C2yY1CTmH-orZ6kXYp1Vh9P5F627xvkTG04l0W3NgYefAUw0GkN7_DQnUAqh9XQFkI8Sv-U9act10hBZxvl9THYw0C2LKm0J6NZWSpxmx6Q"/>
 <img alt="Partner Logo 3" class="h-6 grayscale" data-alt="Compliance and regulation body logo placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJv_aNcQwFjzPgqfArXFdiDNHGksjhv_XuaB0fNltQIDXQPP9YNMCYRW1564D6FPO1f7YNhD7Oh929uiZOIKbeC0Kkpj9QluDOjU31YGmp_4lXp41uYEixSBElKpXiBBlGF_rxsk__nSKJyW7NyYF3QqnrGojcGkdUD1QQQ263GdJ-XPzdQOYm8pWrTs_zZfvWgveqVZ8CdV_y5pE32CMsv7OjO7QQ2mZx0-YVR1rcsop5hp5tqZV95tw8waV0aJ4qKdfrLg36FQ"/>
 </div>
-<div class="text-xs text-slate-500 dark:text-slate-400 flex items-center gap-2">
+<div class="text-xs text-slate-500 flex items-center gap-2">
 <span class="material-symbols-outlined text-sm">security</span>
                         256-bit AES Encryption Secure | Certified by Digilocker &amp; India Stack
                     </div>

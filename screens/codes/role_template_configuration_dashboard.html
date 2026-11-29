@@ -1,33 +1,53 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Role Template Configuration Dashboard</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#137fec",
-                        "background-light": "#f6f7f8",
-                        "background-dark": "#101922",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="relative flex flex-col">
 <!-- TopNavBar -->
 <main class="max-w-[1440px] mx-auto w-full flex gap-0 min-h-[calc(100vh-64px)]">
@@ -35,15 +55,15 @@
 <!-- Main Content Area -->
 <div class="flex-1 flex flex-col overflow-hidden">
 <!-- Page Header -->
-<div class="p-8 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex justify-between items-end">
+<div class="p-8 border-b border-slate-200 bg-white flex justify-between items-end">
 <div>
 <nav class="flex items-center gap-2 text-xs text-slate-400 mb-2">
 <span>Settings</span>
 <span class="material-symbols-outlined text-xs">chevron_right</span>
-<span class="text-slate-600 dark:text-slate-300">User Roles</span>
+<span class="text-slate-600">User Roles</span>
 </nav>
-<h1 class="text-3xl font-black text-slate-900 dark:text-white tracking-tight">Role Templates</h1>
-<p class="text-slate-500 dark:text-slate-400 mt-1">Configure pre-set access levels for your organization's standard positions.</p>
+<h1 class="text-3xl font-black text-slate-900 tracking-tight">Role Templates</h1>
+<p class="text-slate-500 mt-1">Configure pre-set access levels for your organization's standard positions.</p>
 </div>
 <button class="bg-primary hover:bg-primary/90 text-white font-bold py-2.5 px-6 rounded-lg flex items-center gap-2 transition-all">
 <span class="material-symbols-outlined">add</span>
@@ -53,191 +73,191 @@
 <!-- Three Panel Layout -->
 <div class="flex-1 flex overflow-hidden">
 <!-- Roles List (Left) -->
-<div class="w-80 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-y-auto">
-<div class="p-4 border-b border-slate-100 dark:border-slate-800">
-<div class="flex gap-4 border-b border-slate-100 dark:border-slate-800">
+<div class="w-80 border-r border-slate-200 bg-white overflow-y-auto">
+<div class="p-4 border-b border-slate-100">
+<div class="flex gap-4 border-b border-slate-100">
 <button class="pb-3 text-sm font-bold border-b-2 border-primary text-primary">Templates</button>
 <button class="pb-3 text-sm font-medium text-slate-400 hover:text-slate-600">Custom Roles</button>
 </div>
 </div>
 <div class="p-2 space-y-1">
-<button class="w-full text-left p-4 rounded-lg flex items-start gap-4 hover:bg-slate-50 dark:hover:bg-slate-800 group transition-colors">
+<button class="w-full text-left p-4 rounded-lg flex items-start gap-4 hover:bg-slate-50 group transition-colors">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">admin_panel_settings</span>
 <div>
-<h4 class="text-sm font-bold text-slate-900 dark:text-white">Owner (Default)</h4>
+<h4 class="text-sm font-bold text-slate-900">Owner (Default)</h4>
 <p class="text-xs text-slate-500 line-clamp-1">Full access to all modules and settings</p>
 </div>
 </button>
-<button class="w-full text-left p-4 rounded-lg flex items-start gap-4 hover:bg-slate-50 dark:hover:bg-slate-800 group transition-colors">
+<button class="w-full text-left p-4 rounded-lg flex items-start gap-4 hover:bg-slate-50 group transition-colors">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">manage_accounts</span>
 <div>
-<h4 class="text-sm font-bold text-slate-900 dark:text-white">Manager</h4>
+<h4 class="text-sm font-bold text-slate-900">Manager</h4>
 <p class="text-xs text-slate-500 line-clamp-1">Manage staff and view all reports</p>
 </div>
 </button>
 <button class="w-full text-left p-4 rounded-lg flex items-start gap-4 bg-primary/5 border border-primary/20 group">
 <span class="material-symbols-outlined text-primary">receipt_long</span>
 <div>
-<h4 class="text-sm font-bold text-slate-900 dark:text-white">Billing Staff</h4>
+<h4 class="text-sm font-bold text-slate-900">Billing Staff</h4>
 <p class="text-xs text-slate-500 line-clamp-1">Can only issue invoices and view receipts</p>
 </div>
 </button>
-<button class="w-full text-left p-4 rounded-lg flex items-start gap-4 hover:bg-slate-50 dark:hover:bg-slate-800 group transition-colors">
+<button class="w-full text-left p-4 rounded-lg flex items-start gap-4 hover:bg-slate-50 group transition-colors">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">inventory_2</span>
 <div>
-<h4 class="text-sm font-bold text-slate-900 dark:text-white">Inventory Clerk</h4>
+<h4 class="text-sm font-bold text-slate-900">Inventory Clerk</h4>
 <p class="text-xs text-slate-500 line-clamp-1">Update stock levels and view warehouse data</p>
 </div>
 </button>
-<button class="w-full text-left p-4 rounded-lg flex items-start gap-4 hover:bg-slate-50 dark:hover:bg-slate-800 group transition-colors">
+<button class="w-full text-left p-4 rounded-lg flex items-start gap-4 hover:bg-slate-50 group transition-colors">
 <span class="material-symbols-outlined text-slate-400 group-hover:text-primary">point_of_sale</span>
 <div>
-<h4 class="text-sm font-bold text-slate-900 dark:text-white">Sales Associate</h4>
+<h4 class="text-sm font-bold text-slate-900">Sales Associate</h4>
 <p class="text-xs text-slate-500 line-clamp-1">Create quotes and view customer contact info</p>
 </div>
 </button>
 </div>
 </div>
 <!-- Permissions Config (Center/Right) -->
-<div class="flex-1 bg-background-light dark:bg-background-dark p-8 overflow-y-auto">
+<div class="flex-1 bg-background-light p-8 overflow-y-auto">
 <div class="max-w-4xl mx-auto space-y-6">
 <!-- Role Summary Card -->
-<div class="bg-white dark:bg-slate-900 rounded-xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
 <div class="flex justify-between items-start mb-4">
 <div class="flex items-center gap-3">
 <div class="bg-primary/10 p-2 rounded-lg">
 <span class="material-symbols-outlined text-primary">receipt_long</span>
 </div>
 <div>
-<h2 class="text-xl font-bold text-slate-900 dark:text-white">Billing Staff Template</h2>
+<h2 class="text-xl font-bold text-slate-900">Billing Staff Template</h2>
 <p class="text-sm text-slate-500">Access level: <span class="text-primary font-semibold">Limited</span></p>
 </div>
 </div>
-<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
+<button class="text-slate-400 hover:text-slate-600">
 <span class="material-symbols-outlined">edit</span>
 </button>
 </div>
-<div class="bg-slate-50 dark:bg-slate-800 p-4 rounded-lg">
-<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-<strong class="text-slate-900 dark:text-slate-200">Responsibilities:</strong> Billing Staff are responsible for operational financial duties including generating invoices, managing payment records, and issuing receipts to customers. They do not have access to tax filing or inventory management.
+<div class="bg-slate-50 p-4 rounded-lg">
+<p class="text-sm text-slate-600 leading-relaxed">
+<strong class="text-slate-900">Responsibilities:</strong> Billing Staff are responsible for operational financial duties including generating invoices, managing payment records, and issuing receipts to customers. They do not have access to tax filing or inventory management.
                                     </p>
 </div>
 </div>
 <!-- Permissions Grid -->
-<h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">verified_user</span>
                                 Template Permissions
                             </h3>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <!-- Sales Permissions -->
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
-<div class="bg-slate-50 dark:bg-slate-800 px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
-<span class="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+<div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+<div class="bg-slate-50 px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+<span class="font-bold text-sm text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-blue-500">trending_up</span> Sales
                                         </span>
-<span class="text-[10px] bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 font-bold px-2 py-0.5 rounded uppercase">Full Access</span>
+<span class="text-[10px] bg-[#FEF2F2] text-[#D92027] font-bold px-2 py-0.5 rounded uppercase">Full Access</span>
 </div>
 <div class="p-6 space-y-4">
 <div class="flex items-center justify-between">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Create &amp; Edit Invoices</label>
+<label class="text-sm font-medium text-slate-700">Create &amp; Edit Invoices</label>
 <div class="relative inline-flex items-center cursor-pointer">
 <div class="w-11 h-6 bg-primary rounded-full"></div>
 <div class="absolute left-6 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 <div class="flex items-center justify-between">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Issue Receipts</label>
+<label class="text-sm font-medium text-slate-700">Issue Receipts</label>
 <div class="relative inline-flex items-center cursor-pointer">
 <div class="w-11 h-6 bg-primary rounded-full"></div>
 <div class="absolute left-6 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 <div class="flex items-center justify-between opacity-50">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Delete Records</label>
+<label class="text-sm font-medium text-slate-700">Delete Records</label>
 <div class="relative inline-flex items-center cursor-not-allowed">
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+<div class="w-11 h-6 bg-slate-200 rounded-full"></div>
 <div class="absolute left-1 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 </div>
 </div>
 <!-- Finance Permissions -->
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
-<div class="bg-slate-50 dark:bg-slate-800 px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
-<span class="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+<div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+<div class="bg-slate-50 px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+<span class="font-bold text-sm text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-green-500">payments</span> Finance
                                         </span>
-<span class="text-[10px] bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-400 font-bold px-2 py-0.5 rounded uppercase">Partial</span>
+<span class="text-[10px] bg-slate-100 text-slate-700 font-bold px-2 py-0.5 rounded uppercase">Partial</span>
 </div>
 <div class="p-6 space-y-4">
 <div class="flex items-center justify-between">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">View Transactions</label>
+<label class="text-sm font-medium text-slate-700">View Transactions</label>
 <div class="relative inline-flex items-center cursor-pointer">
 <div class="w-11 h-6 bg-primary rounded-full"></div>
 <div class="absolute left-6 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 <div class="flex items-center justify-between opacity-50">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Manage Bank Accounts</label>
+<label class="text-sm font-medium text-slate-700">Manage Bank Accounts</label>
 <div class="relative inline-flex items-center cursor-not-allowed">
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+<div class="w-11 h-6 bg-slate-200 rounded-full"></div>
 <div class="absolute left-1 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 <div class="flex items-center justify-between opacity-50">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Payroll Processing</label>
+<label class="text-sm font-medium text-slate-700">Payroll Processing</label>
 <div class="relative inline-flex items-center cursor-not-allowed">
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+<div class="w-11 h-6 bg-slate-200 rounded-full"></div>
 <div class="absolute left-1 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 </div>
 </div>
 <!-- Compliance Permissions -->
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
-<div class="bg-slate-50 dark:bg-slate-800 px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
-<span class="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+<div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+<div class="bg-slate-50 px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+<span class="font-bold text-sm text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-amber-500">assignment_turned_in</span> Compliance
                                         </span>
-<span class="text-[10px] bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400 font-bold px-2 py-0.5 rounded uppercase">No Access</span>
+<span class="text-[10px] bg-red-100 text-red-700 font-bold px-2 py-0.5 rounded uppercase">No Access</span>
 </div>
 <div class="p-6 space-y-4">
 <div class="flex items-center justify-between opacity-50">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">GST Filing</label>
+<label class="text-sm font-medium text-slate-700">GST Filing</label>
 <div class="relative inline-flex items-center cursor-not-allowed">
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+<div class="w-11 h-6 bg-slate-200 rounded-full"></div>
 <div class="absolute left-1 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 <div class="flex items-center justify-between opacity-50">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Audit Reports</label>
+<label class="text-sm font-medium text-slate-700">Audit Reports</label>
 <div class="relative inline-flex items-center cursor-not-allowed">
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+<div class="w-11 h-6 bg-slate-200 rounded-full"></div>
 <div class="absolute left-1 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 </div>
 </div>
 <!-- Inventory Permissions -->
-<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
-<div class="bg-slate-50 dark:bg-slate-800 px-6 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between">
-<span class="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+<div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
+<div class="bg-slate-50 px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+<span class="font-bold text-sm text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-purple-500">inventory</span> Inventory
                                         </span>
-<span class="text-[10px] bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400 font-bold px-2 py-0.5 rounded uppercase">No Access</span>
+<span class="text-[10px] bg-red-100 text-red-700 font-bold px-2 py-0.5 rounded uppercase">No Access</span>
 </div>
 <div class="p-6 space-y-4">
 <div class="flex items-center justify-between opacity-50">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">Manage Products</label>
+<label class="text-sm font-medium text-slate-700">Manage Products</label>
 <div class="relative inline-flex items-center cursor-not-allowed">
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+<div class="w-11 h-6 bg-slate-200 rounded-full"></div>
 <div class="absolute left-1 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
 <div class="flex items-center justify-between opacity-50">
-<label class="text-sm font-medium text-slate-700 dark:text-slate-300">View Stock Levels</label>
+<label class="text-sm font-medium text-slate-700">View Stock Levels</label>
 <div class="relative inline-flex items-center cursor-not-allowed">
-<div class="w-11 h-6 bg-slate-200 dark:bg-slate-700 rounded-full"></div>
+<div class="w-11 h-6 bg-slate-200 rounded-full"></div>
 <div class="absolute left-1 w-4 h-4 bg-white rounded-full"></div>
 </div>
 </div>
@@ -245,8 +265,8 @@
 </div>
 </div>
 <!-- Action Footer -->
-<div class="flex justify-end gap-3 pt-6 border-t border-slate-200 dark:border-slate-800">
-<button class="px-6 py-2.5 rounded-lg text-sm font-bold text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">Reset Defaults</button>
+<div class="flex justify-end gap-3 pt-6 border-t border-slate-200">
+<button class="px-6 py-2.5 rounded-lg text-sm font-bold text-slate-600 hover:bg-slate-100">Reset Defaults</button>
 <button class="px-6 py-2.5 rounded-lg text-sm font-bold bg-primary text-white shadow-lg shadow-primary/20 hover:bg-primary/90">Save Role Template</button>
 </div>
 </div>

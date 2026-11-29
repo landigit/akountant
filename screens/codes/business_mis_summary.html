@@ -4,28 +4,47 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Business MIS Summary</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#163e9c",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Manrope"]
-                    },
-                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <style>
         body {
             font-family: 'Manrope', sans-serif;
@@ -34,19 +53,20 @@
             background: conic-gradient(from 180deg, #163e9c 0%, #163e9c 95%, #e2e8f0 95%, #e2e8f0 100%);
         }
     </style>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<body class="bg-background-light text-slate-900 font-display">
 <div class="relative flex min-h-screen w-full flex-col">
 <!-- Top Navigation -->
 <main class="flex-1 max-w-[1200px] mx-auto w-full px-6 py-8">
 <!-- Header Section -->
 <div class="flex flex-wrap justify-between items-end gap-4 mb-8">
 <div class="flex flex-col gap-1">
-<h1 class="text-slate-900 dark:text-white text-3xl font-extrabold tracking-tight">MIS Summary &amp; Reports</h1>
-<p class="text-slate-500 dark:text-slate-400 text-base">Real-time financial health and compliance overview for May 2024</p>
+<h1 class="text-slate-900 text-3xl font-extrabold tracking-tight">MIS Summary &amp; Reports</h1>
+<p class="text-slate-500 text-base">Real-time financial health and compliance overview for May 2024</p>
 </div>
 <div class="flex gap-3">
-<button class="flex items-center gap-2 px-4 py-2.5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-slate-700 dark:text-slate-200 font-bold text-sm hover:bg-slate-50 transition-colors">
+<button class="flex items-center gap-2 px-4 py-2.5 bg-white border border-slate-200 rounded-lg text-slate-700 font-bold text-sm hover:bg-slate-50 transition-colors">
 <span class="material-symbols-outlined text-[18px]">calendar_month</span>
 <span>May 2024</span>
 </button>
@@ -58,37 +78,37 @@
 </div>
 <!-- Top Cards -->
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-<div class="flex flex-col gap-3 rounded-xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-3 rounded-xl p-6 bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
 <div class="flex justify-between items-start">
-<div class="size-10 rounded-lg bg-green-50 dark:bg-green-900/20 flex items-center justify-center text-green-600">
+<div class="size-10 rounded-lg bg-green-50 flex items-center justify-center text-green-600">
 <span class="material-symbols-outlined">payments</span>
 </div>
-<span class="text-green-600 bg-green-50 dark:bg-green-900/20 px-2 py-1 rounded text-xs font-bold">+12.4%</span>
+<span class="text-green-600 bg-green-50 px-2 py-1 rounded text-xs font-bold">+12.4%</span>
 </div>
 <div>
-<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Daily Revenue</p>
-<p class="text-slate-900 dark:text-white text-3xl font-extrabold mt-1">₹45,200</p>
+<p class="text-slate-500 text-sm font-medium uppercase tracking-wider">Daily Revenue</p>
+<p class="text-slate-900 text-3xl font-extrabold mt-1">₹45,200</p>
 </div>
-<div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+<div class="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden">
 <div class="bg-green-500 h-full w-[70%] rounded-full"></div>
 </div>
 </div>
-<div class="flex flex-col gap-3 rounded-xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-3 rounded-xl p-6 bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
 <div class="flex justify-between items-start">
-<div class="size-10 rounded-lg bg-red-50 dark:bg-red-900/20 flex items-center justify-center text-red-600">
+<div class="size-10 rounded-lg bg-red-50 flex items-center justify-center text-red-600">
 <span class="material-symbols-outlined">shopping_cart</span>
 </div>
-<span class="text-red-600 bg-red-50 dark:bg-red-900/20 px-2 py-1 rounded text-xs font-bold">-5.2%</span>
+<span class="text-red-600 bg-red-50 px-2 py-1 rounded text-xs font-bold">-5.2%</span>
 </div>
 <div>
-<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Weekly Expenses</p>
-<p class="text-slate-900 dark:text-white text-3xl font-extrabold mt-1">₹1,12,000</p>
+<p class="text-slate-500 text-sm font-medium uppercase tracking-wider">Weekly Expenses</p>
+<p class="text-slate-900 text-3xl font-extrabold mt-1">₹1,12,000</p>
 </div>
-<div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+<div class="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden">
 <div class="bg-red-500 h-full w-[45%] rounded-full"></div>
 </div>
 </div>
-<div class="flex flex-col gap-3 rounded-xl p-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-3 rounded-xl p-6 bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
 <div class="flex justify-between items-start">
 <div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
 <span class="material-symbols-outlined">trending_up</span>
@@ -96,10 +116,10 @@
 <span class="text-primary bg-primary/10 px-2 py-1 rounded text-xs font-bold">+8.1%</span>
 </div>
 <div>
-<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Estimated Net Profit</p>
-<p class="text-slate-900 dark:text-white text-3xl font-extrabold mt-1">₹2,85,400</p>
+<p class="text-slate-500 text-sm font-medium uppercase tracking-wider">Estimated Net Profit</p>
+<p class="text-slate-900 text-3xl font-extrabold mt-1">₹2,85,400</p>
 </div>
-<div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+<div class="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden">
 <div class="bg-primary h-full w-[85%] rounded-full"></div>
 </div>
 </div>
@@ -107,20 +127,20 @@
 <!-- Analysis Section -->
 <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
 <!-- Bar Chart Column -->
-<div class="lg:col-span-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 shadow-sm">
+<div class="lg:col-span-2 bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
 <div class="flex justify-between items-center mb-8">
 <div>
-<h3 class="text-slate-900 dark:text-white text-lg font-bold">Tax Liability vs ITC</h3>
-<p class="text-slate-500 dark:text-slate-400 text-sm">Monthly comparison of payable GST vs Input Credit</p>
+<h3 class="text-slate-900 text-lg font-bold">Tax Liability vs ITC</h3>
+<p class="text-slate-500 text-sm">Monthly comparison of payable GST vs Input Credit</p>
 </div>
 <div class="flex gap-4 text-xs font-semibold">
 <div class="flex items-center gap-1.5">
 <span class="size-3 rounded-sm bg-primary"></span>
-<span class="text-slate-600 dark:text-slate-300">Liability</span>
+<span class="text-slate-600">Liability</span>
 </div>
 <div class="flex items-center gap-1.5">
 <span class="size-3 rounded-sm bg-primary/30"></span>
-<span class="text-slate-600 dark:text-slate-300">ITC</span>
+<span class="text-slate-600">ITC</span>
 </div>
 </div>
 </div>
@@ -176,33 +196,33 @@
 </div>
 </div>
 <!-- Circular Gauge Column -->
-<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-6 shadow-sm flex flex-col items-center text-center">
-<h3 class="text-slate-900 dark:text-white text-lg font-bold mb-1">Compliance Health</h3>
-<p class="text-slate-500 dark:text-slate-400 text-sm mb-8">Score based on filing accuracy</p>
+<div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm flex flex-col items-center text-center">
+<h3 class="text-slate-900 text-lg font-bold mb-1">Compliance Health</h3>
+<p class="text-slate-500 text-sm mb-8">Score based on filing accuracy</p>
 <div class="relative size-48 flex items-center justify-center">
 <!-- Circular Gauge SVG -->
 <svg class="size-full -rotate-90" viewbox="0 0 100 100">
 <!-- Background Circle -->
-<circle class="text-slate-100 dark:text-slate-800" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-slate-100" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
 <!-- Progress Circle -->
 <circle class="text-primary" cx="50" cy="50" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="12.56" stroke-linecap="round" stroke-width="8"></circle>
 </svg>
 <div class="absolute inset-0 flex flex-col items-center justify-center">
-<span class="text-4xl font-extrabold text-slate-900 dark:text-white">95</span>
+<span class="text-4xl font-extrabold text-slate-900">95</span>
 <span class="text-sm font-bold text-slate-500 uppercase tracking-widest">Score</span>
 </div>
 </div>
 <div class="mt-6 flex flex-col gap-2 w-full">
 <div class="flex items-center justify-between text-xs px-2">
-<span class="text-slate-600 dark:text-slate-400">GSTR-1 Filed</span>
+<span class="text-slate-600">GSTR-1 Filed</span>
 <span class="text-green-600 font-bold">On Time</span>
 </div>
 <div class="flex items-center justify-between text-xs px-2">
-<span class="text-slate-600 dark:text-slate-400">GSTR-3B Filed</span>
+<span class="text-slate-600">GSTR-3B Filed</span>
 <span class="text-green-600 font-bold">On Time</span>
 </div>
 <div class="flex items-center justify-between text-xs px-2">
-<span class="text-slate-600 dark:text-slate-400">Reconciliation</span>
+<span class="text-slate-600">Reconciliation</span>
 <span class="text-primary font-bold">100% Match</span>
 </div>
 </div>
@@ -210,12 +230,12 @@
 </div>
 <!-- Footer Action -->
 <div class="flex justify-center pt-4">
-<button class="flex items-center gap-3 px-10 py-4 bg-slate-900 dark:bg-primary text-white rounded-xl font-bold text-base shadow-xl hover:scale-[1.02] active:scale-95 transition-all">
+<button class="flex items-center gap-3 px-10 py-4 bg-slate-900 text-white rounded-xl font-bold text-base shadow-xl hover:scale-[1.02] active:scale-95 transition-all">
 <span class="material-symbols-outlined">picture_as_pdf</span>
 <span>Export Full MIS Report (PDF)</span>
 </button>
 </div>
-<p class="text-center text-slate-400 dark:text-slate-600 text-sm mt-6">Share this report with your CA or business partners. Last updated: 2 mins ago.</p>
+<p class="text-center text-slate-400 text-sm mt-6">Share this report with your CA or business partners. Last updated: 2 mins ago.</p>
 </main>
 </div>
 <script src="../../flow-bridge.js"></script>

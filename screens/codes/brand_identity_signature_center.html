@@ -1,50 +1,70 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
+<html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Brand Identity &amp; Signature Center</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#1435b8",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111421",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<body class="bg-background-light font-display text-slate-900 min-h-screen">
 <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <!-- Top Navigation Bar -->
 <main class="flex-1 px-6 py-8 max-w-[1440px] mx-auto w-full">
 <!-- Page Title -->
 <div class="mb-8">
-<h1 class="text-slate-900 dark:text-white text-3xl font-black leading-tight tracking-tight">Brand Identity &amp; Signature Center</h1>
-<p class="text-slate-500 dark:text-slate-400 text-base mt-1">Configure your business visual DNA and authorized signatures for GST-compliant documents.</p>
+<h1 class="text-slate-900 text-3xl font-black leading-tight tracking-tight">Brand Identity &amp; Signature Center</h1>
+<p class="text-slate-500 text-base mt-1">Configure your business visual DNA and authorized signatures for GST-compliant documents.</p>
 </div>
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 <!-- Left Column: Branding Controls -->
 <div class="lg:col-span-7 flex flex-col gap-6">
 <!-- Card 1: Logo Management -->
-<section class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6">
+<section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
 <div class="flex items-center justify-between mb-4">
 <div>
-<h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">image</span> Logo Management
                                     </h3>
 <p class="text-sm text-slate-500">Official business logo for invoice headers.</p>
@@ -54,51 +74,51 @@
                                     AI Background Remover
                                 </button>
 </div>
-<div class="mt-4 border-2 border-dashed border-slate-200 dark:border-slate-700 rounded-xl p-8 flex flex-col items-center justify-center bg-slate-50 dark:bg-slate-800/50 group cursor-pointer hover:border-primary/50 transition-colors">
-<div class="size-16 bg-white dark:bg-slate-800 rounded-full shadow-sm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<div class="mt-4 border-2 border-dashed border-slate-200 rounded-xl p-8 flex flex-col items-center justify-center bg-slate-50 group cursor-pointer hover:border-primary/50 transition-colors">
+<div class="size-16 bg-white rounded-full shadow-sm flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
 <span class="material-symbols-outlined text-3xl text-slate-400 group-hover:text-primary">upload_file</span>
 </div>
-<p class="text-slate-900 dark:text-white font-medium">Drag and drop your logo</p>
+<p class="text-slate-900 font-medium">Drag and drop your logo</p>
 <p class="text-slate-500 text-xs mt-1">SVG, PNG, JPG (Max 5MB) • Recommended 512x512px</p>
 </div>
 </section>
 <!-- Card 2: Visual Identity -->
-<section class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6">
-<h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2 mb-4">
+<section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
+<h3 class="text-lg font-bold text-slate-900 flex items-center gap-2 mb-4">
 <span class="material-symbols-outlined text-primary">palette</span> Visual Identity
                             </h3>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
 <div>
-<p class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">Brand Palette</p>
+<p class="text-sm font-semibold text-slate-700 mb-3">Brand Palette</p>
 <div class="flex flex-wrap gap-3">
-<label class="size-10 rounded-full border-4 border-white dark:border-slate-800 shadow-md ring-2 ring-primary cursor-pointer" style="background-color: #1435b8;">
+<label class="size-10 rounded-full border-4 border-white shadow-md ring-2 ring-primary cursor-pointer" style="background-color: #1435b8;">
 <input checked="" class="hidden" name="color" type="radio"/>
 </label>
-<label class="size-10 rounded-full border-4 border-white dark:border-slate-800 shadow-sm hover:ring-2 ring-slate-200 cursor-pointer" style="background-color: #ffab00;">
+<label class="size-10 rounded-full border-4 border-white shadow-sm hover:ring-2 ring-slate-200 cursor-pointer" style="background-color: #ffab00;">
 <input class="hidden" name="color" type="radio"/>
 </label>
-<label class="size-10 rounded-full border-4 border-white dark:border-slate-800 shadow-sm hover:ring-2 ring-slate-200 cursor-pointer" style="background-color: #36b37e;">
+<label class="size-10 rounded-full border-4 border-white shadow-sm hover:ring-2 ring-slate-200 cursor-pointer" style="background-color: #36b37e;">
 <input class="hidden" name="color" type="radio"/>
 </label>
-<label class="size-10 rounded-full border-4 border-white dark:border-slate-800 shadow-sm hover:ring-2 ring-slate-200 cursor-pointer" style="background-color: #ff5630;">
+<label class="size-10 rounded-full border-4 border-white shadow-sm hover:ring-2 ring-slate-200 cursor-pointer" style="background-color: #ff5630;">
 <input class="hidden" name="color" type="radio"/>
 </label>
-<button class="size-10 rounded-full border-2 border-dashed border-slate-300 dark:border-slate-600 flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-colors">
+<button class="size-10 rounded-full border-2 border-dashed border-slate-300 flex items-center justify-center text-slate-400 hover:text-primary hover:border-primary transition-colors">
 <span class="material-symbols-outlined text-[20px]">add</span>
 </button>
 </div>
 </div>
 <div>
-<p class="text-sm font-semibold text-slate-700 dark:text-slate-300 mb-3">Typography Pairing</p>
+<p class="text-sm font-semibold text-slate-700 mb-3">Typography Pairing</p>
 <div class="space-y-2">
-<div class="flex items-center justify-between p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border border-primary/20">
+<div class="flex items-center justify-between p-3 bg-slate-50 rounded-lg border border-primary/20">
 <div>
 <p class="text-sm font-bold">Inter / Roboto</p>
 <p class="text-xs text-slate-500">Professional Modern</p>
 </div>
 <span class="material-symbols-outlined text-primary">check_circle</span>
 </div>
-<div class="flex items-center justify-between p-3 bg-white dark:bg-slate-900 rounded-lg border border-slate-200 dark:border-slate-800 hover:border-slate-300 cursor-pointer">
+<div class="flex items-center justify-between p-3 bg-white rounded-lg border border-slate-200 hover:border-slate-300 cursor-pointer">
 <div>
 <p class="text-sm font-bold">Playfair / Lato</p>
 <p class="text-xs text-slate-500">Elegant Serif</p>
@@ -109,42 +129,42 @@
 </div>
 </section>
 <!-- Card 3: Authorized Signatures -->
-<section class="bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 p-6">
+<section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6">
 <div class="flex items-center justify-between mb-6">
 <div>
-<h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+<h3 class="text-lg font-bold text-slate-900 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">ink_pen</span> Authorized Signatures
                                     </h3>
 <p class="text-sm text-slate-500">Add signatures to be displayed on final PDFs.</p>
 </div>
-<button class="px-4 py-2 border border-slate-200 dark:border-slate-700 text-sm font-semibold rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<button class="px-4 py-2 border border-slate-200 text-sm font-semibold rounded-lg hover:bg-slate-50 transition-colors">
                                     Manage List
                                 </button>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="space-y-4">
 <label class="block">
-<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Signatory Name</span>
-<input class="mt-1 block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:border-primary focus:ring-primary" placeholder="e.g. Alex Rivera" type="text"/>
+<span class="text-sm font-medium text-slate-700">Signatory Name</span>
+<input class="mt-1 block w-full rounded-lg border-slate-200 bg-slate-50 text-sm focus:border-primary focus:ring-primary" placeholder="e.g. Alex Rivera" type="text"/>
 </label>
 <label class="block">
-<span class="text-sm font-medium text-slate-700 dark:text-slate-300">Designation</span>
-<input class="mt-1 block w-full rounded-lg border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:border-primary focus:ring-primary" placeholder="e.g. Managing Director" type="text"/>
+<span class="text-sm font-medium text-slate-700">Designation</span>
+<input class="mt-1 block w-full rounded-lg border-slate-200 bg-slate-50 text-sm focus:border-primary focus:ring-primary" placeholder="e.g. Managing Director" type="text"/>
 </label>
 <div class="flex gap-2">
 <button class="flex-1 py-2 bg-primary/10 text-primary text-xs font-bold rounded hover:bg-primary/20 transition-colors">
                                             UPLOAD IMAGE
                                         </button>
-<button class="flex-1 py-2 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-xs font-bold rounded hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+<button class="flex-1 py-2 bg-slate-100 text-slate-600 text-xs font-bold rounded hover:bg-slate-200 transition-colors">
                                             DRAW NEW
                                         </button>
 </div>
 </div>
-<div class="bg-slate-50 dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center justify-center p-4 min-h-[160px] relative overflow-hidden">
+<div class="bg-slate-50 rounded-xl border border-slate-200 flex flex-col items-center justify-center p-4 min-h-[160px] relative overflow-hidden">
 <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle, #000 1px, transparent 1px); background-size: 20px 20px;"></div>
 <span class="material-symbols-outlined text-4xl text-slate-300 mb-2">gesture</span>
 <p class="text-xs text-slate-400">Signature Canvas</p>
-<div class="mt-4 flex items-center justify-center w-full h-12 bg-white dark:bg-slate-900 rounded border border-slate-200 dark:border-slate-700">
+<div class="mt-4 flex items-center justify-center w-full h-12 bg-white rounded border border-slate-200">
 <span class="text-slate-400 italic text-sm">Preview of signature...</span>
 </div>
 </div>
@@ -153,26 +173,26 @@
 </div>
 <!-- Right Column: Live Preview -->
 <div class="lg:col-span-5 sticky top-24">
-<div class="bg-slate-200 dark:bg-slate-800 rounded-xl p-6 shadow-inner">
+<div class="bg-slate-200 rounded-xl p-6 shadow-inner">
 <div class="flex items-center justify-between mb-4 px-2">
-<h4 class="text-sm font-bold text-slate-600 dark:text-slate-400 uppercase tracking-widest">Live Invoice Preview</h4>
+<h4 class="text-sm font-bold text-slate-600 uppercase tracking-widest">Live Invoice Preview</h4>
 <div class="flex gap-2">
-<button class="size-8 rounded-full bg-white dark:bg-slate-900 flex items-center justify-center text-slate-500 hover:text-primary transition-colors shadow-sm">
+<button class="size-8 rounded-full bg-white flex items-center justify-center text-slate-500 hover:text-primary transition-colors shadow-sm">
 <span class="material-symbols-outlined text-[18px]">zoom_in</span>
 </button>
-<button class="size-8 rounded-full bg-white dark:bg-slate-900 flex items-center justify-center text-slate-500 hover:text-primary transition-colors shadow-sm">
+<button class="size-8 rounded-full bg-white flex items-center justify-center text-slate-500 hover:text-primary transition-colors shadow-sm">
 <span class="material-symbols-outlined text-[18px]">print</span>
 </button>
 </div>
 </div>
 <!-- Invoice Mockup -->
-<div class="bg-white dark:bg-slate-900 aspect-[1/1.4] rounded-sm shadow-xl p-8 flex flex-col">
-<div class="flex justify-between items-start border-b border-slate-100 dark:border-slate-800 pb-6">
+<div class="bg-white aspect-[1/1.4] rounded-sm shadow-xl p-8 flex flex-col">
+<div class="flex justify-between items-start border-b border-slate-100 pb-6">
 <div>
-<div class="size-16 bg-slate-100 dark:bg-slate-800 rounded flex items-center justify-center text-slate-300 mb-4 border border-dashed border-slate-200 dark:border-slate-700">
+<div class="size-16 bg-slate-100 rounded flex items-center justify-center text-slate-300 mb-4 border border-dashed border-slate-200">
 <span class="material-symbols-outlined">add_photo_alternate</span>
 </div>
-<h2 class="text-xl font-black text-slate-900 dark:text-white">INVOICE</h2>
+<h2 class="text-xl font-black text-slate-900">INVOICE</h2>
 <p class="text-[10px] text-slate-400">INV-2023-001</p>
 </div>
 <div class="text-right">
@@ -192,7 +212,7 @@
 </div>
 </div>
 <div class="mt-8 flex-1">
-<div class="grid grid-cols-12 gap-2 border-y border-slate-100 dark:border-slate-800 py-2 mb-2">
+<div class="grid grid-cols-12 gap-2 border-y border-slate-100 py-2 mb-2">
 <div class="col-span-7 text-[10px] font-bold text-slate-400">Description</div>
 <div class="col-span-2 text-[10px] font-bold text-slate-400 text-center">Qty</div>
 <div class="col-span-3 text-[10px] font-bold text-slate-400 text-right">Price</div>
@@ -208,11 +228,11 @@
 <div class="col-span-3 text-[10px] text-right font-medium">$500.00</div>
 </div>
 </div>
-<div class="mt-auto border-t border-slate-100 dark:border-slate-800 pt-6">
+<div class="mt-auto border-t border-slate-100 pt-6">
 <div class="flex justify-between items-end">
 <div class="max-w-[140px]">
 <p class="text-[10px] font-bold text-slate-400 uppercase mb-4">Authorized Signature</p>
-<div class="h-10 border-b border-slate-200 dark:border-slate-700 flex items-center justify-center italic text-xs text-slate-300">
+<div class="h-10 border-b border-slate-200 flex items-center justify-center italic text-xs text-slate-300">
                                                 Sign here
                                             </div>
 <p class="text-[10px] font-bold mt-2">Alex Rivera</p>
@@ -231,7 +251,7 @@
 <span class="text-slate-500">SGST (9%)</span>
 <span class="font-medium">$270.00</span>
 </div>
-<div class="flex justify-between text-xs pt-2 border-t border-slate-100 dark:border-slate-800">
+<div class="flex justify-between text-xs pt-2 border-t border-slate-100">
 <span class="font-bold text-primary">Total Amount</span>
 <span class="font-black text-primary">$3,540.00</span>
 </div>
@@ -243,8 +263,8 @@
 </div>
 </div>
 <!-- Footer Actions -->
-<div class="mt-12 flex justify-end gap-4 border-t border-slate-200 dark:border-slate-800 pt-8">
-<button class="px-6 py-2 rounded-lg border border-slate-200 dark:border-slate-700 font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<div class="mt-12 flex justify-end gap-4 border-t border-slate-200 pt-8">
+<button class="px-6 py-2 rounded-lg border border-slate-200 font-semibold text-slate-600 hover:bg-slate-50 transition-colors">
                         Discard Changes
                     </button>
 <button class="px-8 py-2 rounded-lg bg-primary text-white font-bold shadow-lg shadow-primary/25 hover:translate-y-[-1px] transition-all">

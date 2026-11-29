@@ -4,35 +4,50 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Invoice Payment &amp; Sharing</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#135bec",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#101622",
-                    },
-                    fontFamily: {
-                        "display": ["Inter"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.25rem",
-                        "lg": "0.5rem",
-                        "xl": "0.75rem",
-                        "full": "9999px"
-                    },
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<body class="bg-background-light font-display text-slate-900 antialiased">
 <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
 <div class="layout-container flex h-full grow flex-col">
 <!-- Navigation Bar -->
@@ -41,20 +56,20 @@
 <nav class="flex items-center gap-2 mb-6">
 <a class="text-slate-500 text-sm font-medium hover:text-primary" href="#">Invoices</a>
 <span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
-<span class="text-slate-900 dark:text-slate-100 text-sm font-semibold">INV-2024-001</span>
+<span class="text-slate-900 text-sm font-semibold">INV-2024-001</span>
 </nav>
 <!-- Invoice Header Section -->
-<div class="bg-white dark:bg-slate-900 rounded-xl p-6 mb-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<div class="bg-white rounded-xl p-6 mb-6 shadow-sm border border-slate-200">
 <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
 <div class="flex flex-col gap-1">
-<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-black tracking-tight">Invoice #INV-2024-001</h1>
+<h1 class="text-slate-900 text-3xl font-black tracking-tight">Invoice #INV-2024-001</h1>
 <div class="flex items-center gap-2">
 <span class="bg-green-100 text-green-700 text-xs font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">Unpaid</span>
 <p class="text-slate-500 text-sm font-medium">Due Date: Oct 24, 2024</p>
 </div>
 </div>
 <div class="flex items-center gap-3 w-full md:w-auto">
-<button class="flex-1 md:flex-none flex items-center justify-center gap-2 rounded-lg h-11 px-6 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-bold border border-slate-200 dark:border-slate-700 hover:bg-slate-200 transition-all">
+<button class="flex-1 md:flex-none flex items-center justify-center gap-2 rounded-lg h-11 px-6 bg-slate-100 text-slate-700 text-sm font-bold border border-slate-200 hover:bg-slate-200 transition-all">
 <span class="material-symbols-outlined text-lg">picture_as_pdf</span>
 <span>Download PDF</span>
 </button>
@@ -64,10 +79,10 @@
 <!-- Main Grid: Payment & QR -->
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
 <!-- QR Code Card -->
-<div class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-xl p-8 border border-slate-200 dark:border-slate-800 flex flex-col items-center text-center shadow-sm">
-<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold mb-1">Scan to Pay</h3>
+<div class="lg:col-span-5 bg-white rounded-xl p-8 border border-slate-200 flex flex-col items-center text-center shadow-sm">
+<h3 class="text-slate-900 text-lg font-bold mb-1">Scan to Pay</h3>
 <p class="text-primary text-2xl font-black mb-6">₹12,450.00</p>
-<div class="relative p-4 bg-slate-50 dark:bg-slate-800 rounded-2xl border-2 border-dashed border-slate-200 dark:border-slate-700 mb-6">
+<div class="relative p-4 bg-slate-50 rounded-2xl border-2 border-dashed border-slate-200 mb-6">
 <div class="size-48 bg-white p-2 rounded-lg flex items-center justify-center shadow-inner">
 <img alt="Dynamic UPI QR Code" data-alt="A clean blue and black UPI QR code for payment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoSfaCQfgvdeCqD0wi4qqs03WYDoVPKiWm3ws7ce6b6Kd6unAdCbYgPr57KRohd9mPdUecfAWkQBQolUsHoEMreaYgGa2RlVq1-J_9IDSaUqNixJMQfOr2h4a8aQqQmJ38hEDqRMRcL_7HJVZdcEiGk-MMuG3kuwuPU-_-3Xu-5XdXai2n6szagaAKSO4qogWDIA3GHCCUnPQUNVypDHRazbx-2hpvPuY3E5BGgvIfdBupeQlgGZuGTF3kxcKO5p7zPVdI0OP1rw"/>
 </div>
@@ -77,29 +92,29 @@
 <div class="absolute -bottom-1 -left-1 size-4 border-b-2 border-l-2 border-primary rounded-bl-md"></div>
 <div class="absolute -bottom-1 -right-1 size-4 border-b-2 border-r-2 border-primary rounded-br-md"></div>
 </div>
-<div class="bg-primary/5 dark:bg-primary/10 px-4 py-2 rounded-lg border border-primary/20">
-<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-widest mb-0.5">UPI ID</p>
-<p class="text-slate-900 dark:text-slate-100 font-bold">shopname@upi</p>
+<div class="bg-primary/5 px-4 py-2 rounded-lg border border-primary/20">
+<p class="text-slate-500 text-xs font-medium uppercase tracking-widest mb-0.5">UPI ID</p>
+<p class="text-slate-900 font-bold">shopname@upi</p>
 </div>
 </div>
 <!-- Quick Share Section -->
 <div class="lg:col-span-7 flex flex-col gap-6">
-<div class="bg-white dark:bg-slate-900 rounded-xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm flex-1">
-<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-4 flex items-center gap-2">
+<div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm flex-1">
+<h2 class="text-slate-900 text-xl font-bold mb-4 flex items-center gap-2">
 <span class="material-symbols-outlined text-primary">send</span>
                                 Quick Share Templates
                             </h2>
 <div class="flex overflow-x-auto gap-4 pb-4 scrollbar-hide">
 <!-- WhatsApp Template -->
-<div class="min-w-[280px] flex-shrink-0 bg-slate-50 dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+<div class="min-w-[280px] flex-shrink-0 bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
 <div>
 <div class="flex items-center gap-2 mb-3">
 <div class="size-8 bg-green-500 rounded-full flex items-center justify-center text-white">
 <span class="material-symbols-outlined text-sm">forum</span>
 </div>
-<span class="text-slate-900 dark:text-slate-100 font-bold text-sm">WhatsApp</span>
+<span class="text-slate-900 font-bold text-sm">WhatsApp</span>
 </div>
-<div class="bg-white dark:bg-slate-900 p-3 rounded-lg text-xs text-slate-600 dark:text-slate-300 leading-relaxed border border-slate-100 dark:border-slate-700 italic">
+<div class="bg-white p-3 rounded-lg text-xs text-slate-600 leading-relaxed border border-slate-100 italic">
                                             "Hi, please find the invoice #INV-2024-001 for ₹12,450. You can pay via this link: pay.gst.am/2024001"
                                         </div>
 </div>
@@ -108,15 +123,15 @@
                                     </button>
 </div>
 <!-- SMS Template -->
-<div class="min-w-[280px] flex-shrink-0 bg-slate-50 dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+<div class="min-w-[280px] flex-shrink-0 bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
 <div>
 <div class="flex items-center gap-2 mb-3">
 <div class="size-8 bg-blue-500 rounded-full flex items-center justify-center text-white">
 <span class="material-symbols-outlined text-sm">sms</span>
 </div>
-<span class="text-slate-900 dark:text-slate-100 font-bold text-sm">SMS Message</span>
+<span class="text-slate-900 font-bold text-sm">SMS Message</span>
 </div>
-<div class="bg-white dark:bg-slate-900 p-3 rounded-lg text-xs text-slate-600 dark:text-slate-300 leading-relaxed border border-slate-100 dark:border-slate-700 italic">
+<div class="bg-white p-3 rounded-lg text-xs text-slate-600 leading-relaxed border border-slate-100 italic">
                                             "Hello! Payment for INV-2024-001 (₹12,450) is pending. Click here to pay: pay.gst.am/2024001"
                                         </div>
 </div>
@@ -125,15 +140,15 @@
                                     </button>
 </div>
 <!-- Custom Email Template -->
-<div class="min-w-[280px] flex-shrink-0 bg-slate-50 dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+<div class="min-w-[280px] flex-shrink-0 bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col justify-between">
 <div>
 <div class="flex items-center gap-2 mb-3">
 <div class="size-8 bg-purple-500 rounded-full flex items-center justify-center text-white">
 <span class="material-symbols-outlined text-sm">mail</span>
 </div>
-<span class="text-slate-900 dark:text-slate-100 font-bold text-sm">Email Reminder</span>
+<span class="text-slate-900 font-bold text-sm">Email Reminder</span>
 </div>
-<div class="bg-white dark:bg-slate-900 p-3 rounded-lg text-xs text-slate-600 dark:text-slate-300 leading-relaxed border border-slate-100 dark:border-slate-700 italic">
+<div class="bg-white p-3 rounded-lg text-xs text-slate-600 leading-relaxed border border-slate-100 italic">
                                             "Subject: Payment Due for INV-2024-001. Dear Client, please settle your dues of ₹12,450..."
                                         </div>
 </div>
@@ -145,11 +160,11 @@
 </div>
 <!-- Link Actions -->
 <div class="grid grid-cols-2 gap-4">
-<button class="flex items-center justify-center gap-2 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 font-bold py-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all shadow-sm">
+<button class="flex items-center justify-center gap-2 bg-white text-slate-700 font-bold py-4 rounded-xl border border-slate-200 hover:border-primary/50 transition-all shadow-sm">
 <span class="material-symbols-outlined text-primary">content_copy</span>
 <span>Copy Payment Link</span>
 </button>
-<button class="flex items-center justify-center gap-2 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 font-bold py-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-primary/50 transition-all shadow-sm">
+<button class="flex items-center justify-center gap-2 bg-white text-slate-700 font-bold py-4 rounded-xl border border-slate-200 hover:border-primary/50 transition-all shadow-sm">
 <span class="material-symbols-outlined text-primary">share</span>
 <span>Share PDF</span>
 </button>
@@ -157,14 +172,14 @@
 </div>
 </div>
 <!-- Transaction Details Footer -->
-<div class="border-t border-slate-200 dark:border-slate-800 pt-8">
+<div class="border-t border-slate-200 pt-8">
 <div class="flex items-center justify-between mb-4">
-<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Item Details</h3>
+<h3 class="text-slate-900 text-lg font-bold">Item Details</h3>
 <span class="text-slate-500 text-sm font-medium">3 Items total</span>
 </div>
-<div class="bg-white dark:bg-slate-900 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800">
+<div class="bg-white rounded-xl overflow-hidden border border-slate-200">
 <table class="w-full text-left border-collapse">
-<thead class="bg-slate-50 dark:bg-slate-800/50">
+<thead class="bg-slate-50">
 <tr>
 <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider">Item</th>
 <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider text-center">Qty</th>
@@ -172,34 +187,34 @@
 <th class="px-6 py-4 text-xs font-bold text-slate-500 uppercase tracking-wider text-right">Total</th>
 </tr>
 </thead>
-<tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+<tbody class="divide-y divide-slate-100">
 <tr>
 <td class="px-6 py-4">
-<p class="text-slate-900 dark:text-slate-100 font-semibold text-sm">Professional Consulting</p>
+<p class="text-slate-900 font-semibold text-sm">Professional Consulting</p>
 <p class="text-slate-500 text-xs">GST Compliance Setup</p>
 </td>
-<td class="px-6 py-4 text-center text-sm font-medium text-slate-600 dark:text-slate-400">1</td>
-<td class="px-6 py-4 text-right text-sm font-medium text-slate-600 dark:text-slate-400">₹8,000</td>
-<td class="px-6 py-4 text-right text-sm font-bold text-slate-900 dark:text-slate-100">₹8,000</td>
+<td class="px-6 py-4 text-center text-sm font-medium text-slate-600">1</td>
+<td class="px-6 py-4 text-right text-sm font-medium text-slate-600">₹8,000</td>
+<td class="px-6 py-4 text-right text-sm font-bold text-slate-900">₹8,000</td>
 </tr>
 <tr>
 <td class="px-6 py-4">
-<p class="text-slate-900 dark:text-slate-100 font-semibold text-sm">Software Subscription</p>
+<p class="text-slate-900 font-semibold text-sm">Software Subscription</p>
 <p class="text-slate-500 text-xs">Annual Enterprise License</p>
 </td>
-<td class="px-6 py-4 text-center text-sm font-medium text-slate-600 dark:text-slate-400">1</td>
-<td class="px-6 py-4 text-right text-sm font-medium text-slate-600 dark:text-slate-400">₹2,550</td>
-<td class="px-6 py-4 text-right text-sm font-bold text-slate-900 dark:text-slate-100">₹2,550</td>
+<td class="px-6 py-4 text-center text-sm font-medium text-slate-600">1</td>
+<td class="px-6 py-4 text-right text-sm font-medium text-slate-600">₹2,550</td>
+<td class="px-6 py-4 text-right text-sm font-bold text-slate-900">₹2,550</td>
 </tr>
 <tr class="bg-primary/5">
-<td class="px-6 py-4 text-right text-sm font-bold text-slate-600 dark:text-slate-400" colspan="3">Taxes (GST 18%)</td>
+<td class="px-6 py-4 text-right text-sm font-bold text-slate-600" colspan="3">Taxes (GST 18%)</td>
 <td class="px-6 py-4 text-right text-sm font-bold text-primary">₹1,900</td>
 </tr>
 </tbody>
 <tfoot>
-<tr class="bg-slate-50 dark:bg-slate-800/80">
-<td class="px-6 py-5 text-right text-base font-bold text-slate-900 dark:text-slate-100 uppercase tracking-wide" colspan="3">Grand Total</td>
-<td class="px-6 py-5 text-right text-xl font-black text-slate-900 dark:text-slate-100">₹12,450</td>
+<tr class="bg-slate-50">
+<td class="px-6 py-5 text-right text-base font-bold text-slate-900 uppercase tracking-wide" colspan="3">Grand Total</td>
+<td class="px-6 py-5 text-right text-xl font-black text-slate-900">₹12,450</td>
 </tr>
 </tfoot>
 </table>
@@ -207,7 +222,7 @@
 </div>
 </main>
 <!-- Sticky Bottom Mobile Navigation (Optional visualization for platform: web but action-oriented) -->
-<footer class="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 p-4 mt-auto">
+<footer class="bg-white border-t border-slate-200 p-4 mt-auto">
 <div class="max-w-[960px] mx-auto flex justify-between items-center">
 <p class="text-slate-500 text-xs font-medium">© 2024 GST Automate Inc. Secure Payments via UPI.</p>
 <div class="flex gap-4">

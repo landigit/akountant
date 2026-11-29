@@ -3,48 +3,68 @@
 <html lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#163e9c",
-                        "background-light": "#f6f6f8",
-                        "background-dark": "#111621",
-                    },
-                    fontFamily: {
-                        "display": ["Public Sans"]
-                    },
-                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
-                },
-            },
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#D92027",
+          "primary-hover": "#B91C1C",
+          "primary-dark": "#B91C1C",
+          "canvas": "#F4F4F1",
+          "chrome": "#FAFAF8",
+          "paper": "#FFFFFF",
+          "ink": "#111111",
+          "ink-muted": "#525252",
+          "ink-subtle": "#737373",
+          "hairline": "#E2E2DC",
+          "background-light": "#F4F4F1",
+          "success": "#15803D",
+          "warning": "#B45309",
+          "danger": "#D92027",
+          "accent": "#D92027"
+        },
+        fontFamily: {
+          "display": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "sans": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"],
+          "mono": ["Sora", "-apple-system", "BlinkMacSystemFont", "sans-serif"]
+        },
+        borderRadius: {
+          "none": "0px",
+          "DEFAULT": "0px",
+          "sm": "0px",
+          "md": "0px",
+          "lg": "0px",
+          "xl": "0px",
+          "2xl": "0px",
+          "3xl": "0px",
+          "full": "0px"
         }
-    </script>
+      }
+    }
+  };
+</script>
 <title>E-Way Bill &amp; E-Invoicing</title>
+<link href="../../screens/ownlyst-theme.css" rel="stylesheet"/>
 </head>
-<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<body class="bg-background-light font-display text-slate-900">
 <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
 <!-- Top Navigation Bar -->
-<main class="flex flex-1 flex-col items-center px-4 md:px-10 lg:px-40 py-8">
+<main class="flex flex-1 flex-col items-center px-4 md:px-10 px-4 sm:px-6 py-8">
 <div class="max-w-[1200px] w-full flex flex-col gap-8">
 <!-- Hero Section -->
 <div class="flex flex-col gap-2">
-<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-black leading-tight tracking-[-0.033em]">E-Way Bill &amp; E-Invoicing</h1>
-<p class="text-slate-500 dark:text-slate-400 text-base font-normal max-w-2xl">Streamline your logistics and compliance. Generate government-compliant digital documents with automated data syncing from your sales records.</p>
+<h1 class="text-slate-900 text-4xl font-black leading-tight tracking-[-0.033em]">E-Way Bill &amp; E-Invoicing</h1>
+<p class="text-slate-500 text-base font-normal max-w-2xl">Streamline your logistics and compliance. Generate government-compliant digital documents with automated data syncing from your sales records.</p>
 </div>
 <!-- Generate New Section -->
 <section class="flex flex-col gap-4">
-<h2 class="text-slate-900 dark:text-slate-100 text-[22px] font-bold leading-tight tracking-[-0.015em]">Generate New E-Way Bill</h2>
-<div class="flex flex-col lg:flex-row items-stretch justify-between gap-6 rounded-xl bg-white dark:bg-slate-900 p-6 shadow-sm border border-slate-200 dark:border-slate-800">
+<h2 class="text-slate-900 text-[22px] font-bold leading-tight tracking-[-0.015em]">Generate New E-Way Bill</h2>
+<div class="flex flex-col lg:flex-row items-stretch justify-between gap-6 rounded-xl bg-white p-6 shadow-sm border border-slate-200">
 <div class="flex flex-[1.5] flex-col justify-between gap-6">
 <div class="flex flex-col gap-2">
-<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Select From Existing Invoices</h3>
-<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-relaxed">
+<h3 class="text-slate-900 text-lg font-bold leading-tight">Select From Existing Invoices</h3>
+<p class="text-slate-500 text-sm font-normal leading-relaxed">
                                 Don't manually enter data. Choose an existing tax invoice to pre-fill all recipient and item details. We'll automatically validate the distance and HSN codes for compliance.
                             </p>
 </div>
@@ -53,17 +73,17 @@
 <span class="material-symbols-outlined">add_circle</span>
 <span>Select Invoice</span>
 </button>
-<button class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-11 px-6 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 gap-2 text-sm font-bold transition-colors hover:bg-slate-200 dark:hover:bg-slate-700">
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center rounded-lg h-11 px-6 bg-slate-100 text-slate-700 gap-2 text-sm font-bold transition-colors hover:bg-slate-200">
 <span class="material-symbols-outlined">description</span>
 <span>Manual Entry</span>
 </button>
 </div>
 </div>
-<div class="flex-1 min-h-[180px] rounded-lg overflow-hidden border border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 flex items-center justify-center">
+<div class="flex-1 min-h-[180px] rounded-lg overflow-hidden border border-slate-100 bg-slate-50 flex items-center justify-center">
 <div class="text-center p-6">
 <span class="material-symbols-outlined text-primary text-5xl mb-2">fact_check</span>
 <p class="text-xs font-medium text-slate-400 uppercase tracking-widest">Compliance Assistant</p>
-<p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Ready to sync with NIC portal</p>
+<p class="text-sm text-slate-600 mt-1">Ready to sync with NIC portal</p>
 </div>
 </div>
 </div>
@@ -71,17 +91,17 @@
 <!-- Table Header & Controls -->
 <section class="flex flex-col gap-6">
 <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-<h2 class="text-slate-900 dark:text-slate-100 text-[22px] font-bold leading-tight tracking-[-0.015em]">Recent E-Way Bills</h2>
+<h2 class="text-slate-900 text-[22px] font-bold leading-tight tracking-[-0.015em]">Recent E-Way Bills</h2>
 <div class="flex flex-wrap gap-3">
 <div class="relative flex-1 md:min-w-[300px]">
 <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-lg">search</span>
-<input class="w-full pl-10 pr-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-sm focus:ring-1 focus:ring-primary focus:border-primary" placeholder="Search by Vehicle or Recipient..." type="text"/>
+<input class="w-full pl-10 pr-4 py-2 bg-white border border-slate-200 rounded-lg text-sm focus:ring-1 focus:ring-primary focus:border-primary" placeholder="Search by Vehicle or Recipient..." type="text"/>
 </div>
-<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<button class="flex items-center gap-2 px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors">
 <span class="material-symbols-outlined text-lg">filter_list</span>
                             Filter
                         </button>
-<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<button class="flex items-center gap-2 px-4 py-2 bg-white border border-slate-200 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 transition-colors">
 <span class="material-symbols-outlined text-lg">file_download</span>
                             Export
                         </button>
@@ -90,135 +110,135 @@
 <!-- Recent Bills Grid -->
 <div class="grid grid-cols-1 xl:grid-cols-2 gap-4">
 <!-- Card 1 -->
-<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 flex flex-col sm:flex-row gap-6 shadow-sm hover:shadow-md transition-shadow">
-<div class="flex-none flex items-center justify-center p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700">
+<div class="bg-white border border-slate-200 rounded-xl p-5 flex flex-col sm:flex-row gap-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex-none flex items-center justify-center p-3 bg-slate-50 rounded-lg border border-slate-100">
 <img class="w-24 h-24" data-alt="Quick scan QR code for E-Way bill compliance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAli9TpmjBswmb2bRRDZleQAH_qy-PjqH6sKZop94waSCDfxngqhxS5QUT3dQhvFUo0PfrrljnL_0ruazQlsfgz2UJF0GmkgYHXXgv0ubSUVxj5_3xcwzJ3ZxozJ7eKia5Vnla7FrIXBXcfeed-GzpXhXwR9Rnea-6D4_Nok1EpW3kg_ovcnkW8BSfuwYzWIgGQJGtyoQ8avcTDUa4iriZ5vJHCC6lT3eC6jCUw3CZiGsowkRf8OnKSADo2Krxr-wMoUvNC4VA1Hw"/>
 </div>
 <div class="flex-1 flex flex-col justify-between py-1">
 <div class="flex justify-between items-start mb-2">
 <div>
-<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 uppercase">Active</span>
-<h3 class="text-slate-900 dark:text-slate-100 font-bold text-lg mt-1">EWB-2948103948</h3>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-green-100 text-green-700 uppercase">Active</span>
+<h3 class="text-slate-900 font-bold text-lg mt-1">EWB-2948103948</h3>
 </div>
 <div class="text-right">
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Amount</p>
-<p class="text-slate-900 dark:text-slate-100 font-bold">₹1,42,000</p>
+<p class="text-slate-900 font-bold">₹1,42,000</p>
 </div>
 </div>
 <div class="grid grid-cols-2 gap-y-3 mt-2">
 <div>
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Recipient</p>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium truncate">Modern Logistics Pvt Ltd</p>
+<p class="text-sm text-slate-700 font-medium truncate">Modern Logistics Pvt Ltd</p>
 </div>
 <div>
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Vehicle No.</p>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium">MH-12-FK-9902</p>
+<p class="text-sm text-slate-700 font-medium">MH-12-FK-9902</p>
 </div>
 <div class="col-span-2">
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">IRN Number</p>
-<p class="text-xs text-slate-500 dark:text-slate-400 font-mono break-all">84f3e9...29a1d2</p>
+<p class="text-xs text-slate-500 font-mono break-all">84f3e9...29a1d2</p>
 </div>
 </div>
 </div>
-<div class="flex-none flex flex-col gap-2 justify-center border-t sm:border-t-0 sm:border-l border-slate-100 dark:border-slate-800 pt-4 sm:pt-0 sm:pl-4">
+<div class="flex-none flex flex-col gap-2 justify-center border-t sm:border-t-0 sm:border-l border-slate-100 pt-4 sm:pt-0 sm:pl-4">
 <button class="p-2 text-primary hover:bg-primary/10 rounded flex items-center justify-center transition-colors" title="Print Bill">
 <span class="material-symbols-outlined text-xl">print</span>
 </button>
-<button class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded flex items-center justify-center transition-colors" title="View Details">
+<button class="p-2 text-slate-500 hover:bg-slate-100 rounded flex items-center justify-center transition-colors" title="View Details">
 <span class="material-symbols-outlined text-xl">visibility</span>
 </button>
-<button class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded flex items-center justify-center transition-colors" title="More Actions">
+<button class="p-2 text-slate-500 hover:bg-slate-100 rounded flex items-center justify-center transition-colors" title="More Actions">
 <span class="material-symbols-outlined text-xl">more_vert</span>
 </button>
 </div>
 </div>
 <!-- Card 2 -->
-<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 flex flex-col sm:flex-row gap-6 shadow-sm hover:shadow-md transition-shadow">
-<div class="flex-none flex items-center justify-center p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700 opacity-60">
+<div class="bg-white border border-slate-200 rounded-xl p-5 flex flex-col sm:flex-row gap-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex-none flex items-center justify-center p-3 bg-slate-50 rounded-lg border border-slate-100 opacity-60">
 <img class="w-24 h-24 grayscale" data-alt="Expired QR code for reference" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC70t4DOhtDgCIaYq1lkyNa11GQOIuHYBF68wWvdHU_maEukUhk4JxzRQemu8NAGUbIoS6_-9X2CBJU_yPXyINgwWeOhSokk-noelBJzeUsLazxheDkMStwJom9JqfGeGQtg68HnZfYMbhkpwqUD0lEzLhEkeNZEIRDxdbCceCN0l-1vBmOKwlo07Gitdl6vUOW9eLNV-k7iVhtEzR1KpyaD2Q3Fh_rKVhrD5kuKkG5Yh__lYTdGbsoscKR92pY1VPBvIVC9t8row"/>
 </div>
 <div class="flex-1 flex flex-col justify-between py-1">
 <div class="flex justify-between items-start mb-2">
 <div>
-<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-slate-200 text-slate-600 dark:bg-slate-800 dark:text-slate-400 uppercase">Expired</span>
-<h3 class="text-slate-900 dark:text-slate-100 font-bold text-lg mt-1">EWB-2948102837</h3>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-slate-200 text-slate-600 uppercase">Expired</span>
+<h3 class="text-slate-900 font-bold text-lg mt-1">EWB-2948102837</h3>
 </div>
 <div class="text-right">
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Amount</p>
-<p class="text-slate-900 dark:text-slate-100 font-bold">₹84,500</p>
+<p class="text-slate-900 font-bold">₹84,500</p>
 </div>
 </div>
 <div class="grid grid-cols-2 gap-y-3 mt-2">
 <div>
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Recipient</p>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium truncate">Raj Trading Co.</p>
+<p class="text-sm text-slate-700 font-medium truncate">Raj Trading Co.</p>
 </div>
 <div>
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Vehicle No.</p>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium">KA-01-MJ-4431</p>
+<p class="text-sm text-slate-700 font-medium">KA-01-MJ-4431</p>
 </div>
 <div class="col-span-2">
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">IRN Number</p>
-<p class="text-xs text-slate-500 dark:text-slate-400 font-mono break-all">11a0c7...b8e2f0</p>
+<p class="text-xs text-slate-500 font-mono break-all">11a0c7...b8e2f0</p>
 </div>
 </div>
 </div>
-<div class="flex-none flex flex-col gap-2 justify-center border-t sm:border-t-0 sm:border-l border-slate-100 dark:border-slate-800 pt-4 sm:pt-0 sm:pl-4">
+<div class="flex-none flex flex-col gap-2 justify-center border-t sm:border-t-0 sm:border-l border-slate-100 pt-4 sm:pt-0 sm:pl-4">
 <button class="p-2 text-primary hover:bg-primary/10 rounded flex items-center justify-center transition-colors" title="Renew/Extend">
 <span class="material-symbols-outlined text-xl">update</span>
 </button>
-<button class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded flex items-center justify-center transition-colors" title="View Details">
+<button class="p-2 text-slate-500 hover:bg-slate-100 rounded flex items-center justify-center transition-colors" title="View Details">
 <span class="material-symbols-outlined text-xl">visibility</span>
 </button>
 </div>
 </div>
 <!-- Card 3 -->
-<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 flex flex-col sm:flex-row gap-6 shadow-sm hover:shadow-md transition-shadow">
-<div class="flex-none flex items-center justify-center p-3 bg-slate-50 dark:bg-slate-800 rounded-lg border border-slate-100 dark:border-slate-700">
+<div class="bg-white border border-slate-200 rounded-xl p-5 flex flex-col sm:flex-row gap-6 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex-none flex items-center justify-center p-3 bg-slate-50 rounded-lg border border-slate-100">
 <img class="w-24 h-24" data-alt="Quick scan QR code for E-Way bill compliance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCE3-gA0KWfz9ly_ktxTMo87VFAnThQ0XDs3Nc-5-FGRlPUqLIDk7IfB821x4E7X9mti8Yr25YdwllFSATxDyqjZPhgIcIVCmnKiAV_IVVA4uU83_wKapWZYxdpEfxPGVj2M9AIGjnRLQfWCpvTIV7F_L4F4Py8AMzNXuCWVZXQuDdTg9xa7NYN7qNjgrkEP3NZH7-_nM0iGx6PzBYRcDR3ca7ZibaA0V0Dd8HOW13BxUA24obkXE8TINZVvMscHs4lRAS9kXk55Q"/>
 </div>
 <div class="flex-1 flex flex-col justify-between py-1">
 <div class="flex justify-between items-start mb-2">
 <div>
-<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 uppercase">Active</span>
-<h3 class="text-slate-900 dark:text-slate-100 font-bold text-lg mt-1">EWB-2948104512</h3>
+<span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-bold bg-green-100 text-green-700 uppercase">Active</span>
+<h3 class="text-slate-900 font-bold text-lg mt-1">EWB-2948104512</h3>
 </div>
 <div class="text-right">
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Amount</p>
-<p class="text-slate-900 dark:text-slate-100 font-bold">₹2,10,300</p>
+<p class="text-slate-900 font-bold">₹2,10,300</p>
 </div>
 </div>
 <div class="grid grid-cols-2 gap-y-3 mt-2">
 <div>
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Recipient</p>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium truncate">Zenith Electronics</p>
+<p class="text-sm text-slate-700 font-medium truncate">Zenith Electronics</p>
 </div>
 <div>
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">Vehicle No.</p>
-<p class="text-sm text-slate-700 dark:text-slate-300 font-medium">HR-55-XY-0021</p>
+<p class="text-sm text-slate-700 font-medium">HR-55-XY-0021</p>
 </div>
 <div class="col-span-2">
 <p class="text-slate-400 text-[10px] uppercase font-bold tracking-tighter">IRN Number</p>
-<p class="text-xs text-slate-500 dark:text-slate-400 font-mono break-all">66e2c1...f9a4b8</p>
+<p class="text-xs text-slate-500 font-mono break-all">66e2c1...f9a4b8</p>
 </div>
 </div>
 </div>
-<div class="flex-none flex flex-col gap-2 justify-center border-t sm:border-t-0 sm:border-l border-slate-100 dark:border-slate-800 pt-4 sm:pt-0 sm:pl-4">
+<div class="flex-none flex flex-col gap-2 justify-center border-t sm:border-t-0 sm:border-l border-slate-100 pt-4 sm:pt-0 sm:pl-4">
 <button class="p-2 text-primary hover:bg-primary/10 rounded flex items-center justify-center transition-colors" title="Print Bill">
 <span class="material-symbols-outlined text-xl">print</span>
 </button>
-<button class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded flex items-center justify-center transition-colors" title="View Details">
+<button class="p-2 text-slate-500 hover:bg-slate-100 rounded flex items-center justify-center transition-colors" title="View Details">
 <span class="material-symbols-outlined text-xl">visibility</span>
 </button>
 </div>
 </div>
 <!-- Placeholder/Empty Slot for New generation -->
-<div class="border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-xl p-5 flex items-center justify-center group cursor-pointer hover:border-primary transition-colors">
+<div class="border-2 border-dashed border-slate-200 rounded-xl p-5 flex items-center justify-center group cursor-pointer hover:border-primary transition-colors">
 <div class="text-center">
-<div class="size-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center mx-auto mb-2 group-hover:bg-primary group-hover:text-white transition-colors">
+<div class="size-12 rounded-full bg-slate-100 flex items-center justify-center mx-auto mb-2 group-hover:bg-primary group-hover:text-white transition-colors">
 <span class="material-symbols-outlined">add</span>
 </div>
-<p class="text-sm font-bold text-slate-700 dark:text-slate-300">Generate Another Bill</p>
+<p class="text-sm font-bold text-slate-700">Generate Another Bill</p>
 <p class="text-xs text-slate-500 mt-1">Ready to create from existing data</p>
 </div>
 </div>
@@ -227,7 +247,7 @@
 </div>
 </main>
 <!-- Footer Status Bar (Mobile focused / Mini-summary) -->
-<footer class="md:hidden sticky bottom-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 py-4 flex items-center justify-between">
+<footer class="md:hidden sticky bottom-0 bg-white border-t border-slate-200 px-6 py-4 flex items-center justify-between">
 <button class="bg-primary text-white w-full rounded-lg h-12 font-bold flex items-center justify-center gap-2">
 <span class="material-symbols-outlined">qr_code_scanner</span>
             Scan Existing Bill
