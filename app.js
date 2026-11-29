@@ -61,6 +61,8 @@
     searchClear: document.getElementById("search-clear"),
     navContainer: document.getElementById("sidebar-nav"),
     breadcrumbs: document.getElementById("breadcrumbs"),
+    sessionPill: document.getElementById("session-pill"),
+    startFlowBtn: document.getElementById("btn-start-flow"),
     viewGridBtn: document.getElementById("btn-view-grid"),
     viewPreviewBtn: document.getElementById("btn-view-preview"),
     viewportTrack: document.getElementById("viewport-track"),
@@ -348,6 +350,15 @@
     } else {
       els.openTabBtn.style.display = "none";
     }
+
+    // Session badge
+    const flowState = window.AkountantFlow ? window.AkountantFlow.getFlowState() : null;
+    if (flowState && flowState.user) {
+      els.sessionPill.textContent = `${flowState.role}: ${flowState.user}`;
+      els.sessionPill.style.display = "inline-flex";
+    } else {
+      els.sessionPill.style.display = "none";
+    }
   }
 
   function renderWorkspace() {
@@ -534,6 +545,28 @@
   els.brandBtn.addEventListener("click", selectAllScreens);
   els.menuBtn.addEventListener("click", openDrawer);
   els.backdrop.addEventListener("click", closeDrawer);
+
+  if (els.startFlowBtn) {
+    els.startFlowBtn.addEventListener("click", () => {
+      if (window.AkountantFlow) {
+        window.AkountantFlow.resetFlowState();
+      }
+      const loginScreen = screens.find((s) => s.folder === "role_based_login");
+      if (loginScreen) openScreen(loginScreen);
+    });
+  }
+
+  window.addEventListener("message", (event) => {
+    const data = event && event.data;
+    if (!data || data.type !== "NAVIGATE" || !data.folder) return;
+    if (data.state && window.AkountantFlow) {
+      window.AkountantFlow.setFlowState(data.state);
+    }
+    const target = screens.find((s) => s.folder === data.folder);
+    if (target) {
+      openScreen(target);
+    }
+  });
 
   els.viewGridBtn.addEventListener("click", () => {
     state.viewMode = "grid";
